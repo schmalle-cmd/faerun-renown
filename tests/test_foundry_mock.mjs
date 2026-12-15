@@ -67,7 +67,13 @@ console.log('PASS: Party dashboard, cumulative benefits, rank loss, owner filter
 
 await a.constructor.DEFAULT_OPTIONS.actions.showManager.call(a);
 a.regionFilter="Waterdeep"; await a.render();
-assert.equal(a.lastContext.resultCount,50);
+// Historical evidence can assign imported factions to Waterdeep. Test the
+// filter against the loaded catalog instead of the original seed-only count.
+const waterdeepExpected = mod.api.getFactions().filter(f=>f.region==="Waterdeep");
+assert.ok(waterdeepExpected.length>=50);
+assert.equal(a.lastContext.resultCount,waterdeepExpected.length);
+assert.equal(a.lastContext.pageCount,Math.ceil(waterdeepExpected.length/100));
+assert.deepEqual(a.lastContext.factions.map(f=>f.id),waterdeepExpected.slice(0,100).map(f=>f.id));
 assert.ok(a.lastContext.factions.every(f=>f.region==="Waterdeep"));
 await a.constructor.DEFAULT_OPTIONS.actions.clearFilters.call(a);
 assert.ok(a.lastContext.pageCount>=2);
