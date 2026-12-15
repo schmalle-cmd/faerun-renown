@@ -1,3 +1,5 @@
+import { BackupApp } from "./backup-app.mjs";
+import { BACKUP_KEYS, makeBackup } from "./backup.mjs";
 import { planGroupAward, groupHistory } from "./group-award.mjs";
 import { decorateBenefit, changeUsage, resetAdventure } from "./usage.mjs";
 import { FactionEditor } from "./editor.mjs";
@@ -12,6 +14,7 @@ let builtInFactions = [];
 let wikiFactions = [];
 let app;
 let editor;
+let backupApp;
 let refreshSheets = () => {};
 
 const readSetting = (key) => game.settings.get(ID, key);
@@ -47,6 +50,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       addFaction: this._addFaction,
       editFaction: this._editFaction,
       exportData: this._exportData,
+      openBackup: this._openBackup,
       openSource: this._openSource
     }
   };
@@ -411,19 +415,19 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
 
   static _exportData() {
     if (!game.user.isGM) return;
-    const payload = {
-      schemaVersion:3, benefitUsage:readSetting("benefitUsage"), campaignYear: readSetting("campaignYear"),
-      exported:new Date().toISOString(),
-      customFactions:readSetting("customFactions"),
-      factionOverrides:readSetting("factionOverrides"),
-      ledger:readSetting("ledger"), history:readSetting("history")
-    };
+    const payload = makeBackup(Object.fromEntries(BACKUP_KEYS.map(k=>[k,readSetting(k)])), characters(), game.world?.id, game.world?.title);
     const blob = new Blob([JSON.stringify(payload,null,2)], {type:"application/json"});
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
-    link.href=url; link.download="faerun-renown-backup.json";
+    link.href=url; link.download=`faerun-renown-backup-${new Date().toISOString().replace(/[:.]/g,"-")}.json`;
     document.body.append(link);link.click();link.remove();
     setTimeout(()=>URL.revokeObjectURL(url),2000);
+  }
+
+  static async _openBackup() {
+    if (!game.user.isGM) return;
+    backupApp ??= new BackupApp({read:readSetting,write:writeSetting,getActors:characters,getBaseFactions:()=>mergeCatalog(builtInFactions,wikiFactions,[]),exportCurrent:()=>RenownApp._exportData()});
+    return backupApp.render({force:true});
   }
 
   static _openSource(_event, target) {

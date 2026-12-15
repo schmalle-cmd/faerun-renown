@@ -135,3 +135,16 @@ await a.constructor.DEFAULT_OPTIONS.actions.awardGroup.call(a);assert.equal(stor
 foundry.applications.api.DialogV2.confirm=async()=>true;game.user.isGM=false;
 await a.constructor.DEFAULT_OPTIONS.actions.awardGroup.call(a);assert.equal(store.get('ledger')['a1::harpers'],12);game.user.isGM=true;
 console.log('PASS: group view, confirmed multi-character award, shared batch history, unchanged usage, cancel and GM guard (Foundry mock)');
+const {makeBackup,BACKUP_KEYS}=await import('../src/backup.mjs');
+const saved=makeBackup(Object.fromEntries(BACKUP_KEYS.map(k=>[k,store.get(k)])),game.actors,'test','Testwelt');
+game.world={id:'target',title:'Zielwelt'};
+const backupApp=await a.constructor.DEFAULT_OPTIONS.actions.openBackup.call(a);
+assert.equal(backupApp.lastContext.loaded,false);
+const fields=()=>Object.entries(backupApp.mapping).map(([id,value])=>({dataset:{backupActor:id},value}));
+backupApp.element={querySelector:s=>s.includes('backup-file')?{files:[{size:1024,text:async()=>JSON.stringify(saved)}]}:s.includes('backup-saved')?{checked:true}:null,querySelectorAll:()=>fields()};
+const actions=backupApp.constructor.DEFAULT_OPTIONS.actions;
+await actions.loadBackup.call(backupApp);assert.equal(backupApp.lastContext.loaded,true);assert.equal(backupApp.mapping.a1,'a1');
+store.set('ledger',{'a1::harpers':99});await actions.previewBackup.call(backupApp);assert.equal(backupApp.lastContext.preview.counts.scores,2);
+foundry.applications.api.DialogV2.confirm=async()=>false;await actions.applyBackup.call(backupApp);assert.equal(store.get('ledger')['a1::harpers'],99);
+foundry.applications.api.DialogV2.confirm=async()=>true;await actions.applyBackup.call(backupApp);assert.equal(store.get('ledger')['a1::harpers'],12);assert.equal(backupApp.lastContext.loaded,false);assert.equal(store.get('history').length,2);
+console.log('PASS: Backup window, file read, mapping, preview, cancel and restore in Foundry mock');

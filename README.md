@@ -147,3 +147,17 @@ Update setzt v0.3.1 voraus. Vorher JSON-Backup exportieren. Offline: `node tests
 - Bestätigungsdialog mit Fraktion, Begründung und Charakterwerten. Speichert einmal den Ledger und einmal die bestehende Historie (bis 600 Einträge); je geänderten Charakter ein Eintrag mit gemeinsamem batchId. Kein automatischer Abenteuerreset, keine Verbrauchsänderungen. Nach Erfolg Auswahl und Begründung geleert.
 - Keine Datenmigration. Update-ZIP enthält keine Katalogdateien. Gleichzeitige Schreibzugriffe mehrerer GM-Clients sind nicht transaktional; Gruppenvergabe am besten durch einen GM durchführen.
 - Tests: node tests/test_group_award.mjs und bestehende Foundry-Mock-/Regressionstests. Live-DOM in Foundry nicht getestet.
+
+## v0.4.2 – Sicherung & Wiederherstellung
+
+Die Schaltfläche **Sicherung** in der Hauptnavigation öffnet ein GM-Fenster für JSON-Export und -Import. Ein Backup der Version 0.4.2 (Schema 4) enthält zusätzlich zur bisherigen Sicherung die Quellwelt, Actor-IDs und Namen sowie die Einstellung zur Spielersichtbarkeit. Die Daten bleiben auf World-Settings beschränkt: keine Actor-Dokumente, Inventare, Szenen oder Katalogdateien.
+
+1. In der Quellwelt die Schaltfläche **Aktuelle Welt als JSON sichern** verwenden.
+2. In der Zielwelt dieselbe Modul-/Katalogversion installieren und die gewünschten Charaktere anlegen bzw. über Foundry importieren. Auch die Zielwelt vor dem Restore sichern.
+3. JSON auswählen, **Datei prüfen**. Schema 1–4 wird unterstützt, Dateien bis 20 MiB. Bei identischer Welt wird eine übereinstimmende Actor-ID vorgeschlagen, bei unterschiedlichen Welten nur ein eindeutiger Namensmatch. Alte Backups ohne Weltinformationen/Namen schlagen passende IDs vor; manuell kontrollieren. Fehlende Charaktere können explizit übersprungen werden, inklusive ihrer historischen Daten. Keine Mehrfachzuordnung zum selben Zielcharakter.
+4. **Import-Vorschau erstellen**. Fehlende Fraktions-IDs oder kollidierende eigene Fraktions-IDs blockieren den Import. Verbrauchsschlüssel, Ledger und beide Historien werden auf die gewählten Actor-IDs umgeschrieben. Historische Bezeichnungen bleiben erhalten.
+5. Aktuelle Sicherung herunterladen, Zuordnungen bestätigen und **Backup wiederherstellen**. Im Bestätigungsdialog erneut prüfen. Import ersetzt die Renown-Welteinstellungen vollständig, kein Merge und kein automatisches Zusammenrechnen von Scores. Schema 1–2 enthalten keine Verbrauchsdaten, Schema 1 keine Overrides: diese Daten werden beim Restore geleert. Bei Schema 1–3 bleibt die aktuelle Spielersichtbarkeit erhalten. Dateien unter `data/` werden nicht geändert.
+
+Die Importvalidierung überprüft Schema, Datentypen, IDs, Referenzen, Ränge, Regelprofile, Renown-Grenzen, Nutzungszähler und Historieneinträge. Eine Änderung der Ziel-Welteinstellungen nach der Vorschau verhindert das Speichern. Bei Schreibfehlern wird versucht, alle bereits versuchten Änderungen zurückzunehmen; Foundry bietet keine gemeinsame Transaktion über die einzelnen World-Settings, ein Rollback kann ebenfalls fehlschlagen. Deshalb die JSON-Sicherung aufbewahren. Während des Restore nur einen GM schreiben lassen. Die Oberflächen reagieren auf die bestehenden Setting-Änderungen. Kein automatischer Import von Actor-Dokumenten, kein Veröffentlichen von Spielerdaten auf GitHub.
+
+Update setzt v0.4.1 voraus. Enthält keine Katalogdateien. Offline: `node tests/test_backup.mjs`, acht bisherige Testskripte inklusive erweitertem Foundry-Mock. Live-Rendering, Browser-Dateiauswahl und Restore in echter Foundry-Welt noch zu testen.

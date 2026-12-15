@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import {makeBackup,validateBackup,referencedActors,suggestMapping,planRestore,restoreSettings,BACKUP_KEYS} from '../src/backup.mjs';
+import {usageKey} from '../src/usage.mjs';
+const time='2026-12-15T08:00:00.000Z';
+const custom={id:'custom-guild',name:'Guild',region:'Waterdeep',archetype:'trade',status1492:'active',startDR:null,endDR:null,sourceUrl:'',note:'',aliases:[],origin:'custom'};
+const profile={ranks:[{threshold:0,title:'Unknown'},{threshold:3,title:'Known'}],perks:[{id:'p1',threshold:3,title:'Favor',description:'One use',type:'Favor',usageMode:'once',usageLimit:1}],rules:[{delta:2,title:'Quest',reason:'Completed'}],downtime:true};
+const event={actorId:'old1',factionId:'harpers',before:0,after:3,delta:3,reason:'Quest',when:time,gm:'GM',batchId:'test-1'};
+const use={actorId:'old1',factionId:'harpers',perkId:'p1',count:1};
+const uevent={actorId:'old1',factionId:'harpers',perkId:'p1',actorName:'A',factionName:'Harpers',title:'Favor',action:'use',before:0,after:1,when:time,gm:'GM'};
+const source={customFactions:[custom],factionOverrides:{harpers:{...custom,profile}},ledger:{'old1::harpers':3,'old2::custom-guild':10},history:[event],benefitUsage:{uses:{[usageKey('old1','harpers','p1')]:use},history:[uevent]},campaignYear:1492,showPlayerRenown:false};
+const actors=[{id:'old1',name:'A'},{id:'old2',name:'B'}],dest=[{id:'new1',name:'A'},{id:'new2',name:'B'}],base=[{id:'harpers'}];
+const current={customFactions:[],factionOverrides:{},ledger:{'new1::harpers':99},history:[],benefitUsage:{uses:{},history:[]},campaignYear:1500,showPlayerRenown:true};
+const backup=makeBackup(source,actors,'test','Test',time),b=validateBackup(JSON.parse(JSON.stringify(backup)));
+assert.equal(b.schemaVersion,4);assert.deepEqual(referencedActors(b),['old1','old2']);assert.deepEqual(suggestMapping(b,actors,'test'),{old1:'old1',old2:'old2'});assert.deepEqual(suggestMapping(b,dest,'campaign'),{old1:'new1',old2:'new2'});
+assert.equal(suggestMapping(b,[...dest,{id:'duplicate',name:'A'}],'campaign').old1,'');
+const plan=planRestore(b,{old1:'new1',old2:'new2'},dest,base,current);
+assert.deepEqual(plan.next.ledger,{'new1::harpers':3,'new2::custom-guild':10});assert.equal(plan.next.history[0].actorId,'new1');assert.equal(plan.next.history[0].batchId,'test-1');assert.equal(plan.next.benefitUsage.uses[usageKey('new1','harpers','p1')].count,1);assert.equal(plan.next.benefitUsage.history[0].actorId,'new1');assert.equal(plan.next.showPlayerRenown,false);assert.equal(plan.next.factionOverrides.harpers.profile.perks[0].usageMode,'once');assert.equal(current.ledger['new1::harpers'],99);
+assert.throws(()=>planRestore(b,{old1:'new1',old2:'new1'},dest,base,current),/nur einmal/);assert.throws(()=>planRestore(b,{old1:'new1'},dest,base,current),/Ziel wählen/);assert.throws(()=>planRestore(b,{old1:'new1',old2:'new2'},dest,[],current),/Fraktionen fehlen/);
+const skipped=planRestore(b,{old1:'@skip',old2:'new2'},dest,base,current);assert.equal(skipped.dropped,4);assert.deepEqual(skipped.next.history,[]);assert.deepEqual(skipped.next.benefitUsage.uses,{});
+for(let v=1;v<=3;v++){const legacy=structuredClone(backup);legacy.schemaVersion=v;delete legacy.world;delete legacy.actors;delete legacy.showPlayerRenown;if(v<3)delete legacy.benefitUsage;if(v<2)delete legacy.factionOverrides;const old=validateBackup(legacy);const p=planRestore(old,{old1:'new1',old2:'new2'},dest,base,current);assert.equal(p.next.showPlayerRenown,true);assert.equal(p.counts.uses,v===3?1:0);assert.equal(p.counts.overrides,v>=2?1:0);}
+for(const patch of [{schemaVersion:99},{ledger:{'old1::harpers':-1}},{ledger:{'__proto__::harpers':3}},{ledger:{'old1::harpers':3.5}},{history:[{...event,delta:1}]},{benefitUsage:{uses:{wrong:use},history:[]}}])assert.throws(()=>validateBackup({...backup,...patch}));
+const store=structuredClone(current),read=k=>store[k],write=async(k,v)=>{store[k]=v;};const expected=JSON.stringify(Object.fromEntries(BACKUP_KEYS.map(k=>[k,current[k]])));
+await assert.rejects(restoreSettings(plan.next,{read,write,expected:'stale'}),/inzwischen/);await assert.rejects(restoreSettings(plan.next,{read,write,expected,canWrite:()=>false}),/Spielleitung/);
+let failed=false;await assert.rejects(restoreSettings(plan.next,{read,expected,write:async(k,v)=>{store[k]=v;if(k==='history'&&!failed){failed=true;throw Error('test failure');}}}),/wiederhergestellt/);assert.deepEqual(store,current);
+await restoreSettings(plan.next,{read,write,expected});assert.deepEqual(store,plan.next);
+console.log('PASS: Schema 1–4, validation, same-world/cross-world mapping, collisions, explicit skip, missing catalog, complete remap, stale snapshot, permission, rollback and restore');

@@ -164,3 +164,12 @@
 .frn-window .frn-group-actor span {color:var(--frn-accent);font-size:12px;}
 .frn-window .frn-group button:disabled {opacity:.5;cursor:not-allowed;}
 @media (max-width:740px){.frn-window .frn-group-grid{grid-template-columns:1fr;}.frn-window .frn-navigation{flex-wrap:wrap;}}
+
+.frn-backup-window .frn-backup {display:flex;flex-direction:column;gap:12px;flex:1;min-height:0;overflow:auto;}
+.frn-backup-window .frn-backup-stats,.frn-backup-window .frn-backup-review {padding:12px;border:1px solid var(--frn-border);border-radius:8px;background:var(--frn-panel);line-height:1.55;}
+.frn-backup-window .frn-backup-map {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:12px;padding:8px;border-bottom:1px solid var(--frn-border);}
+.frn-backup-window .frn-backup-map small {display:block;color:var(--frn-muted);overflow-wrap:anywhere;}
+.frn-backup-window .frn-backup-check {display:flex;align-items:center;gap:8px;white-space:normal;margin:12px 0;}
+.frn-backup-window .frn-backup-check input {width:18px;min-height:18px;flex:none;}
+.frn-backup-window .frn-backup-error {color:#ffd2c9;background:#502d2b;padding:10px;border-radius:6px;overflow-wrap:anywhere;}
+.frn-backup-window [hidden] {display:none!important;}

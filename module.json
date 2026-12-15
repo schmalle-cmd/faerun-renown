@@ -2,7 +2,7 @@
   "id": "faerun-renown",
   "title": "Faerûn Renown · 1492 DR",
   "description": "GM-Fraktionskatalog und Renown-Verwaltung mit Rangstufen, generierten Homebrew-Privilegien und Historie. Ausgangsjahr 1492 DR.",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "authors": [
     {
       "name": "Community-Prototyp (gemeinsam entwickelt)"
@@ -27,5 +27,5 @@
   ],
   "url": "https://github.com/schmalle-cmd/faerun-renown",
   "manifest": "https://github.com/schmalle-cmd/faerun-renown/releases/latest/download/module.json",
-  "download": "https://github.com/schmalle-cmd/faerun-renown/releases/download/v0.4.1/faerun-renown.zip"
+  "download": "https://github.com/schmalle-cmd/faerun-renown/releases/download/v0.4.2/faerun-renown.zip"
 }
