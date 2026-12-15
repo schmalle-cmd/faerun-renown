@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
+import {partyDashboard} from '../src/dashboard.mjs';
 const callbacks={};
-class FakeApp { constructor(options){this.options=options}; async _prepareContext(){return {}}; async render(){this.lastContext=await this._prepareContext({});return this}; _onRender(){} }
+class FakeApp { constructor(options){this.options=options}; async _prepareContext(){return {}}; async render(){this.rendered=true;this.lastContext=await this._prepareContext({});return this}; _onRender(){} }
 globalThis.foundry={ applications:{ api:{ ApplicationV2:FakeApp, HandlebarsApplicationMixin:Base=>Base } } };
 globalThis.Hooks={once:(event,fn)=>callbacks[event]=fn,on:(event,fn)=>callbacks[event]=fn};
 const store=new Map();
-const actor={id:'a1',name:'Testheld',type:'character',pack:null};
+const actor={id:'a1',name:'Testheld',type:'character',pack:null,hasPlayerOwner:true,img:'test.webp'};
 const mod={};
 globalThis.game={
  user:{isGM:true,name:'GM'},
@@ -30,3 +31,36 @@ assert.equal(a.lastContext.points,0);
 assert.equal(a.lastContext.benefits.length,4);
 assert.equal(a.lastContext.actors.length,1);
 console.log('PASS: Init, Katalog, AppV2-Kontext und GM-Öffnung (Foundry-Mock)');
+
+assert.equal(a.lastContext.dashboardView,true);
+assert.equal(a.lastContext.party.characterCount,1);
+assert.equal(a.lastContext.party.totalBenefits,0);
+store.set('ledger',{'a1::harpers':25});
+await a.render();
+assert.equal(a.lastContext.party.cards[0].factions[0].rank,'Einflussreich');
+assert.equal(a.lastContext.party.totalBenefits,3);
+await a.constructor.DEFAULT_OPTIONS.actions.managePair.call(a,null,{dataset:{actorId:'a1',factionId:'harpers'}});
+assert.equal(a.lastContext.dashboardView,false);
+assert.equal(a.lastContext.points,25);
+await mod.api.open();
+assert.equal(a.lastContext.dashboardView,true);
+store.set('ledger',{'a1::harpers':2});
+await a.render();
+assert.equal(a.lastContext.party.totalBenefits,0);
+assert.equal(a.lastContext.party.cards[0].factions[0].points,2);
+const chars=[actor,{id:'a2',name:'GM Held',type:'character',hasPlayerOwner:false},{id:'a3',name:'NPC',type:'npc',hasPlayerOwner:true},{id:'a4',name:'Spieler 2',type:'character',hasPlayerOwner:true},{id:'a5',name:'Compendium',type:'character',pack:'test',hasPlayerOwner:true}];
+const factions=[{id:'one',name:'One',archetype:'general'},{id:'two',name:'Two',archetype:'magic'}];
+const ledger={'a1::one':50,'a1::two':10,'a2::one':3,'a3::one':50,'a1::missing':99,'a4::one':0,'a4::two':-5,'a5::one':50};
+const party=partyDashboard(chars,factions,ledger);
+assert.equal(party.characterCount,2);
+assert.equal(party.factionCount,2);
+assert.equal(party.totalBenefits,6);
+assert.equal(party.cards.find(c=>c.id==='a4').factionCount,0);
+assert.equal(party.cards.find(c=>c.id==='a1').factions[0].next,null);
+assert.equal(partyDashboard(chars,factions,ledger,true).characterCount,3);
+assert.equal(partyDashboard(chars,factions,ledger,true).totalBenefits,7);
+assert.equal(ledger['a1::one'],50);
+assert.equal(partyDashboard([],factions,ledger).characterCount,0);
+await a.constructor.DEFAULT_OPTIONS.actions.togglePartyScope.call(a);
+assert.equal(a.lastContext.showAllCharacters,true);
+console.log('PASS: Party dashboard, cumulative benefits, rank loss, owner filtering, empty cards, navigation, roster toggle and unchanged ledger');

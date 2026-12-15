@@ -1,3 +1,4 @@
+import { partyDashboard } from "./dashboard.mjs";
 import { registerSheetIntegration } from "./sheet.mjs";
 import { rankFor, yearStatus, rewardsFor, mergeCatalog, updateRenown, normaliseFaction, VALID_ARCHETYPES } from "./core.mjs";
 
@@ -23,6 +24,10 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     position: { width: 1060, height: 710 },
     actions: {
       selectFaction: this._selectFaction,
+      showDashboard: this._showDashboard,
+      showManager: this._showManager,
+      togglePartyScope: this._togglePartyScope,
+      managePair: this._managePair,
       award: this._award,
       addFaction: this._addFaction,
       exportData: this._exportData,
@@ -33,6 +38,8 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
 
   constructor(options = {}) {
     super(options);
+    this.view = "dashboard";
+    this.showAllCharacters = false;
     this.selectedFactionId = "harpers";
     this.selectedActorId = "";
     this.search = "";
@@ -66,6 +73,9 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       }));
     return {
       ...base, year, isGM: game.user.isGM,
+      dashboardView: this.view === "dashboard",
+      showAllCharacters: this.showAllCharacters,
+      party: this.view === "dashboard" ? partyDashboard(actors, factions, ledger, this.showAllCharacters) : null,
       selectedFaction: selected ? {
         ...selected,
         isActive: yearStatus(selected, year) === "active",
@@ -119,6 +129,30 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       this.selectedActorId = event.target.value;
       this.render();
     });
+  }
+
+  static async _showDashboard() {
+    this.view = "dashboard";
+    await this.render();
+  }
+
+  static async _showManager() {
+    this.view = "manager";
+    await this.render();
+  }
+
+  static async _togglePartyScope() {
+    this.showAllCharacters = !this.showAllCharacters;
+    await this.render();
+  }
+
+  static async _managePair(_event, target) {
+    this.selectedActorId = target.dataset.actorId;
+    this.selectedFactionId = target.dataset.factionId;
+    this.search = "";
+    this.filter = "any";
+    this.view = "manager";
+    await this.render();
   }
 
   static async _selectFaction(_event, target) {
@@ -194,10 +228,10 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
 Hooks.once("init", () => {
   game.settings.register(ID,"showPlayerRenown", {name:"Renown auf Spieler-Charakterbögen anzeigen", hint:"Deaktivieren: Der Bereich ist nur für die Spielleitung sichtbar. Die Anzeige ist schreibgeschützt.", scope:"world",config:true,type:Boolean,default:true,onChange:()=>refreshSheets()});
   refreshSheets = registerSheetIntegration({getFactions:allFactions,getLedger:()=>readSetting("ledger"),showPlayers:()=>readSetting("showPlayerRenown")});
-  game.settings.register(ID,"campaignYear", {name:"Kampagnenjahr (DR)", hint:"Standard: 1492 DR. Ungeprüfte Wiki-Einträge bleiben als ungeprüft gekennzeichnet.",scope:"world",config:true,type:Number,default:1492,onChange:()=>app?.render()});
-  game.settings.register(ID,"customFactions", {scope:"world",config:false,type:Array,default:[],onChange:()=>{app?.render();refreshSheets();}});
-  game.settings.register(ID,"ledger", {scope:"world",config:false,type:Object,default:{},onChange:()=>{app?.render();refreshSheets();}});
-  game.settings.register(ID,"history", {scope:"world",config:false,type:Array,default:[],onChange:()=>app?.render()});
+  game.settings.register(ID,"campaignYear", {name:"Kampagnenjahr (DR)", hint:"Standard: 1492 DR. Ungeprüfte Wiki-Einträge bleiben als ungeprüft gekennzeichnet.",scope:"world",config:true,type:Number,default:1492,onChange:()=>(app?.rendered && app.render())});
+  game.settings.register(ID,"customFactions", {scope:"world",config:false,type:Array,default:[],onChange:()=>{(app?.rendered && app.render());refreshSheets();}});
+  game.settings.register(ID,"ledger", {scope:"world",config:false,type:Object,default:{},onChange:()=>{(app?.rendered && app.render());refreshSheets();}});
+  game.settings.register(ID,"history", {scope:"world",config:false,type:Array,default:[],onChange:()=>(app?.rendered && app.render())});
 });
 
 Hooks.once("ready", async () => {
@@ -215,7 +249,7 @@ Hooks.once("ready", async () => {
   }
   refreshSheets();
   game.modules.get(ID).api = {
-    open: () => { if (!game.user.isGM) return ui.notifications.warn("Nur für die Spielleitung."); app ??= new RenownApp(); return app.render({force:true}); },
+    open: () => { if (!game.user.isGM) return ui.notifications.warn("Nur für die Spielleitung."); app ??= new RenownApp(); app.view = "dashboard"; return app.render({force:true}); },
     getFactions: () => allFactions(),
     getRenown: (actorId, factionId) => readSetting("ledger")[`${actorId}::${factionId}`] || 0
   };
@@ -234,3 +268,10 @@ Hooks.on("renderActorDirectory", (_app, html) => {
   button.addEventListener("click", () => game.modules.get(ID)?.api?.open());
   header.append(button);
 });
+
+// Refresh roster only while the dashboard is open. Do not reopen closed windows.
+for (const event of ["createActor", "deleteActor", "updateActor"]) {
+  Hooks.on(event, actor => {
+    if (game.user?.isGM && app?.rendered && app.view === "dashboard" && actor.type === "character" && !actor.pack) app.render();
+  });
+}

@@ -5,6 +5,46 @@
     </div>
     <div class="frn-hero-stats"><strong>{{catalogCount}}</strong><span>Fraktionen im Katalog</span><small>davon {{importedCount}} Wiki-Importe</small></div>
   </header>
+  <nav class="frn-navigation" aria-label="Faerûn Renown Ansichten">
+    <button type="button" class="{{#unless dashboardView}}frn-secondary{{/unless}}" data-action="showDashboard" aria-pressed="{{dashboardView}}"><i class="fa-solid fa-users"></i> Gruppenübersicht</button>
+    <button type="button" class="{{#if dashboardView}}frn-secondary{{/if}}" data-action="showManager" aria-pressed="{{#if dashboardView}}false{{else}}true{{/if}}"><i class="fa-solid fa-shield-halved"></i> Fraktionsverwaltung</button>
+  </nav>
+  {{#if dashboardView}}
+  <section class="frn-panel frn-dashboard">
+    <div class="frn-dashboard-head">
+      <div><h2>Gruppenübersicht</h2><p class="frn-muted">Freigeschaltete Rangvorteile aller angezeigten Charaktere.</p></div>
+      <button type="button" class="frn-secondary" data-action="togglePartyScope" aria-pressed="{{showAllCharacters}}"><i class="fa-solid fa-filter"></i> {{#if showAllCharacters}}Nur Spielercharaktere{{else}}Alle Charaktere anzeigen{{/if}}</button>
+    </div>
+    <div class="frn-dashboard-stats">
+      <div><strong>{{party.characterCount}}</strong><span>Charaktere</span></div>
+      <div><strong>{{party.factionCount}}</strong><span>Fraktionen mit Renown</span></div>
+      <div><strong>{{party.totalBenefits}}</strong><span>Freigeschaltete Vorteile</span></div>
+    </div>
+    <p class="frn-muted">{{#if showAllCharacters}}Alle Charakter-Actors dieser Welt.{{else}}Spielercharaktere mit Spieler-Eigentümerschaft, auch wenn ihre Spieler offline sind.{{/if}}</p>
+    <div class="frn-party-grid">
+      {{#each party.cards}}
+      <article class="frn-party-card">
+        <header class="frn-party-head"><img src="{{img}}" alt=""/><div><h3>{{name}}</h3><span>{{factionCount}} Fraktionen · {{benefitCount}} Vorteile</span></div></header>
+        {{#each factions}}
+        <section class="frn-party-faction">
+          <div class="frn-party-faction-head">
+            <div><h3>{{name}}</h3><small>{{rank}}{{#if next}} · Nächster Rang: {{next}}{{/if}}</small></div>
+            <div class="frn-points">{{points}}<small>Renown</small></div>
+            <button type="button" class="frn-secondary" data-action="managePair" data-actor-id="{{../id}}" data-faction-id="{{id}}" title="Renown für diesen Charakter verwalten" aria-label="Renown für {{../name}} bei {{name}} verwalten"><i class="fa-solid fa-pen"></i></button>
+          </div>
+          {{#each benefits}}
+          <div class="frn-party-benefit"><i class="fa-solid fa-check"></i><div><strong>{{title}}</strong><small>{{type}} · {{threshold}} Renown · Homebrew</small><p>{{description}}</p></div></div>
+          {{else}}<p class="frn-empty">Noch kein Rangvorteil freigeschaltet.</p>{{/each}}
+        </section>
+        {{else}}<p class="frn-empty">Noch kein Renown erworben.</p>{{/each}}
+      </article>
+      {{else}}
+      <div class="frn-empty">{{#if showAllCharacters}}Keine Charaktere in dieser Welt vorhanden.{{else}}Keine Charaktere mit Spieler-Eigentümerschaft gefunden. Nutze „Alle Charaktere anzeigen“, um auch GM-Charaktere zu sehen.{{/if}}</div>
+      {{/each}}
+    </div>
+    <div class="frn-notice"><i class="fa-solid fa-circle-info"></i> Angezeigt werden durch Renown freigeschaltete Homebrew-Privilegien, keine automatisch angewendeten Active Effects. Verfügbarkeit und tatsächliche Nutzung liegen beim DM.</div>
+  </section>
+  {{else}}
   <div class="frn-three-col">
     <aside class="frn-panel frn-factions">
       <div class="frn-panel-head"><h2>Fraktionen</h2><span class="frn-count">{{resultCount}} Treffer</span></div>
@@ -94,7 +134,8 @@
         <p><span class="frn-legend-dot historical"></span> Zu diesem Zeitpunkt bereits aufgelöst</p>
         <p>Aus dem Wiki importierte Einträge sind zunächst <strong>ungeprüft</strong> – die Zugehörigkeit zur Kategorie beweist keine Aktivität im Jahr 1492.</p>
       </div>
-      <small class="frn-bottom-note">Prototyp 0.1.0 · Spielleitungsansicht · Kein automatisches Ändern von Charakterwerten oder Inventaren</small>
+      <small class="frn-bottom-note">Prototyp 0.1.3 · Spielleitungsansicht · Kein automatisches Ändern von Charakterwerten oder Inventaren</small>
     </aside>
   </div>
+  {{/if}}
 </div>
