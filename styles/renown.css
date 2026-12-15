@@ -70,3 +70,13 @@
 .frn-window .frn-legend-dot.active{background:#75c79f;}.frn-window .frn-legend-dot.unverified{background:#e2c47e;}.frn-window .frn-legend-dot.historical{background:#a2aab0;}
 .frn-window .frn-bottom-note,.frn-window .frn-hint,.frn-window .frn-empty {font-size:11px;color:var(--frn-muted);line-height:1.5;}
 @media (max-width:860px){.frn-window .frn-three-col{grid-template-columns:195px minmax(0,1fr);} .frn-window .frn-actions{display:none;}}
+
+/* Character sheet projection, independent of the GM manager styling. */
+.frn-sheet-panel { margin: 8px 0; padding: 8px 10px; border: 1px solid #aa956a; border-radius: 6px; flex: 0 0 auto; min-width: 0; }
+.frn-sheet-heading { font-weight: 700; cursor: pointer; margin-bottom: 4px; }
+.frn-sheet-row { display: flex; align-items: center; gap: 12px; padding: 7px 0; border-top: 1px solid #aa956a66; }
+.frn-sheet-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.frn-sheet-info small, .frn-sheet-empty { font-size: 11px; opacity: .8; }
+.frn-sheet-score { font-size: 20px; font-weight: 700; min-width: 36px; text-align: center; }
+.frn-sheet-track { height: 4px; border-radius: 4px; background: #aa956a44; overflow: hidden; }
+.frn-sheet-fill { height: 100%; background: #b58a4d; border-radius: 4px; }

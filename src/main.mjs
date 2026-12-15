@@ -1,3 +1,4 @@
+import { registerSheetIntegration } from "./sheet.mjs";
 import { rankFor, yearStatus, rewardsFor, mergeCatalog, updateRenown, normaliseFaction, VALID_ARCHETYPES } from "./core.mjs";
 
 const ID = "faerun-renown";
@@ -5,6 +6,7 @@ const ASSET = `modules/${ID}`;
 let builtInFactions = [];
 let wikiFactions = [];
 let app;
+let refreshSheets = () => {};
 
 const readSetting = (key) => game.settings.get(ID, key);
 const writeSetting = (key, value) => game.settings.set(ID, key, value);
@@ -190,9 +192,11 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
 }
 
 Hooks.once("init", () => {
+  game.settings.register(ID,"showPlayerRenown", {name:"Renown auf Spieler-Charakterbögen anzeigen", hint:"Deaktivieren: Der Bereich ist nur für die Spielleitung sichtbar. Die Anzeige ist schreibgeschützt.", scope:"world",config:true,type:Boolean,default:true,onChange:()=>refreshSheets()});
+  refreshSheets = registerSheetIntegration({getFactions:allFactions,getLedger:()=>readSetting("ledger"),showPlayers:()=>readSetting("showPlayerRenown")});
   game.settings.register(ID,"campaignYear", {name:"Kampagnenjahr (DR)", hint:"Standard: 1492 DR. Ungeprüfte Wiki-Einträge bleiben als ungeprüft gekennzeichnet.",scope:"world",config:true,type:Number,default:1492,onChange:()=>app?.render()});
-  game.settings.register(ID,"customFactions", {scope:"world",config:false,type:Array,default:[],onChange:()=>app?.render()});
-  game.settings.register(ID,"ledger", {scope:"world",config:false,type:Object,default:{},onChange:()=>app?.render()});
+  game.settings.register(ID,"customFactions", {scope:"world",config:false,type:Array,default:[],onChange:()=>{app?.render();refreshSheets();}});
+  game.settings.register(ID,"ledger", {scope:"world",config:false,type:Object,default:{},onChange:()=>{app?.render();refreshSheets();}});
   game.settings.register(ID,"history", {scope:"world",config:false,type:Array,default:[],onChange:()=>app?.render()});
 });
 
@@ -209,6 +213,7 @@ Hooks.once("ready", async () => {
     console.error("Faerûn Renown: Fehler beim Laden des Katalogs",error);
     ui.notifications.error("Faerûn Renown: Katalog konnte nicht geladen werden. Browser-Konsole prüfen.");
   }
+  refreshSheets();
   game.modules.get(ID).api = {
     open: () => { if (!game.user.isGM) return ui.notifications.warn("Nur für die Spielleitung."); app ??= new RenownApp(); return app.render({force:true}); },
     getFactions: () => allFactions(),

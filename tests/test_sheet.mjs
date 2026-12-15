@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {sheetRows, canSeeSheet} from '../src/sheet.mjs';
+const factions=[{id:'a',name:'A'},{id:'b',name:'B'},{id:'c',name:'C'}];
+const ledger={'p::a':12,'p::b':0,'p::c':50,'q::b':9};
+assert.deepEqual(sheetRows(factions,ledger,'p').map(r=>[r.name,r.points,r.next,r.progress]),[['C',50,null,100],['A',12,25,13]]);
+assert.equal(sheetRows(factions,ledger,'q').length,1);
+assert.equal(sheetRows(factions,ledger,'x').length,0);
+assert.equal(sheetRows(factions,{'p::a':3},'p')[0].progress,0);
+assert.equal(canSeeSheet({type:'character',isOwner:true},{isGM:false},true),true);
+assert.equal(canSeeSheet({type:'character',isOwner:true},{isGM:false},false),false);
+assert.equal(canSeeSheet({type:'character',isOwner:false},{isGM:false},true),false);
+assert.equal(canSeeSheet({type:'character'},{isGM:true},false),true);
+assert.equal(canSeeSheet({type:'npc'},{isGM:true},true),false);
+console.log('PASS: 9 character sheet projection and visibility checks');
