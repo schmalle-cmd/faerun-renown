@@ -229,3 +229,25 @@ dialog.input = async()=>({note:'Fehlbuchung'});
 await redeem();
 assert.equal(store.get('benefitUsage').history.at(-1).note,'Fehlbuchung');
 assert.equal(store.get('benefitUsage').history.at(-1).after,0);
+
+// Smiths have a 200 GP cap. A recipe book is recorded without cash.
+for (const [id,limit] of [['faction-most-careful-order-of-skilled-smiths-and-metalforgers',200],
+                          ['faction-guild-of-apothecaries-and-physicians',null]]) {
+  store.set('ledger',{['a1::'+id]:50});
+  Object.assign(target.dataset,{factionId:id,perkId:'builtin-50',usageAction:'use'});
+  const before=store.get('benefitUsage').history.length;
+  if (limit) {
+    dialog.input=async()=>({amountGP:limit+1});
+    await redeem();
+    assert.equal(store.get('benefitUsage').history.length,before);
+  }
+  dialog.input=async({content})=>{
+    assert.equal(content.includes('name="amountGP"'),!!limit);
+    return limit ? {amountGP:180} : {note:'Fachbuch'};
+  };
+  await redeem();
+  const events=store.get('benefitUsage').history;
+  assert.equal(events.length,before+1);
+  assert.equal(events.at(-1).amountGP,limit?180:undefined);
+  assert.equal(events.at(-1).factionId,id);
+}

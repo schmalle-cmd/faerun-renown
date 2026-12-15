@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — v0.8.2
+# Faerûn Renown · 1492 DR — v0.8.3
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -356,3 +356,47 @@ Live-Test nach dem Update auf Foundry 14 mit D&D5e 6.1.2
 3. Bei Gond das Buch ohne Betragsfeld einlösen. Inventar und Fabricate-Rezepte müssen unverändert bleiben. Spielerbogen, Verlauf und Backup kontrollieren.
 
 Offline-Tests mit Node 22 und Python 3 einschließlich Foundry-Mocks. Live-Prüfung steht aus.
+
+## v0.8.3 – Handwerksgilden und Crafting
+
+21 zusätzliche Gilden mit 84 konkreten Homebrew-Vorteilen bringen die Gesamtzahl auf 44 Profile mit 176 Leistungen. Die Jewelers’ Guild behält ihr Profil. Watermen, Master Mariners und Innkeepers bleiben unverändert.
+
+Alle Leistungen erfordern SL-Freigabe und Verfügbarkeit. Bei 3 Renown gilt ein dauerhaftes Privileg. Bei 10 bleibt der bisherige Modus erhalten (A = einmal pro Abenteuer, P = dauerhafter Buchungsvorrang). Bei 25 gilt eine Nutzung pro Abenteuer und bei 50 eine pro Charakter. Die bisherigen Titel der Ränge, Vorteil-IDs, gespeicherten Zähler und eigenen Profile bleiben erhalten. Keine Migration.
+
+| Gewerk | 3 | 10 | 25 | 50 · Höchstwert |
+|---|---|---|---|---|
+| Bäcker | Mehlbörse | Ofenschicht (A) | Rohstoffrabatt · Mehl und Trockenobst | Rezeptbuch · Reisegebäck (60 GP) |
+| Bogenmacher und Befiederer | Holzmuster | Trockenraum (A) | Werkzeugleihe · eine Holzfeuchtelehre | Rezeptbuch · Holzpflege und Oberflächen (80 GP) |
+| Glaser | Farblicht | Glasatelier (A) | Meisterberatung · den Entwurf einer Buntglasscheibe | Förderung · ein öffentliches Glasfenster (180 GP) |
+| Brauer und Winzer | Erntekalender | Kellerplatz (A) | Werkzeugleihe · eine Mostwaage | Rezeptbuch · Festtagsgetränke (75 GP) |
+| Papierhändler | Papierproben | Bindepresse (A) | Rohstoffrabatt · Papier, Pergament und Buchleinen | Rezeptbuch · Buchbinderei (90 GP) |
+| Kartografen | Blattschnitt | Kartentisch (A) | Werkzeugleihe · ein Vermessungsstativ | Förderung · eine neue Expeditionskarte (150 GP) |
+| Feinschmiede | Ziermuster | Feinwerkbank (P) | Meisterberatung · den Entwurf einer Schmuckschatulle | Rezeptbuch · Zierbeschläge (120 GP) |
+| Steinmetze und Töpfer | Glasurwand | Brennplatz (P) | Rohstoffrabatt · Ton und Glasurrohstoffe | Förderung · ein Bodenmosaik (200 GP) |
+| Schnitzer | Motivarchiv | Schnitzbank (P) | Werkzeugleihe · einen Satz Formschablonen | Rezeptbuch · Reliefs und Intarsien (100 GP) |
+| Zinngießer | Formenkatalog | Gießerei (P) | Meisterberatung · das Modell eines Zinnbechers | Förderung · ein Festservice (120 GP) |
+| Weber und Färber | Farbkarten | Websaal (P) | Rohstoffrabatt · Garn und Pflanzenfarben | Rezeptbuch · Musterweberei (100 GP) |
+| Gerber | Lederbörse | Spannrahmen (P) | Rohstoffrabatt · Leder und Gerbstoffe | Rezeptbuch · Wetterfestes Reiseleder (100 GP) |
+| Schneider | Schnittarchiv | Anprobe (P) | Meisterberatung · den Schnitt eines Reisemantels | Förderung · eine Serie von Gildenroben (150 GP) |
+| Schuster | Leistenregister | Schusterbank (P) | Werkzeugleihe · ein Paar Schuhleisten | Rezeptbuch · Wanderstiefel (80 GP) |
+| Sattler | Packmuster | Sattelbock (P) | Meisterberatung · die Passform eines Packsattels | Förderung · Packgeschirr für eine Karawane (150 GP) |
+| Schiffbauer | Werftplan | Modellwerft (P) | Meisterberatung · den Ausbauplan eines Lastkahns | Förderung · die Instandsetzung einer Fähre (250 GP) |
+| Stallmeister und Hufschmiede | Stallregister | Beschlagplatz (P) | Werkzeugleihe · einen Satz Hufmesslehren | Rezeptbuch · Hufpflege und Beschlag (90 GP) |
+| Schreiber | Schriftproben | Kopierstube (P) | Rohstoffrabatt · Tinte und Schreibfedern | Rezeptbuch · Kalligrafie und Buchmalerei (75 GP) |
+| Schmiede | Metallbörse | Schmiedetag (A) | Rohstoffrabatt · Eisen- und Kupferbarren | Förderung · ein schmiedeeisernes Gildentor (200 GP) |
+| Apotheker | Kräuterregister | Apothekenbestellung (A) | Werkzeugleihe · eine Feinwaage | Rezeptbuch · Pflanzliche Heilmittel (125 GP) |
+| Zimmerleute | Holzlager | Abbundplatz (A) | Rohstoffrabatt · Bauholz und Dachschindeln | Förderung · den Ausbau eines Gildenquartiers (250 GP) |
+
+Fabricate/KCTG bleibt ein manueller Kampagnenablauf. Die Themen der Bücher sind Vorschläge. Die SL wählt ein verfügbares Buch aus dem eigenen Bestand aus. Reguläre Preise, Werkzeuge, Ausbildung, Material, Zeit und Rezeptkenntnis aus Büchern bleiben erforderlich, soweit die Leistung keine konkreten Kosten übernimmt. Keine automatische Vergabe, Rezeptfreischaltung oder neue Modulabhängigkeit.
+
+- Rabatte gelten einmalig auf einen Einkauf. Die SL berechnet 10 % bis zum angezeigten Limit ohne Kombination mit weiteren Rabatten.
+- Bei Leihen Gegenstand und Rückgabedatum in der Einlösenotiz festhalten. Rückgabe und offene Reservierungen verwaltet die SL manuell. Der Abenteuerwechsel ersetzt keine Rückgabe.
+- Förderungen decken höchstens die tatsächlich getragenen Materialkosten. Der Dialog prüft die jeweilige Obergrenze. Auch ein Teilbetrag verbraucht die gesamte Einmalbelohnung.
+
+Live-Prüfung in Foundry 14 mit D&D5e 6.1.2
+
+1. Einen vor dem Update verbrauchten Ofentermin prüfen. Der Abenteuerwechsel setzt ihn zurück. Beim Webstuhl bleibt der Buchungsvorrang ohne Zähler.
+2. Beim Schmied für 200 GP Barren höchstens 15 GP Rabatt ansetzen. Für das Gildentor 201 GP ablehnen lassen, 180 GP buchen und nach Rangverlust und Wiederaufstieg die Sperre prüfen.
+3. Bei den Apothekern die Feinwaage mit Rückgabedatum ausleihen und ein Buch einlösen. Spielerbogen, Inventar, Rezeptliste und Sicherung kontrollieren. Die Notiz gehört nur ins SL-Protokoll.
+
+Offline unter Node 22 und Python 3 mit Foundry-Mocks geprüft. Live-Test steht aus.

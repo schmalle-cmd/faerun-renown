@@ -3,6 +3,15 @@ import {rankFor} from './core.mjs';
 
 // Only unmodified campaign grants have a fixed funding ceiling.
 const grants = new Map([
+  ['faction-guild-of-glassblowers-glaziers-and-spectacle-makers',180],
+  ['faction-surveyors-map-and-chart-makers-guild',150],
+  ['faction-guild-of-stonecutters-masons-potters-and-tile-makers',200],
+  ['faction-guild-of-trusted-pewterers-and-casters',120],
+  ['faction-order-of-master-taylors-glovers-and-mercers',150],
+  ['faction-saddlers-and-harness-makers-guild',150],
+  ['faction-order-of-master-shipwrights',250],
+  ['faction-most-careful-order-of-skilled-smiths-and-metalforgers',200],
+  ['faction-carpenters-roofers-and-plaisterers-guild',250],
   ['church-mystra',150],
   ['church-lathander',250],
   ['church-eilistraee',150],

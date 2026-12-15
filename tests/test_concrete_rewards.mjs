@@ -11,12 +11,35 @@ import {makeBackup, validateBackup, planRestore} from '../src/backup.mjs';
 const data = file => JSON.parse(readFileSync(new URL('../data/'+file+'.json', import.meta.url)));
 const catalog = mergeCatalog(data('seed-factions'), data('wiki-organizations'), []);
 const actor = {id:'a', name:'Ada', type:'character', hasPlayerOwner:true};
-assert.equal(Object.keys(CONCRETE_PERKS).length, 23);
+const guilds = new Map([
+  ['faction-bakers-guild', {mode:'adventure', cap:undefined}],
+  ['faction-fellowship-of-bowyers-and-fletchers', {mode:'adventure', cap:undefined}],
+  ['faction-guild-of-glassblowers-glaziers-and-spectacle-makers', {mode:'adventure', cap:180}],
+  ['faction-vintners-distillers-and-brewers-guild', {mode:'adventure', cap:undefined}],
+  ['faction-stationers-guild', {mode:'adventure', cap:undefined}],
+  ['faction-surveyors-map-and-chart-makers-guild', {mode:'adventure', cap:150}],
+  ['faction-splendid-order-of-armorers-locksmiths-and-finesmiths', {mode:'permanent', cap:undefined}],
+  ['faction-guild-of-stonecutters-masons-potters-and-tile-makers', {mode:'permanent', cap:200}],
+  ['faction-guild-of-fine-carvers', {mode:'permanent', cap:undefined}],
+  ['faction-guild-of-trusted-pewterers-and-casters', {mode:'permanent', cap:120}],
+  ['faction-most-excellent-order-of-weavers-and-dyers', {mode:'permanent', cap:undefined}],
+  ['faction-league-of-skinners-and-tanners', {mode:'permanent', cap:undefined}],
+  ['faction-order-of-master-taylors-glovers-and-mercers', {mode:'permanent', cap:150}],
+  ['faction-order-of-cobblers-and-corvisers', {mode:'permanent', cap:undefined}],
+  ['faction-saddlers-and-harness-makers-guild', {mode:'permanent', cap:150}],
+  ['faction-order-of-master-shipwrights', {mode:'permanent', cap:250}],
+  ['faction-stablemasters-and-farriers-guild', {mode:'permanent', cap:undefined}],
+  ['faction-scrivners-scribes-and-clerks-guild', {mode:'permanent', cap:undefined}],
+  ['faction-most-careful-order-of-skilled-smiths-and-metalforgers', {mode:'adventure', cap:200}],
+  ['faction-guild-of-apothecaries-and-physicians', {mode:'adventure', cap:undefined}],
+  ['faction-carpenters-roofers-and-plaisterers-guild', {mode:'adventure', cap:250}],
+]);
+assert.equal(Object.keys(CONCRETE_PERKS).length, 23+guilds.size);
 for (const id of Object.keys(CONCRETE_PERKS)) {
   const faction = catalog.find(f => f.id === id);
   assert.ok(faction, id);
   const perks = rewardsFor(faction, 50);
-  assert.equal(perks[1].usageMode, id === 'emerald-enclave' ? 'manual' : 'adventure');
+  assert.equal(perks[1].usageMode, id === 'emerald-enclave' ? 'manual' : (guilds.get(id)?.mode ?? 'adventure'));
   assert.equal(perks[2].usageMode, 'adventure');
   for (const [i, threshold] of [3,10,25,50].entries()) {
     const ledger = {['a::'+id]:threshold, ['other::'+id]:50};
@@ -89,4 +112,26 @@ for (const [id,cap] of churches) {
   assert.equal(reset.count,1);
   assert.equal(decorateBenefit(rewards[1],reset.state,'a',id).remaining,1);
   assert.throws(()=>changeUsage(reset.state,{...book,perk:rewards[3]}),/verbraucht/);
+}
+
+assert.equal(guilds.size,21);
+for (const [id,{mode,cap}] of guilds) {
+  const guild = catalog.find(f=>f.id===id);
+  const perks = rewardsFor(guild,50);
+  assert.deepEqual(perks.map(p=>p.usageMode),['permanent',mode,'adventure','once'],id);
+  assert.equal(fundingLimit(guild,perks[3]),cap);
+  assert.equal(fundingLimit({...guild,profile:{}},perks[3]),undefined);
+  if (cap) assert.ok(perks[3].description.includes(cap+' GP'));
+  else assert.match(perks[3].description,/Buchstudium/);
+  const favor = perks[2];
+  if (favor.title==='Rohstoffrabatt') assert.match(favor.description,/10 %.*Höchstens \d+ GP.*Nicht mit anderen/);
+  if (favor.title==='Werkzeugleihe') assert.match(favor.description,/drei Tage.*zurückgeben/);
+  let state = {};
+  for (const perk of perks.filter(p=>p.usageMode!=='permanent')) {
+    state=changeUsage(state,{...meta,factionId:id,factionName:guild.name,perk});
+  }
+  const reset=resetAdventure(state,['a'],(_actor,_id,key)=>perks.find(p=>p.id===key));
+  assert.equal(reset.count,mode==='adventure'?2:1);
+  assert.equal(decorateBenefit(favor,reset.state,'a',id).remaining,1);
+  assert.equal(decorateBenefit(rewardsFor(guild,50)[3],reset.state,'a',id).spent,true);
 }

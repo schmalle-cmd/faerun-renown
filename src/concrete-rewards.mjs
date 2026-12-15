@@ -6,8 +6,148 @@ const permanent = reward('permanent', 'Privileg', 'Ab diesem Rang');
 const adventure = reward('adventure', 'Gefallen', 'Einmal pro Abenteuer');
 const manual = reward('manual', 'Reisegefallen', 'Einmal pro Reise');
 const once = reward('once', 'Einmalbelohnung', 'Einmal pro Charakter');
+// Homebrew workshop reservations preserve the former open-ended guild privilege.
+const priority = (title, place) => permanent(title,
+  `Vorrang bei der Buchung für ${place} zum Normaltarif. Höchstens eine offene Reservierung pro Charakter.`);
+const discount = (goods, cap) => adventure('Rohstoffrabatt',
+  `10 % auf einen Einkauf nichtmagischer Rohstoffe aus dieser Auswahl: ${goods}. Höchstens ${cap} GP Ersparnis. Nicht mit anderen Rabatten kombinierbar.`);
+const loan = (item, value) => adventure('Werkzeugleihe',
+  `Für bis zu drei Tage ${item} im Wert von höchstens ${value} GP kostenlos leihen. Danach zurückgeben, Schäden und Verlust ersetzen. Keine Werkzeugübung.`);
+const mentor = (subject, hours) => adventure('Meisterberatung',
+  `Eine Meisterkraft prüft ${subject} für bis zu ${hours === 1 ? 'eine Stunde' : hours+' Stunden'} kostenlos. Keine Zeitverkürzung oder automatische Erfolgszusage.`);
+const book = (topic, value) => once('Rezeptbuch · '+topic,
+  `Ein verfügbares Fachbuch zum Thema „${topic}“ bis ${value} GP kostenlos. Fabricate/KCTG erfordert weiterhin Buchstudium, Ausbildung, Werkzeug, Material und Zeit.`);
+const grant = (project, cap) => once('Meisterprojekt',
+  `Bis ${cap} GP für belegte Materialkosten für ${project}. Die SL genehmigt das Vorhaben vor dem Einkauf. Nur Eigenkosten nach Rabatten zählen.`);
+
 
 export const CONCRETE_PERKS = {
+  'faction-bakers-guild': [
+    permanent('Mehlbörse', 'Tagespreise und Liefertermine regionaler Mühlen kostenlos einsehen.'),
+    adventure('Ofenschicht', 'Einen Backofen für bis zu acht Stunden zur regulären Gebühr reservieren.'),
+    discount('Mehl und Trockenobst', 5),
+    book('Reisegebäck', 60),
+  ],
+  'faction-fellowship-of-bowyers-and-fletchers': [
+    permanent('Holzmuster', 'Kostenlos die Mustersammlung heimischer Hölzer vor Ort vergleichen.'),
+    adventure('Trockenraum', 'Ein Fach im Trockenraum für einen Tag zur regulären Gebühr reservieren.'),
+    loan('eine Holzfeuchtelehre', 10),
+    book('Holzpflege und Oberflächen', 80),
+  ],
+  'faction-guild-of-glassblowers-glaziers-and-spectacle-makers': [
+    permanent('Farblicht', 'Die Glasfarbtafeln im Tageslichtsaal kostenlos nutzen.'),
+    adventure('Glasatelier', 'Einen Arbeitsplatz im Glasatelier für acht Stunden zur regulären Gebühr reservieren.'),
+    mentor('den Entwurf einer Buntglasscheibe', 2),
+    grant('ein öffentliches Glasfenster', 180),
+  ],
+  'faction-vintners-distillers-and-brewers-guild': [
+    permanent('Erntekalender', 'Erntetermine und Lieferlisten der angeschlossenen Höfe kostenlos einsehen.'),
+    adventure('Kellerplatz', 'Einen Stellplatz für ein Fass für einen Tag zur regulären Gebühr buchen.'),
+    loan('eine Mostwaage', 15),
+    book('Festtagsgetränke', 75),
+  ],
+  'faction-stationers-guild': [
+    permanent('Papierproben', 'Das Musterbuch für Papier und Einbände kostenlos vor Ort nutzen.'),
+    adventure('Bindepresse', 'Eine Buchpresse für acht Stunden zur regulären Gebühr buchen.'),
+    discount('Papier, Pergament und Buchleinen', 8),
+    book('Buchbinderei', 90),
+  ],
+  'faction-surveyors-map-and-chart-makers-guild': [
+    permanent('Blattschnitt', 'Das öffentliche Kartenverzeichnis samt Stand der letzten Vermessung kostenlos einsehen.'),
+    adventure('Kartentisch', 'Einen beleuchteten Zeichentisch für acht Stunden zur regulären Gebühr reservieren.'),
+    loan('ein Vermessungsstativ', 25),
+    grant('eine neue Expeditionskarte', 150),
+  ],
+  'faction-splendid-order-of-armorers-locksmiths-and-finesmiths': [
+    permanent('Ziermuster', 'Kostenlos das Archiv für Zierbeschläge vor Ort nutzen.'),
+    priority('Feinwerkbank', 'eine beleuchtete Feinwerkbank'),
+    mentor('den Entwurf einer Schmuckschatulle', 2),
+    book('Zierbeschläge', 120),
+  ],
+  'faction-guild-of-stonecutters-masons-potters-and-tile-makers': [
+    permanent('Glasurwand', 'Gebrannte Farbproben und Fliesenmuster kostenlos vergleichen.'),
+    priority('Brennplatz', 'einen Stellplatz im Gemeinschaftsofen'),
+    discount('Ton und Glasurrohstoffe', 10),
+    grant('ein Bodenmosaik', 200),
+  ],
+  'faction-guild-of-fine-carvers': [
+    permanent('Motivarchiv', 'Vor Ort kostenlos aus Ornamentvorlagen abzeichnen.'),
+    priority('Schnitzbank', 'eine Schnitzbank mit Spannvorrichtung'),
+    loan('einen Satz Formschablonen', 15),
+    book('Reliefs und Intarsien', 100),
+  ],
+  'faction-guild-of-trusted-pewterers-and-casters': [
+    permanent('Formenkatalog', 'Verfügbare Gussformen für Tafelgeschirr kostenlos im Katalog prüfen.'),
+    priority('Gießerei', 'einen beaufsichtigten Gießplatz'),
+    mentor('das Modell eines Zinnbechers', 2),
+    grant('ein Festservice', 120),
+  ],
+  'faction-most-excellent-order-of-weavers-and-dyers': [
+    permanent('Farbkarten', 'Das Archiv der Stoffproben kostenlos vor Ort nutzen.'),
+    priority('Websaal', 'einen Webstuhl'),
+    discount('Garn und Pflanzenfarben', 10),
+    book('Musterweberei', 100),
+  ],
+  'faction-league-of-skinners-and-tanners': [
+    permanent('Lederbörse', 'Kostenlos die Lieferlisten für legal gehandelte Häute einsehen.'),
+    priority('Spannrahmen', 'einen Rahmen zum Trocknen von Leder'),
+    discount('Leder und Gerbstoffe', 12),
+    book('Wetterfestes Reiseleder', 100),
+  ],
+  'faction-order-of-master-taylors-glovers-and-mercers': [
+    permanent('Schnittarchiv', 'Den Katalog käuflicher Schnittbücher kostenlos einsehen.'),
+    priority('Anprobe', 'einen Anproberaum mit Schneiderpuppe'),
+    mentor('den Schnitt eines Reisemantels', 2),
+    grant('eine Serie von Gildenroben', 150),
+  ],
+  'faction-order-of-cobblers-and-corvisers': [
+    permanent('Leistenregister', 'Kostenlos Größen und verfügbare Schuhleisten im Register nachschlagen.'),
+    priority('Schusterbank', 'einen Platz an der Sohlenpresse'),
+    loan('ein Paar Schuhleisten', 10),
+    book('Wanderstiefel', 80),
+  ],
+  'faction-saddlers-and-harness-makers-guild': [
+    permanent('Packmuster', 'Kostenlos Modelle verschiedener Packtaschen vergleichen.'),
+    priority('Sattelbock', 'einen Sattelbock im Anpassungsraum'),
+    mentor('die Passform eines Packsattels', 1),
+    grant('Packgeschirr für eine Karawane', 150),
+  ],
+  'faction-order-of-master-shipwrights': [
+    permanent('Werftplan', 'Freie Liegeplätze und Wartungsfenster kostenlos einsehen.'),
+    priority('Modellwerft', 'einen Arbeitsplatz im Modellsaal'),
+    mentor('den Ausbauplan eines Lastkahns', 3),
+    grant('die Instandsetzung einer Fähre', 250),
+  ],
+  'faction-stablemasters-and-farriers-guild': [
+    permanent('Stallregister', 'Freie Gastboxen und Futterpreise kostenlos einsehen.'),
+    priority('Beschlagplatz', 'einen überdachten Beschlagplatz'),
+    loan('einen Satz Hufmesslehren', 15),
+    book('Hufpflege und Beschlag', 90),
+  ],
+  'faction-scrivners-scribes-and-clerks-guild': [
+    permanent('Schriftproben', 'Das Verzeichnis historischer Schriftstile kostenlos vor Ort nutzen.'),
+    priority('Kopierstube', 'ein Schreibpult mit Vorlagenhalter'),
+    discount('Tinte und Schreibfedern', 5),
+    book('Kalligrafie und Buchmalerei', 75),
+  ],
+  'faction-most-careful-order-of-skilled-smiths-and-metalforgers': [
+    permanent('Metallbörse', 'Tagespreise und Liefertermine für Barren kostenlos einsehen.'),
+    adventure('Schmiedetag', 'Eine Esse mit Amboss für acht Stunden zur regulären Gebühr reservieren.'),
+    discount('Eisen- und Kupferbarren', 15),
+    grant('ein schmiedeeisernes Gildentor', 200),
+  ],
+  'faction-guild-of-apothecaries-and-physicians': [
+    permanent('Kräuterregister', 'Kostenlos Bezugsquellen für zugelassene Heilkräuter nachschlagen.'),
+    adventure('Apothekenbestellung', 'Eine verfügbare Arznei zum normalen Preis für 48 Stunden zurücklegen lassen.'),
+    loan('eine Feinwaage', 20),
+    book('Pflanzliche Heilmittel', 125),
+  ],
+  'faction-carpenters-roofers-and-plaisterers-guild': [
+    permanent('Holzlager', 'Kostenlos das Verzeichnis verfügbarer Bauhölzer mit Lieferfristen einsehen.'),
+    adventure('Abbundplatz', 'Einen überdachten Arbeitsplatz für acht Stunden zur regulären Gebühr buchen.'),
+    discount('Bauholz und Dachschindeln', 15),
+    grant('den Ausbau eines Gildenquartiers', 250),
+  ],
   'church-mystra': [
     permanent('Lesepult des Gewebes', 'Kostenlose Einsicht in das Verzeichnis arkaner Symbole während der Bibliothekszeiten.'),
     adventure('Magische Untersuchung', 'Ein Identify für einen Gegenstand ohne Dienstgebühr. Alle erforderlichen Komponenten stellt der Charakter.'),
