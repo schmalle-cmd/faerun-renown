@@ -1,3 +1,4 @@
+import { validateProfile } from "./editor-data.mjs";
 import { PROFILES, ARCHETYPE_ACTIONS } from "./profiles.mjs";
 /** Pure game logic. No Foundry globals here, so it can be tested with Node. */
 export const THRESHOLDS = [0, 3, 10, 25, 50];
@@ -78,14 +79,20 @@ export const REWARDS = {
   ]
 };
 
-export function rankFor(value, faction) {
+export function rankLadder(faction) {
+  if (faction?.profile) return faction.profile.ranks;
   const profile = PROFILES[faction?.id];
   const thresholds = profile?.classic ? [0,1,3,10,25,50] : THRESHOLDS;
   const titles = profile ? [RANK_NAMES[0], ...profile.ranks] : RANK_NAMES;
-  const n = Math.max(0, Math.trunc(Number(value) || 0));
-  let i = thresholds.length - 1;
-  while (i > 0 && n < thresholds[i]) i--;
-  return { index: i, threshold: thresholds[i], title: titles[i], next: thresholds[i+1] ?? null };
+  return thresholds.map((threshold,i)=>({threshold,title:titles[i]}));
+}
+
+export function rankFor(value, faction) {
+  const ranks=rankLadder(faction);
+  const n=Math.max(0,Math.trunc(Number(value)||0));
+  let i=ranks.length-1;
+  while(i>0 && n<ranks[i].threshold)i--;
+  return {index:i,...ranks[i],next:ranks[i+1]?.threshold??null};
 }
 
 export function yearStatus(f, year = 1492) {
@@ -99,6 +106,7 @@ export function yearStatus(f, year = 1492) {
 }
 
 export function rewardsFor(faction, renown) {
+  if (faction.profile) return faction.profile.perks.map(p=>({...p,unlocked:renown>=p.threshold,origin:"homebrew"}));
   const source = PROFILES[faction.id]?.perks || REWARDS[faction.archetype] || REWARDS.general;
   return [3, 10, 25, 50].map((threshold, i) => ({
     threshold,
@@ -113,7 +121,7 @@ export function rewardsFor(faction, renown) {
 export function factionRules(faction, points=0) {
   const profile = PROFILES[faction.id];
   const actions = profile?.actions || ARCHETYPE_ACTIONS[faction.archetype] || ARCHETYPE_ACTIONS.general;
-  const rules = [
+  const rules = faction.profile ? faction.profile.rules.map(r=>({...r})) : [
     {delta:1, title:"Interessen fördern", reason:actions[0], origin:"DMG 2024"},
     {delta:2, title:"Direkter Auftrag", reason:actions[1], origin:"DMG 2024"},
     {delta:3, title:"Großer Erfolg", reason:actions[2], origin:"DMG 2024"},
@@ -122,8 +130,8 @@ export function factionRules(faction, points=0) {
     {delta:-5, title:"Massiver Verrat", reason:actions[3]+" Besonders schwere Folgen.", origin:"Homebrew"}
   ];
   const n = Math.max(0, Math.trunc(Number(points)||0));
-  if(n>=1) rules.push({delta:1,title:"Downtime",reason:`${10*n} Tage nachweisbare Mitarbeit und Kontaktpflege seit dem letzten Downtime-Gewinn.`,origin:"DMG 2024"});
-  return { individual: !!profile, classic: !!profile?.classic, rules };
+  if(n>=1 && (faction.profile?.downtime ?? true)) rules.push({delta:1,title:"Downtime",reason:`${10*n} Tage nachweisbare Mitarbeit und Kontaktpflege seit dem letzten Downtime-Gewinn.`,origin:"DMG 2024"});
+  return { individual: !!(profile || faction.profile), classic: !faction.profile && !!profile?.classic, rules };
 }
 
 export function normaliseFaction(f) {
@@ -132,7 +140,10 @@ export function normaliseFaction(f) {
   if (!name) return null;
   const id = String(f.id || "").trim();
   if (!/^[a-z0-9][a-z0-9-_]{1,100}$/i.test(id)) return null;
+  let profile;
+  if(f.profile) { try { profile=validateProfile(f.profile); } catch { /* Invalid imported profiles fall back to defaults. */ } }
   return {
+    ...(profile?{profile}:{}),
     id,
     name,
     aliases: Array.isArray(f.aliases) ? f.aliases.filter(a => typeof a === "string").map(a => a.trim().slice(0,150)).filter(Boolean).slice(0,20) : [],

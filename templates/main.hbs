@@ -80,10 +80,11 @@
       <div class="frn-detail-head">
         <div><div class="frn-kicker">{{selectedFaction.region}} · {{selectedFaction.typeLabel}}</div>
           <h2>{{selectedFaction.name}}</h2>
-          <span class="frn-chip">{{selectedFaction.statusLabel}}</span> <span class="frn-chip">{{selectedFaction.originLabel}}</span>
+          <span class="frn-chip">{{selectedFaction.statusLabel}}</span> <span class="frn-chip">{{selectedFaction.originLabel}}</span> {{#if selectedFaction.edited}}<span class="frn-chip">Lokal bearbeitet</span>{{/if}}
         </div>
         {{#if selectedFaction.sourceUrl}}<button type="button" class="frn-secondary frn-small" data-action="openSource" data-url="{{selectedFaction.sourceUrl}}"><i class="fa-solid fa-arrow-up-right-from-square"></i> Quelle</button>{{/if}}
       </div>
+      <button type="button" class="frn-secondary" data-action="editFaction"><i class="fa-solid fa-pen-to-square"></i> Fraktionsprofil bearbeiten</button>
       <p class="frn-description">{{selectedFaction.note}}</p>
       <div class="frn-notice"><i class="fa-solid fa-circle-info"></i> Die Privilegien sind <strong>Homebrew-Vorschläge</strong>, keine offiziell belegten Fraktionsregeln. Freigaben liegen beim DM.</div>
       <div class="frn-subhead"><h3>Renown des Charakters</h3></div>
@@ -112,7 +113,7 @@
         {{/each}}
         {{#if ruleProfile.classic}}<p class="frn-muted">Rangnamen: klassische DMG-2014-Beispiele (1/3/10/25/50). Rangtitel zeigen die Renown-Schwelle, nicht eine automatische Aufnahme oder Beförderung.</p>{{/if}}
       </details>
-      <div class="frn-subhead"><h3>Rangvorteile</h3><span class="frn-muted">3 · 10 · 25 · 50</span></div>
+      <div class="frn-subhead"><h3>Rangvorteile</h3><span class="frn-muted">Kumulativ</span></div>
       <div class="frn-benefits">
         {{#each benefits}}
         <div class="frn-benefit {{#unless unlocked}}locked{{/unless}}">

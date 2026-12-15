@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — Prototyp 0.2.1
+# Faerûn Renown · 1492 DR — Prototyp 0.3.1
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -120,3 +120,11 @@ Quellen: Dungeon Master's Guide 2024, Renown (https://roll20.net/compendium/dnd5
 Das Update-Archiv enthält ausschließlich geänderte Dateien, weder `data/wiki-organizations.json` noch `data/seed-factions.json`. Es setzt den installierten Repository-Stand 0.2.2 voraus. Die 2350 lokal importierten Namen und die Foundry-Welteinstellungen bleiben unverändert. Vor Aktualisierung JSON-Sicherung über den Werkzeugkasten exportieren. Das Testen mit 2350 synthetischen Wiki-Einträgen ersetzt keine Prüfung des tatsächlich importierten Katalogs oder einen Live-Test in Foundry.
 
 Zusatztests: `node tests/test_profiles.mjs`.
+
+## Version 0.3.1 – Fraktionseditor
+
+In der Fraktionsverwaltung eine beliebige Fraktion wählen und **Fraktionsprofil bearbeiten** öffnen. Der Editor erlaubt lokale Änderungen an Name, Region, Typ, Status, Datierung, Aliasnamen, Quellen und Notizen sowie Rängen, Rangvorteilen und Renown-Regeln. Rangschwellen sind eindeutige ganze Zahlen (0–10000); Schwelle 0 ist Pflicht. Vorteile müssen einer positiven Rangschwelle entsprechen. Eigene Regeln gelten als Homebrew; der dynamische Downtime-Vorschlag kann abgeschaltet werden.
+
+Änderungen werden separat im World-Setting `factionOverrides` gespeichert. Fraktions-IDs, Katalogdateien, Ledger und Historie werden nicht verändert. Bestehende Scores werden anhand der neuen Rangschwellen neu interpretiert; auch bereits freigeschaltete Privilegien können sich daher ändern. Die ursprüngliche Fraktion kann nach Bestätigung wiederhergestellt werden. Änderungen gelten nur in der jeweiligen Welt; sie werden nicht automatisch auf GitHub veröffentlicht. Der JSON-Export (Schema 2) enthält auch die Overrides. Ein Backup-Import ist weiterhin nicht implementiert. World-Settings sind keine Vertraulichkeitsgrenze.
+
+Update-Archiv enthält ausschließlich geänderte Dateien, insbesondere keine Dateien unter `data/`. Ausgehend von 0.3.0 in das Git-Repository entpacken und Version v0.3.1 veröffentlichen. Offline-Tests umfassen Profilvalidierung, 2532 synthetische Katalogeinträge, Ansichten, Speichern und Zurücksetzen im Foundry-Mock. Live-Test in Foundry V14 noch ausstehend; der Mock prüft nicht das echte HTML-Rendering.

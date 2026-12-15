@@ -119,3 +119,21 @@
 .frn-rule-panel summary { cursor: pointer; }
 .frn-rule-row { display: grid; grid-template-columns: 48px minmax(0,1fr); gap: 8px; align-items: start; padding: 6px 0; }
 .frn-rule-row p { margin: 2px 0; }
+/* World-specific faction editor */
+.frn-editor-window .window-content {overflow:auto;}
+.frn-editor {display:flex;flex-direction:column;gap:14px;padding:12px;min-height:0;overflow:auto;}
+.frn-editor-section {border:1px solid var(--frn-border,#777);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:9px;}
+.frn-editor h2,.frn-editor h3,.frn-editor p {margin:0;}
+.frn-editor p {font-size:12px;color:var(--frn-muted,#bbb);line-height:1.45;}
+.frn-editor-fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+.frn-editor label {display:flex;flex-direction:column;gap:4px;min-width:0;font-size:12px;}
+.frn-editor input,.frn-editor textarea,.frn-editor select {width:100%;min-width:0;}
+.frn-editor textarea {resize:vertical;min-height:54px;}
+.frn-editor-heading,.frn-editor-footer {display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap;}
+.frn-editor-heading button,.frn-editor-footer button,.frn-editor-row button {width:auto;flex-shrink:0;}
+.frn-editor-row {display:grid;grid-template-columns:88px minmax(0,1fr) 36px;gap:8px;align-items:end;border-top:1px solid var(--frn-border,#777);padding-top:8px;}
+.frn-editor-perk {grid-template-columns:88px minmax(0,1fr) minmax(100px,.5fr) 36px;}
+.frn-editor-wide {grid-column:1/-1;}
+.frn-editor label.frn-editor-check {flex-direction:row;align-items:center;}
+.frn-editor-check input {width:auto;}
+.frn-editor-footer {justify-content:flex-end;position:sticky;bottom:0;padding:8px;background:var(--frn-panel,#253136);border:1px solid var(--frn-border,#777);border-radius:6px;}

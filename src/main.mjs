@@ -1,3 +1,5 @@
+import { FactionEditor } from "./editor.mjs";
+import { applyOverrides } from "./editor-data.mjs";
 import { partyDashboard } from "./dashboard.mjs";
 import { registerSheetIntegration } from "./sheet.mjs";
 import { factionRules, rankFor, yearStatus, rewardsFor, mergeCatalog, updateRenown, normaliseFaction, VALID_ARCHETYPES, filterCatalog, catalogPage, ARCHETYPE_LABELS, ORIGIN_LABELS } from "./core.mjs";
@@ -7,11 +9,12 @@ const ASSET = `modules/${ID}`;
 let builtInFactions = [];
 let wikiFactions = [];
 let app;
+let editor;
 let refreshSheets = () => {};
 
 const readSetting = (key) => game.settings.get(ID, key);
 const writeSetting = (key, value) => game.settings.set(ID, key, value);
-const allFactions = () => mergeCatalog(builtInFactions, wikiFactions, readSetting("customFactions"));
+const allFactions = () => applyOverrides(mergeCatalog(builtInFactions, wikiFactions, readSetting("customFactions")), readSetting("factionOverrides"), normaliseFaction);
 const characters = () => game.actors.filter(a => a.type === "character" && !a.pack).sort((a,b) => a.name.localeCompare(b.name, "de"));
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
@@ -33,6 +36,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       award: this._award,
       chooseRule: this._chooseRule,
       addFaction: this._addFaction,
+      editFaction: this._editFaction,
       exportData: this._exportData,
       openSource: this._openSource
     }
@@ -228,6 +232,24 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     }
   }
 
+  static async _editFaction() {
+    if (!game.user.isGM) return;
+    if (editor?.rendered) { ui.notifications.warn("Bitte zuerst den offenen Fraktionseditor schließen."); return; }
+    const faction = allFactions().find(f=>f.id===this.selectedFactionId);
+    if(!faction) return;
+    const getOverride=()=>readSetting("factionOverrides")[faction.id];
+    const save=async value=>{
+      if(!game.user.isGM)throw new Error("Nur GM.");
+      await writeSetting("factionOverrides",{...readSetting("factionOverrides"),[faction.id]:value});
+    };
+    const reset=async()=>{
+      if(!game.user.isGM)throw new Error("Nur GM.");
+      const next={...readSetting("factionOverrides")};delete next[faction.id];await writeSetting("factionOverrides",next);
+    };
+    editor=new FactionEditor({faction,getOverride,save,reset});
+    return editor.render({force:true});
+  }
+
   static async _addFaction(_event, _target) {
     if (!game.user.isGM) return;
     const root = this.element;
@@ -251,9 +273,10 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
   static _exportData() {
     if (!game.user.isGM) return;
     const payload = {
-      schemaVersion:1, campaignYear: readSetting("campaignYear"),
+      schemaVersion:2, campaignYear: readSetting("campaignYear"),
       exported:new Date().toISOString(),
       customFactions:readSetting("customFactions"),
+      factionOverrides:readSetting("factionOverrides"),
       ledger:readSetting("ledger"), history:readSetting("history")
     };
     const blob = new Blob([JSON.stringify(payload,null,2)], {type:"application/json"});
@@ -275,6 +298,7 @@ Hooks.once("init", () => {
   refreshSheets = registerSheetIntegration({getFactions:allFactions,getLedger:()=>readSetting("ledger"),showPlayers:()=>readSetting("showPlayerRenown")});
   game.settings.register(ID,"campaignYear", {name:"Kampagnenjahr (DR)", hint:"Standard: 1492 DR. Ungeprüfte Wiki-Einträge bleiben als ungeprüft gekennzeichnet.",scope:"world",config:true,type:Number,default:1492,onChange:()=>(app?.rendered && app.render())});
   game.settings.register(ID,"customFactions", {scope:"world",config:false,type:Array,default:[],onChange:()=>{(app?.rendered && app.render());refreshSheets();}});
+  game.settings.register(ID,"factionOverrides", {scope:"world",config:false,type:Object,default:{},onChange:()=>{(app?.rendered && app.render());refreshSheets();}});
   game.settings.register(ID,"ledger", {scope:"world",config:false,type:Object,default:{},onChange:()=>{(app?.rendered && app.render());refreshSheets();}});
   game.settings.register(ID,"history", {scope:"world",config:false,type:Array,default:[],onChange:()=>(app?.rendered && app.render())});
 });

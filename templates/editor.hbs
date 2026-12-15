@@ -1,0 +1,45 @@
+<div class="frn-editor">
+  <header><div class="frn-kicker">{{draft.id}} · {{draft.origin}}</div><h2>Fraktionsprofil bearbeiten</h2><p>Lokale Kampagnensetzung. Fraktions-ID, Renown-Scores und Historie bleiben unverändert.</p></header>
+  <section class="frn-editor-section">
+    <h3>Stammdaten</h3>
+    <div class="frn-editor-fields">
+      <label>Name<input data-field="name" value="{{draft.name}}" maxlength="150"></label>
+      <label>Region / Stadt<input data-field="region" value="{{draft.region}}" maxlength="100"></label>
+      <label>Organisationstyp<select data-field="archetype">{{#each archetypes}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label>Status<select data-field="status1492">{{#each statuses}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label>Gründung (DR, optional)<input type="number" step="1" data-field="startDR" value="{{draft.startDR}}"></label>
+      <label>Auflösung (DR, optional)<input type="number" step="1" data-field="endDR" value="{{draft.endDR}}"></label>
+      <label>Quell-URL (HTTPS)<input data-field="sourceUrl" value="{{draft.sourceUrl}}"></label>
+      <label>Aliasnamen (je Zeile ein Name)<textarea data-field="aliasesText" rows="3">{{draft.aliasesText}}</textarea></label>
+      <label class="frn-editor-wide">Notizen / Quellenbeleg<textarea data-field="note" rows="3" maxlength="400">{{draft.note}}</textarea></label>
+    </div>
+  </section>
+  <section class="frn-editor-section">
+    <div class="frn-editor-heading"><h3>Ränge</h3><button type="button" class="frn-secondary" data-action="addRow" data-kind="ranks"><i class="fa-solid fa-plus"></i> Rang</button></div>
+    <p>Schwelle 0 ist erforderlich. Jede weitere Schwelle muss eindeutig sein. Ränge werden nach Renown sortiert.</p>
+    {{#each draft.profile.ranks}}<div class="frn-editor-row" data-row="ranks">
+      <label>Renown<input type="number" min="0" max="10000" step="1" data-cell="threshold" value="{{threshold}}"></label><label>Rangname<input data-cell="title" value="{{title}}" maxlength="120"></label>
+      <button type="button" class="frn-secondary" data-action="removeRow" data-kind="ranks" data-index="{{@index}}" aria-label="Rang entfernen"><i class="fa-solid fa-trash"></i></button>
+    </div>{{/each}}
+  </section>
+  <section class="frn-editor-section">
+    <div class="frn-editor-heading"><h3>Rangvorteile</h3><button type="button" class="frn-secondary" data-action="addRow" data-kind="perks"><i class="fa-solid fa-plus"></i> Vorteil</button></div>
+    <p>Mehrere Vorteile pro Rang möglich. Jeder Vorteil benötigt eine vorhandene positive Rangschwelle. Vorteile werden kumulativ freigeschaltet.</p>
+    {{#each draft.profile.perks}}<div class="frn-editor-row frn-editor-perk" data-row="perks">
+      <label>Renown<input type="number" min="1" max="10000" step="1" data-cell="threshold" value="{{threshold}}"></label><label>Vorteil<input data-cell="title" value="{{title}}" maxlength="120"></label><label>Typ<input data-cell="type" value="{{type}}" maxlength="60"></label>
+      <button type="button" class="frn-secondary" data-action="removeRow" data-kind="perks" data-index="{{@index}}" aria-label="Vorteil entfernen"><i class="fa-solid fa-trash"></i></button><label class="frn-editor-wide">Beschreibung<textarea data-cell="description" rows="2" maxlength="2000">{{description}}</textarea></label>
+    </div>{{else}}<p>Keine Vorteile definiert.</p>{{/each}}
+  </section>
+  <section class="frn-editor-section">
+    <div class="frn-editor-heading"><h3>Renown-Vergaberegeln</h3><button type="button" class="frn-secondary" data-action="addRow" data-kind="rules"><i class="fa-solid fa-plus"></i> Regel</button></div>
+    <p>Regeln sind Vorschläge, keine automatische Vergabe. Eigene Regeln werden als Homebrew angezeigt.</p>
+    {{#each draft.profile.rules}}<div class="frn-editor-row" data-row="rules">
+      <label>Änderung<input type="number" min="-20" max="20" step="1" data-cell="delta" value="{{delta}}"></label><label>Regelname<input data-cell="title" value="{{title}}" maxlength="120"></label><button type="button" class="frn-secondary" data-action="removeRow" data-kind="rules" data-index="{{@index}}" aria-label="Regel entfernen"><i class="fa-solid fa-trash"></i></button><label class="frn-editor-wide">Begründung / Bedingung<textarea data-cell="reason" rows="2" maxlength="240">{{reason}}</textarea></label>
+    </div>{{else}}<p>Keine Vergaberegeln definiert.</p>{{/each}}
+    <label class="frn-editor-check"><input type="checkbox" data-field="downtime" {{#if draft.profile.downtime}}checked{{/if}}> Dynamischen Downtime-Vorschlag ergänzen (10 × aktueller Renown in Tagen, ab 1 Renown).</label>
+  </section>
+  <footer class="frn-editor-footer">
+    {{#if hasOverride}}<button type="button" class="frn-secondary" data-action="resetFaction"><i class="fa-solid fa-rotate-left"></i> Standard wiederherstellen</button>{{/if}}
+    <button type="button" class="frn-secondary" data-action="cancelEdit">Abbrechen</button><button type="button" data-action="saveFaction"><i class="fa-solid fa-floppy-disk"></i> Speichern</button>
+  </footer>
+</div>
