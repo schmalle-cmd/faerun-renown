@@ -88,16 +88,17 @@
         {{#each statusOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
       </select>
       <div class="frn-catalog-filters">
-        <label>Region<select data-role="region-filter">{{#each regionOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <label>Region (inkl. Unterregionen)<select data-role="region-filter">{{#each regionOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
         <label>Typ<select data-role="type-filter">{{#each typeOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
         <label>Herkunft<select data-role="origin-filter">{{#each originOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <small class="frn-muted">{{geographySummary.located}} geografisch zugeordnet · {{geographySummary.inferred}} präzisiert · {{geographySummary.ambiguous}} mehrdeutig</small>
         <button type="button" class="frn-secondary" data-action="clearFilters">Filter zurücksetzen</button>
       </div>
       <div class="frn-faction-list">
       {{#each factions}}
         <button type="button" class="frn-faction-button {{#if selected}}active{{/if}}" data-action="selectFaction" data-id="{{id}}">
           <span class="frn-faction-name">{{name}}</span>
-          <small>{{region}}</small>
+          <small>{{geography.label}}{{#if geography.inferred}} *{{/if}}</small>
           <span class="frn-mini-status frn-status-{{status}}">{{statusLabel}}</span>
         </button>
       {{else}}
@@ -113,8 +114,11 @@
     <main class="frn-panel frn-detail">
       {{#if selectedFaction}}
       <div class="frn-detail-head">
-        <div><div class="frn-kicker">{{selectedFaction.region}} · {{selectedFaction.typeLabel}}</div>
+        <div><div class="frn-kicker">{{selectedFaction.geography.label}} · {{selectedFaction.typeLabel}}</div>
           <h2>{{selectedFaction.name}}</h2>
+          {{#if selectedFaction.geography.path}}<small class="frn-muted">{{selectedFaction.geography.path}}</small>{{/if}}
+          {{#if selectedFaction.geography.inferred}}<small class="frn-muted">* Geografischer Hinweis aus Wiki-Kategorien; bisherige Region: {{selectedFaction.region}}.</small>{{/if}}
+          {{#if selectedFaction.geography.ambiguous}}<small class="frn-muted">Mehrdeutige Ortsangaben – bisherige Region bleibt erhalten: {{#each selectedFaction.geography.candidates}}{{this}}{{#unless @last}}, {{/unless}}{{/each}}</small>{{/if}}
           <span class="frn-chip">{{selectedFaction.statusLabel}}</span> <span class="frn-chip">{{selectedFaction.originLabel}}</span> {{#if selectedFaction.edited}}<span class="frn-chip">Lokal bearbeitet</span>{{/if}}
         </div>
         {{#if selectedFaction.sourceUrl}}<button type="button" class="frn-secondary frn-small" data-action="openSource" data-url="{{selectedFaction.sourceUrl}}"><i class="fa-solid fa-arrow-up-right-from-square"></i> Quelle</button>{{/if}}

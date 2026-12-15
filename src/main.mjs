@@ -1,3 +1,4 @@
+import {createGeography, geographySummary} from "./geography.mjs";
 import {applyHistoricalEvidence,historicalSummary,applyInferredMetadata,assumedContinuity} from "./history-catalog.mjs";
 import { QuestApp } from "./quest-app.mjs";
 import { BackupApp } from "./backup-app.mjs";
@@ -17,6 +18,8 @@ let wikiFactions = [];
 let historicalEvidence = {};
 let reviewedEvidence = {};
 let inferredMetadata = {};
+let geography = createGeography();
+let geographyHints = {};
 const enriched = records => applyHistoricalEvidence(applyInferredMetadata(records,inferredMetadata,historicalEvidence,reviewedEvidence),historicalEvidence,reviewedEvidence);
 const baseCatalog = () => mergeCatalog(enriched(builtInFactions),enriched(wikiFactions),[]);
 let app;
@@ -27,7 +30,7 @@ let refreshSheets = () => {};
 
 const readSetting = (key) => game.settings.get(ID, key);
 const writeSetting = (key, value) => game.settings.set(ID, key, value);
-const allFactions = () => applyOverrides(mergeCatalog(baseCatalog(), [], readSetting("customFactions")), readSetting("factionOverrides"), normaliseFaction);
+const allFactions = () => applyOverrides(mergeCatalog(baseCatalog(), [], readSetting("customFactions")), readSetting("factionOverrides"), normaliseFaction).map(f=>geography.enrich(f,geographyHints[f.id]));
 const characters = () => game.actors.filter(a => a.type === "character" && !a.pack).sort((a,b) => a.name.localeCompare(b.name, "de"));
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
@@ -106,6 +109,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     return {
       ...base, year, isGM: game.user.isGM,
       historicalSummary: historicalSummary(factions,year,yearStatus),
+      geographySummary: geographySummary(factions),
       dashboardView: this.view === "dashboard",
       groupView: this.view === "group",
       managerView: this.view === "manager",
@@ -126,7 +130,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       })),
       resultCount: matches.length,
       pageNumber: paging.page+1, pageCount:paging.count, hasPrevious:paging.hasPrevious, hasNext:paging.hasNext,
-      regionOptions:optionsFor([...new Set(factions.map(f=>f.region))].sort((a,b)=>a.localeCompare(b,"de")),this.regionFilter),
+      regionOptions:geography.options(factions,this.regionFilter),
       typeOptions:optionsFor(VALID_ARCHETYPES,this.typeFilter,ARCHETYPE_LABELS),
       originOptions:optionsFor(Object.keys(ORIGIN_LABELS),this.originFilter,ORIGIN_LABELS),
       catalogCount: factions.length,
@@ -473,7 +477,7 @@ Hooks.once("ready", async () => {
     if (!seedResp.ok || !wikiResp.ok) throw new Error("Katalog-Datei konnte nicht geladen werden.");
     builtInFactions = await seedResp.json();
     wikiFactions = await wikiResp.json();
-    for (const [file,set] of [["history-evidence.json",v=>historicalEvidence=v],["history-reviewed.json",v=>reviewedEvidence=v],["history-inferred.json",v=>inferredMetadata=v]]) {
+    for (const [file,set] of [["history-evidence.json",v=>historicalEvidence=v],["history-reviewed.json",v=>reviewedEvidence=v],["history-inferred.json",v=>inferredMetadata=v],["geography.json",v=>geography=createGeography(v)],["geography-hints.json",v=>geographyHints=v]]) {
       try {const response=await fetch(`${ASSET}/data/${file}`);if(response.ok)set(await response.json());}
       catch(error){console.warn(`Faerûn Renown: ${file} nicht geladen`,error);}
     }

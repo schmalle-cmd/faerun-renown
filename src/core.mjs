@@ -1,3 +1,4 @@
+import { matchesRegion } from "./geography.mjs";
 import { usagePolicy } from "./usage.mjs";
 import { validateProfile } from "./editor-data.mjs";
 import { PROFILES, ARCHETYPE_ACTIONS } from "./profiles.mjs";
@@ -192,10 +193,10 @@ export function filterCatalog(factions, {query="", status="any", region="any", a
   const terms = searchKey(query).trim().split(/\s+/).filter(Boolean);
   return factions.filter(f => {
     if (status !== "any" && yearStatus(f,year)!==status) return false;
-    if (region !== "any" && f.region!==region) return false;
+    if (!matchesRegion(f,region)) return false;
     if (archetype !== "any" && f.archetype!==archetype) return false;
     if (origin !== "any" && f.origin!==origin) return false;
-    const hay = searchKey([f.name,...(f.aliases || []),f.region,f.archetype,ARCHETYPE_LABELS[f.archetype],f.note].join(" "));
+    const hay = searchKey([f.name,...(f.aliases || []),f.region,...(f.geography?.memberships??[]),f.archetype,ARCHETYPE_LABELS[f.archetype],f.note].join(" "));
     return terms.every(term => hay.includes(term));
   });
 }

@@ -1,0 +1,2041 @@
+{
+  "Toril": {
+    "parents": [],
+    "aliases": [],
+    "level": "world"
+  },
+  "Faerûn": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [
+      "Faerun"
+    ],
+    "level": "continent"
+  },
+  "Northwest Faerûn": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "North Faerûn": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [
+      "Nördliches Faerûn"
+    ],
+    "level": "macro"
+  },
+  "Northeast Faerûn": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "West Faerûn": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Interior Faerûn": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "East Faerûn": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Southwest Faerûn": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "South Faerûn": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Southeast Faerûn": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Sword Coast": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [
+      "Schwertküste"
+    ],
+    "level": "macro"
+  },
+  "Sword Coast North": {
+    "parents": [
+      "Sword Coast",
+      "Northwest Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Western Heartlands": {
+    "parents": [
+      "West Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Eastern Heartlands": {
+    "parents": [
+      "Interior Faerûn",
+      "North Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Lands of Intrigue": {
+    "parents": [
+      "West Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Savage Frontier": {
+    "parents": [
+      "Northwest Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Unapproachable East": {
+    "parents": [
+      "East Faerûn",
+      "Northeast Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Old Empires": {
+    "parents": [
+      "East Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Vilhon Reach": {
+    "parents": [
+      "Interior Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Shining South": {
+    "parents": [
+      "South Faerûn",
+      "Southeast Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Cold Lands": {
+    "parents": [
+      "Northeast Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Bloodstone Lands": {
+    "parents": [
+      "Cold Lands"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Moonsea": {
+    "parents": [
+      "North Faerûn"
+    ],
+    "aliases": [
+      "Mondsee"
+    ],
+    "level": "macro"
+  },
+  "The Vast": {
+    "parents": [
+      "North Faerûn"
+    ],
+    "aliases": [
+      "Vast"
+    ],
+    "level": "local"
+  },
+  "Dragon Coast": {
+    "parents": [
+      "Eastern Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Shining Lands": {
+    "parents": [
+      "Shining South"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Hordelands": {
+    "parents": [
+      "Northeast Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Waterdeep": {
+    "parents": [
+      "Sword Coast North",
+      "Western Heartlands"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Castle Ward (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "Castle Ward of Waterdeep",
+      "Castle Ward (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "Dock Ward (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "Dock Ward of Waterdeep",
+      "Dock Ward (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "North Ward (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "North Ward of Waterdeep",
+      "North Ward (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "Sea Ward (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "Sea Ward of Waterdeep",
+      "Sea Ward (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "Southern Ward (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "Southern Ward of Waterdeep",
+      "Southern Ward (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "Trades Ward (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "Trades Ward of Waterdeep",
+      "Trades Ward (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "Field Ward (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "Field Ward of Waterdeep",
+      "Field Ward (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "City of the Dead (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "City of the Dead of Waterdeep",
+      "City of the Dead (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "Undercliff (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "Undercliff of Waterdeep",
+      "Undercliff (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "Deepwater Harbor (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "Deepwater Harbor of Waterdeep",
+      "Deepwater Harbor (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "Mistshore (Waterdeep)": {
+    "parents": [
+      "Waterdeep"
+    ],
+    "aliases": [
+      "Mistshore of Waterdeep",
+      "Mistshore (Waterdeep)"
+    ],
+    "level": "district"
+  },
+  "Neverwinter": {
+    "parents": [
+      "Sword Coast North"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Blacklake District": {
+    "parents": [
+      "Neverwinter"
+    ],
+    "aliases": [],
+    "level": "district"
+  },
+  "River District (Neverwinter)": {
+    "parents": [
+      "Neverwinter"
+    ],
+    "aliases": [],
+    "level": "district"
+  },
+  "Protector’s Enclave": {
+    "parents": [
+      "Neverwinter"
+    ],
+    "aliases": [],
+    "level": "district"
+  },
+  "Neverdeath Graveyard": {
+    "parents": [
+      "Neverwinter"
+    ],
+    "aliases": [],
+    "level": "district"
+  },
+  "Luskan": {
+    "parents": [
+      "Sword Coast North"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Baldur’s Gate": {
+    "parents": [
+      "Western Heartlands",
+      "Sword Coast"
+    ],
+    "aliases": [
+      "Baldur's Gate"
+    ],
+    "level": "city"
+  },
+  "Upper City (Baldur’s Gate)": {
+    "parents": [
+      "Baldur’s Gate"
+    ],
+    "aliases": [
+      "Upper City"
+    ],
+    "level": "district"
+  },
+  "Lower City (Baldur’s Gate)": {
+    "parents": [
+      "Baldur’s Gate"
+    ],
+    "aliases": [
+      "Lower City"
+    ],
+    "level": "district"
+  },
+  "Outer City (Baldur’s Gate)": {
+    "parents": [
+      "Baldur’s Gate"
+    ],
+    "aliases": [
+      "Outer City"
+    ],
+    "level": "district"
+  },
+  "Little Calimshan (Baldur’s Gate)": {
+    "parents": [
+      "Baldur’s Gate"
+    ],
+    "aliases": [
+      "Little Calimshan"
+    ],
+    "level": "district"
+  },
+  "Seatower (Baldur’s Gate)": {
+    "parents": [
+      "Baldur’s Gate"
+    ],
+    "aliases": [
+      "Seatower"
+    ],
+    "level": "district"
+  },
+  "Daggerford": {
+    "parents": [
+      "Western Heartlands",
+      "Sword Coast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Scornubel": {
+    "parents": [
+      "Western Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Iriaebor": {
+    "parents": [
+      "Western Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Elturel": {
+    "parents": [
+      "Western Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Beregost": {
+    "parents": [
+      "Western Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Nashkel": {
+    "parents": [
+      "Amn"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Elturgard": {
+    "parents": [
+      "Western Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Evereska": {
+    "parents": [
+      "Western Heartlands"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Dessarin Valley": {
+    "parents": [
+      "Savage Frontier"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "High Forest": {
+    "parents": [
+      "Savage Frontier"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Delimbiyr Vale": {
+    "parents": [
+      "Savage Frontier"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Fallen Lands": {
+    "parents": [
+      "Savage Frontier"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Evermoors": {
+    "parents": [
+      "Savage Frontier"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Cold Wood": {
+    "parents": [
+      "Savage Frontier"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Moonlands": {
+    "parents": [
+      "Savage Frontier"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Spine of the World": {
+    "parents": [
+      "Savage Frontier"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Luruar": {
+    "parents": [
+      "Northwest Faerûn"
+    ],
+    "aliases": [
+      "Silver Marches"
+    ],
+    "level": "local"
+  },
+  "Silverymoon": {
+    "parents": [
+      "Luruar"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Everlund": {
+    "parents": [
+      "Luruar"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Sundabar": {
+    "parents": [
+      "Luruar"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Citadel Adbar": {
+    "parents": [
+      "Luruar"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Citadel Felbarr": {
+    "parents": [
+      "Luruar"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Frozenfar": {
+    "parents": [
+      "Northwest Faerûn"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Icewind Dale": {
+    "parents": [
+      "Frozenfar"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Ten Towns": {
+    "parents": [
+      "Icewind Dale"
+    ],
+    "aliases": [
+      "Ten-Towns"
+    ],
+    "level": "local"
+  },
+  "Bryn Shander": {
+    "parents": [
+      "Ten Towns"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Targos": {
+    "parents": [
+      "Ten Towns"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Termalaine": {
+    "parents": [
+      "Ten Towns"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Easthaven": {
+    "parents": [
+      "Ten Towns"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Caer-Dineval": {
+    "parents": [
+      "Ten Towns"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Caer-Konig": {
+    "parents": [
+      "Ten Towns"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Bremen": {
+    "parents": [
+      "Ten Towns"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Dougan’s Hole": {
+    "parents": [
+      "Ten Towns"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Good Mead": {
+    "parents": [
+      "Ten Towns"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Lonelywood": {
+    "parents": [
+      "Ten Towns"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Mirabar": {
+    "parents": [
+      "Northwest Faerûn"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Neverwinter Wood": {
+    "parents": [
+      "Northwest Faerûn"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Moonshae Isles": {
+    "parents": [
+      "Sea of Swords",
+      "Sword Coast"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Corwell": {
+    "parents": [
+      "Moonshae Isles"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Caer Corwell": {
+    "parents": [
+      "Moonshae Isles"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Alaron": {
+    "parents": [
+      "Moonshae Isles"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Gwynneth": {
+    "parents": [
+      "Moonshae Isles"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Moray": {
+    "parents": [
+      "Moonshae Isles"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Snowdown": {
+    "parents": [
+      "Moonshae Isles"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Sea of Swords": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Trackless Sea": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Cormyr": {
+    "parents": [
+      "Eastern Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Sembia": {
+    "parents": [
+      "Eastern Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Dalelands": {
+    "parents": [
+      "Eastern Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Cormanthor": {
+    "parents": [
+      "Eastern Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Cormanthyr": {
+    "parents": [
+      "Eastern Heartlands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Suzail": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Marsember": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Arabel": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Wheloon": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Tilverton": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Eveningstar": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Dhedluk": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Espar": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Immersea": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Waymoot": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Stonelands": {
+    "parents": [
+      "Cormyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Selgaunt": {
+    "parents": [
+      "Sembia"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Saerloon": {
+    "parents": [
+      "Sembia"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Yhaunn": {
+    "parents": [
+      "Sembia"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Ordulin": {
+    "parents": [
+      "Sembia"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Urmlaspyr": {
+    "parents": [
+      "Sembia"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Daerlun": {
+    "parents": [
+      "Sembia"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Archendale": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Daggerdale": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Deepingdale": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Shadowdale": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Mistledale": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Battledale": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Harrowdale": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Scardale": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Featherdale": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Tasseldale": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Dales": {
+    "parents": [
+      "Dalelands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Highmoon": {
+    "parents": [
+      "Deepingdale"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Archenbridge": {
+    "parents": [
+      "Archendale"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Myth Drannor": {
+    "parents": [
+      "Cormanthor"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Kerradunath": {
+    "parents": [
+      "Myth Drannor"
+    ],
+    "aliases": [],
+    "level": "district"
+  },
+  "Zhentil Keep": {
+    "parents": [
+      "Moonsea"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Hillsfar": {
+    "parents": [
+      "Moonsea"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Mulmaster": {
+    "parents": [
+      "Moonsea"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Phlan": {
+    "parents": [
+      "Moonsea"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Melvaunt": {
+    "parents": [
+      "Moonsea"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Thentia": {
+    "parents": [
+      "Moonsea"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Yûlash": {
+    "parents": [
+      "Moonsea"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Thar": {
+    "parents": [
+      "Moonsea"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Ravens Bluff": {
+    "parents": [
+      "The Vast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Tantras": {
+    "parents": [
+      "The Vast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Procampur": {
+    "parents": [
+      "The Vast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Calaunt": {
+    "parents": [
+      "The Vast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Tsurlagol": {
+    "parents": [
+      "The Vast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Sevenecho": {
+    "parents": [
+      "The Vast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Ylraphon": {
+    "parents": [
+      "The Vast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Temple District (Ravens Bluff)": {
+    "parents": [
+      "Ravens Bluff"
+    ],
+    "aliases": [
+      "Temple District of Ravens Bluff"
+    ],
+    "level": "district"
+  },
+  "Uptown District (Ravens Bluff)": {
+    "parents": [
+      "Ravens Bluff"
+    ],
+    "aliases": [
+      "Uptown District of Ravens Bluff"
+    ],
+    "level": "district"
+  },
+  "Harbor District (Ravens Bluff)": {
+    "parents": [
+      "Ravens Bluff"
+    ],
+    "aliases": [
+      "Harbor District of Ravens Bluff"
+    ],
+    "level": "district"
+  },
+  "Merchant District (Ravens Bluff)": {
+    "parents": [
+      "Ravens Bluff"
+    ],
+    "aliases": [
+      "Merchant District of Ravens Bluff"
+    ],
+    "level": "district"
+  },
+  "Market District (Ravens Bluff)": {
+    "parents": [
+      "Ravens Bluff"
+    ],
+    "aliases": [
+      "Market District of Ravens Bluff"
+    ],
+    "level": "district"
+  },
+  "Westgate": {
+    "parents": [
+      "Dragon Coast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Elversult": {
+    "parents": [
+      "Dragon Coast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Teziir": {
+    "parents": [
+      "Dragon Coast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Pros": {
+    "parents": [
+      "Dragon Coast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Ilipur": {
+    "parents": [
+      "Dragon Coast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Amn": {
+    "parents": [
+      "Lands of Intrigue"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Tethyr": {
+    "parents": [
+      "Lands of Intrigue"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Calimshan": {
+    "parents": [
+      "Lands of Intrigue"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Athkatla": {
+    "parents": [
+      "Amn"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Crimmor": {
+    "parents": [
+      "Amn"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Murann": {
+    "parents": [
+      "Amn"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Eshpurta": {
+    "parents": [
+      "Amn"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Purskul": {
+    "parents": [
+      "Amn"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Darromar": {
+    "parents": [
+      "Tethyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Zazesspur": {
+    "parents": [
+      "Tethyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Mosstone": {
+    "parents": [
+      "Tethyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Saradush": {
+    "parents": [
+      "Tethyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Myratma": {
+    "parents": [
+      "Tethyr"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Calimport": {
+    "parents": [
+      "Calimshan"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Almraiven": {
+    "parents": [
+      "Calimshan"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Keltar": {
+    "parents": [
+      "Calimshan"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Memnon": {
+    "parents": [
+      "Calimshan"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Suldolphor": {
+    "parents": [
+      "Calimshan"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Manshaka": {
+    "parents": [
+      "Calimshan"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Volothamp": {
+    "parents": [
+      "Calimshan"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Chult": {
+    "parents": [
+      "Southwest Faerûn"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Port Nyanzaru": {
+    "parents": [
+      "Chult"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Mezro": {
+    "parents": [
+      "Chult"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Omu": {
+    "parents": [
+      "Chult"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Fort Beluarian": {
+    "parents": [
+      "Chult"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Tashalar": {
+    "parents": [
+      "Southwest Faerûn"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Lapaliiya": {
+    "parents": [
+      "Southwest Faerûn"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Halruaa": {
+    "parents": [
+      "Shining South"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Dambrath": {
+    "parents": [
+      "Shining South"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Luiren": {
+    "parents": [
+      "Shining South"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Shaar": {
+    "parents": [
+      "South Faerûn"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Durpar": {
+    "parents": [
+      "Shining Lands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Estagund": {
+    "parents": [
+      "Shining Lands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Var": {
+    "parents": [
+      "Shining Lands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Thay": {
+    "parents": [
+      "Unapproachable East"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Aglarond": {
+    "parents": [
+      "Unapproachable East"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Rashemen": {
+    "parents": [
+      "Unapproachable East"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Thesk": {
+    "parents": [
+      "Unapproachable East"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Impiltur": {
+    "parents": [
+      "Unapproachable East"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Narfell": {
+    "parents": [
+      "Unapproachable East"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Bezantur": {
+    "parents": [
+      "Thay"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Eltabbar": {
+    "parents": [
+      "Thay"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Tyraturos": {
+    "parents": [
+      "Thay"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Surthay": {
+    "parents": [
+      "Thay"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Pyarlados": {
+    "parents": [
+      "Thay"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Velprintalar": {
+    "parents": [
+      "Aglarond"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Yuirwood": {
+    "parents": [
+      "Aglarond"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Mulsantir": {
+    "parents": [
+      "Rashemen"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Urlingwood": {
+    "parents": [
+      "Rashemen"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Immilmar": {
+    "parents": [
+      "Rashemen"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Telflamm": {
+    "parents": [
+      "Thesk"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Phsant": {
+    "parents": [
+      "Thesk"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Two Stars": {
+    "parents": [
+      "Thesk"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Lyrabar": {
+    "parents": [
+      "Impiltur"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Sarshel": {
+    "parents": [
+      "Impiltur"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Hlammach": {
+    "parents": [
+      "Impiltur"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Damara": {
+    "parents": [
+      "Bloodstone Lands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Vaasa": {
+    "parents": [
+      "Bloodstone Lands"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Heliogabalus": {
+    "parents": [
+      "Damara"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Bloodstone Village": {
+    "parents": [
+      "Damara"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Mulhorand": {
+    "parents": [
+      "Old Empires"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Unther": {
+    "parents": [
+      "Old Empires"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Chessenta": {
+    "parents": [
+      "Old Empires"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Tymanther": {
+    "parents": [
+      "Old Empires"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Skuld": {
+    "parents": [
+      "Mulhorand"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Gheldaneth": {
+    "parents": [
+      "Mulhorand"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Airspur": {
+    "parents": [
+      "Chessenta"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Cimbar": {
+    "parents": [
+      "Chessenta"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Soorenar": {
+    "parents": [
+      "Chessenta"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Luthcheq": {
+    "parents": [
+      "Chessenta"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Djerad Thymar": {
+    "parents": [
+      "Tymanther"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Ruinspoke": {
+    "parents": [
+      "Tymanther"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Akanûl": {
+    "parents": [
+      "East Faerûn"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Tymanchebar": {
+    "parents": [
+      "Laerakond"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Laerakond": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [],
+    "level": "continent"
+  },
+  "Turmish": {
+    "parents": [
+      "Vilhon Reach"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Chondath": {
+    "parents": [
+      "Vilhon Reach"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Sespech": {
+    "parents": [
+      "Vilhon Reach"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Hlondeth": {
+    "parents": [
+      "Vilhon Reach"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Chondalwood": {
+    "parents": [
+      "Vilhon Reach"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Alaghôn": {
+    "parents": [
+      "Turmish"
+    ],
+    "aliases": [
+      "Alaghon"
+    ],
+    "level": "city"
+  },
+  "Arrabar": {
+    "parents": [
+      "Chondath"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Hlath": {
+    "parents": [
+      "Chondath"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Reth": {
+    "parents": [
+      "Chondath"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Netheril": {
+    "parents": [
+      "North Faerûn"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Anauroch": {
+    "parents": [
+      "North Faerûn"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "High Moor": {
+    "parents": [
+      "West Faerûn"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Candlekeep": {
+    "parents": [
+      "Sword Coast"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Sea of Fallen Stars": {
+    "parents": [
+      "Faerûn"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Serôs": {
+    "parents": [
+      "Sea of Fallen Stars"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Underdark": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [
+      "Unterreich"
+    ],
+    "level": "macro"
+  },
+  "Northdark": {
+    "parents": [
+      "Underdark"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Upperdark": {
+    "parents": [
+      "Underdark"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Middledark": {
+    "parents": [
+      "Underdark"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Lowerdark": {
+    "parents": [
+      "Underdark"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Deep Wastes": {
+    "parents": [
+      "Underdark"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Darklands": {
+    "parents": [
+      "Underdark"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Shadow Fringe": {
+    "parents": [
+      "Underdark"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Menzoberranzan": {
+    "parents": [
+      "Northdark"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Gracklstugh": {
+    "parents": [
+      "Northdark"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Blingdenstone": {
+    "parents": [
+      "Northdark"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Ched Nasad": {
+    "parents": [
+      "Northdark"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Sschindylryn": {
+    "parents": [
+      "Northdark"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Oryndoll": {
+    "parents": [
+      "Underdark"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Tier Breche": {
+    "parents": [
+      "Menzoberranzan"
+    ],
+    "aliases": [],
+    "level": "district"
+  },
+  "Undermountain": {
+    "parents": [
+      "Waterdeep",
+      "Underdark"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Skullport": {
+    "parents": [
+      "Undermountain"
+    ],
+    "aliases": [],
+    "level": "city"
+  },
+  "Kara-Tur": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [],
+    "level": "continent"
+  },
+  "Zakhara": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [],
+    "level": "continent"
+  },
+  "Maztica": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [],
+    "level": "continent"
+  },
+  "Anchorome": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [],
+    "level": "continent"
+  },
+  "Osse": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [],
+    "level": "continent"
+  },
+  "Katashaka": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [],
+    "level": "continent"
+  },
+  "Utter East": {
+    "parents": [
+      "Toril"
+    ],
+    "aliases": [],
+    "level": "continent"
+  },
+  "North Zakhara": {
+    "parents": [
+      "Zakhara"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Outer Planes": {
+    "parents": [],
+    "aliases": [],
+    "level": "world"
+  },
+  "Nine Hells": {
+    "parents": [
+      "Outer Planes"
+    ],
+    "aliases": [],
+    "level": "macro"
+  },
+  "Avernus": {
+    "parents": [
+      "Nine Hells"
+    ],
+    "aliases": [],
+    "level": "local"
+  },
+  "Astral Plane": {
+    "parents": [],
+    "aliases": [],
+    "level": "world"
+  },
+  "Shadowfell": {
+    "parents": [],
+    "aliases": [],
+    "level": "world"
+  },
+  "Feywild": {
+    "parents": [],
+    "aliases": [],
+    "level": "world"
+  }
+}

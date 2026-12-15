@@ -43,3 +43,7 @@ Separate, nachvollziehbare Metadaten-Inferenz und Adels-Fortbestandsannahme für
 
 ## v0.6.5
 315 Fortbestandsannahmen aus dem gezielten Adelsscan (davon 308 neu). 90 gescannte Familien mit Konflikten bleiben ungeprüft. 1.156 Metadaten-Overlay-Einträge insgesamt; sämtliche bisherigen Felder erhalten. Quell-CSV und lokale Prüfliste sind nicht Teil des Modulpakets. Keine neuen historischen Quellenbelege, keine Änderung von IDs, Basiskatalogen oder Weltdaten.
+
+## v0.6.6 – Geographic Hierarchy
+
+Initial geography graph (281 nodes), 2,284 faction-specific category hint records from the supplied CSV reports. Derived region labels and ancestor filters, no rewrite of raw region fields or historical overlays. Multiple parents permitted; conflicting candidates remain visible without silently assigning a new location. Local edits and custom factions are not refined automatically. See README for examples, references and limitations.
