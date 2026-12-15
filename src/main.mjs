@@ -1,0 +1,231 @@
+import { rankFor, yearStatus, rewardsFor, mergeCatalog, updateRenown, normaliseFaction, VALID_ARCHETYPES } from "./core.mjs";
+
+const ID = "faerun-renown";
+const ASSET = `modules/${ID}`;
+let builtInFactions = [];
+let wikiFactions = [];
+let app;
+
+const readSetting = (key) => game.settings.get(ID, key);
+const writeSetting = (key, value) => game.settings.set(ID, key, value);
+const allFactions = () => mergeCatalog(builtInFactions, wikiFactions, readSetting("customFactions"));
+const characters = () => game.actors.filter(a => a.type === "character" && !a.pack).sort((a,b) => a.name.localeCompare(b.name, "de"));
+
+const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
+
+class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
+  static DEFAULT_OPTIONS = {
+    id: "faerun-renown-manager",
+    classes: ["frn-window"],
+    window: { title: "Faerûn Renown · 1492 DR", resizable: true },
+    position: { width: 1060, height: 710 },
+    actions: {
+      selectFaction: this._selectFaction,
+      award: this._award,
+      addFaction: this._addFaction,
+      exportData: this._exportData,
+      openSource: this._openSource
+    }
+  };
+  static PARTS = { main: { template: `${ASSET}/templates/main.hbs` } };
+
+  constructor(options = {}) {
+    super(options);
+    this.selectedFactionId = "harpers";
+    this.selectedActorId = "";
+    this.search = "";
+    this.filter = "any";
+  }
+
+  async _prepareContext(options) {
+    const base = await super._prepareContext(options);
+    const year = readSetting("campaignYear");
+    const factions = allFactions();
+    const actors = characters();
+    const actor = actors.find(a => a.id === this.selectedActorId) || actors[0];
+    if (actor) this.selectedActorId = actor.id;
+    const selected = factions.find(f => f.id === this.selectedFactionId) || factions[0];
+    if (selected) this.selectedFactionId = selected.id;
+    const ledger = readSetting("ledger");
+    const points = selected && actor ? Math.max(0, Number(ledger[`${actor.id}::${selected.id}`] || 0)) : 0;
+    const ranks = rankFor(points);
+    const match = this.search.trim().toLocaleLowerCase("de");
+    const matches = factions.filter(f => {
+      const status = yearStatus(f, year);
+      if (this.filter !== "any" && status !== this.filter) return false;
+      if (!match) return true;
+      return `${f.name} ${f.region} ${f.archetype}`.toLocaleLowerCase("de").includes(match);
+    });
+    const recent = readSetting("history")
+      .filter(e => e.actorId === actor?.id && e.factionId === selected?.id)
+      .slice(-12).reverse().map(e => ({
+        ...e, signed: e.delta > 0 ? `+${e.delta}` : String(e.delta),
+        when: new Date(e.when).toLocaleString("de-DE")
+      }));
+    return {
+      ...base, year, isGM: game.user.isGM,
+      selectedFaction: selected ? {
+        ...selected,
+        isActive: yearStatus(selected, year) === "active",
+        statusLabel: ({active:"Aktiv (Setzung)", unverified:"Für 1492 ungeprüft", historical:"Historisch", future:"Noch nicht gegründet"})[yearStatus(selected, year)]
+      } : null,
+      factions: matches.slice(0, 140).map(f => ({
+        ...f, selected: f.id === selected?.id,
+        status: yearStatus(f, year),
+        statusLabel: ({active:"1492", unverified:"?", historical:"Historisch", future:"Zukunft"})[yearStatus(f, year)]
+      })),
+      resultCount: matches.length,
+      limited: matches.length > 140,
+      catalogCount: factions.length,
+      importedCount: wikiFactions.length,
+      actors: actors.map(a => ({ id:a.id, name:a.name, selected:a.id===actor?.id })),
+      actorMissing: !actor,
+      actorName: actor?.name || "Kein Charakter gefunden",
+      points,
+      rank: ranks.title,
+      rankStep: ranks.index,
+      nextThreshold: [3,10,25,50].find(t => points < t) || null,
+      benefits: selected ? rewardsFor(selected, points) : [],
+      history: recent,
+      query: this.search,
+      onlyActive: this.filter === "active",
+      statusOptions: [
+        {label:"Alle", value:"any", selected:this.filter==="any"},
+        {label:"Aktiv (Setzung)",value:"active",selected:this.filter==="active"},
+        {label:"Ungeprüft",value:"unverified",selected:this.filter==="unverified"},
+        {label:"Historisch",value:"historical",selected:this.filter==="historical"},
+        {label:"Zukünftig",value:"future",selected:this.filter==="future"}
+      ],
+      archetypes: VALID_ARCHETYPES.map(t=>({id:t, label:t})),
+    };
+  }
+
+  _onRender(context, options) {
+    super._onRender(context, options);
+    const root = this.element;
+    root.querySelector('[data-role="search"]')?.addEventListener("input", event => {
+      this.search = event.target.value;
+      // Small debounce prevents a full 140-row re-render for every keystroke.
+      clearTimeout(this._searchTimer);
+      this._searchTimer = setTimeout(() => this.render(), 180);
+    });
+    root.querySelector('[data-role="filter"]')?.addEventListener("change", event => {
+      this.filter = event.target.value;
+      this.render();
+    });
+    root.querySelector('[data-role="actor"]')?.addEventListener("change", event => {
+      this.selectedActorId = event.target.value;
+      this.render();
+    });
+  }
+
+  static async _selectFaction(_event, target) {
+    this.selectedFactionId = target.dataset.id;
+    await this.render();
+  }
+
+  static async _award(_event, _target) {
+    if (!game.user.isGM) return;
+    const form = this.element;
+    const actorId = form.querySelector('[data-role="actor"]')?.value;
+    const factionId = this.selectedFactionId;
+    const delta = Number(form.querySelector('[data-role="delta"]')?.value);
+    const reason = form.querySelector('[data-role="reason"]')?.value.trim().slice(0, 240) || "Renown-Änderung";
+    try {
+      if (!game.actors.get(actorId)) throw new Error("Charakter nicht gefunden.");
+      if (!allFactions().some(f=>f.id===factionId)) throw new Error("Fraktion nicht gefunden.");
+      const { next, before, after, appliedDelta } = updateRenown(readSetting("ledger"), actorId, factionId, delta);
+      // Only a GM may write these world-level settings.
+      await writeSetting("ledger", next);
+      const history = readSetting("history");
+      history.push({ actorId, factionId, delta:appliedDelta, before, after,
+        reason, when:new Date().toISOString(), gm:game.user.name });
+      await writeSetting("history", history.slice(-600));
+      ui.notifications.info(`Renown: ${before} → ${after} (${appliedDelta > 0?"+":""}${appliedDelta})`);
+      await this.render();
+    } catch (error) {
+      ui.notifications.error(`Renown: ${error.message}`);
+    }
+  }
+
+  static async _addFaction(_event, _target) {
+    if (!game.user.isGM) return;
+    const root = this.element;
+    const name = root.querySelector('[data-role="new-name"]')?.value.trim();
+    const archetype = root.querySelector('[data-role="new-type"]')?.value || "general";
+    const region = root.querySelector('[data-role="new-region"]')?.value.trim() || "Unbekannt";
+    if (!name) return ui.notifications.warn("Bitte einen Fraktionsnamen eingeben.");
+    const id = `custom-${Date.now().toString(36)}-${Math.random().toString(36).slice(2,7)}`;
+    const faction = normaliseFaction({ id, name, archetype, region, status1492:"unverified", origin:"custom" });
+    if (!faction) return ui.notifications.error("Fraktion ist ungültig.");
+    const custom = readSetting("customFactions");
+    await writeSetting("customFactions", [...custom, faction]);
+    this.selectedFactionId = id;
+    this.search = "";
+    this.filter = "any";
+    ui.notifications.info(`Fraktion „${name}“ angelegt.`);
+    await this.render();
+  }
+
+  static _exportData() {
+    if (!game.user.isGM) return;
+    const payload = {
+      schemaVersion:1, campaignYear: readSetting("campaignYear"),
+      exported:new Date().toISOString(),
+      customFactions:readSetting("customFactions"),
+      ledger:readSetting("ledger"), history:readSetting("history")
+    };
+    const blob = new Blob([JSON.stringify(payload,null,2)], {type:"application/json"});
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href=url; link.download="faerun-renown-backup.json";
+    document.body.append(link);link.click();link.remove();
+    setTimeout(()=>URL.revokeObjectURL(url),2000);
+  }
+
+  static _openSource(_event, target) {
+    const url = target.dataset.url;
+    if (url?.startsWith("https://")) window.open(url,"_blank","noopener,noreferrer");
+  }
+}
+
+Hooks.once("init", () => {
+  game.settings.register(ID,"campaignYear", {name:"Kampagnenjahr (DR)", hint:"Standard: 1492 DR. Ungeprüfte Wiki-Einträge bleiben als ungeprüft gekennzeichnet.",scope:"world",config:true,type:Number,default:1492,onChange:()=>app?.render()});
+  game.settings.register(ID,"customFactions", {scope:"world",config:false,type:Array,default:[],onChange:()=>app?.render()});
+  game.settings.register(ID,"ledger", {scope:"world",config:false,type:Object,default:{},onChange:()=>app?.render()});
+  game.settings.register(ID,"history", {scope:"world",config:false,type:Array,default:[],onChange:()=>app?.render()});
+});
+
+Hooks.once("ready", async () => {
+  try {
+    const [seedResp, wikiResp] = await Promise.all([
+      fetch(`${ASSET}/data/seed-factions.json`),
+      fetch(`${ASSET}/data/wiki-organizations.json`)
+    ]);
+    if (!seedResp.ok || !wikiResp.ok) throw new Error("Katalog-Datei konnte nicht geladen werden.");
+    builtInFactions = await seedResp.json();
+    wikiFactions = await wikiResp.json();
+  } catch (error) {
+    console.error("Faerûn Renown: Fehler beim Laden des Katalogs",error);
+    ui.notifications.error("Faerûn Renown: Katalog konnte nicht geladen werden. Browser-Konsole prüfen.");
+  }
+  game.modules.get(ID).api = {
+    open: () => { if (!game.user.isGM) return ui.notifications.warn("Nur für die Spielleitung."); app ??= new RenownApp(); return app.render({force:true}); },
+    getFactions: () => allFactions(),
+    getRenown: (actorId, factionId) => readSetting("ledger")[`${actorId}::${factionId}`] || 0
+  };
+});
+
+// Convenience launcher in the Actors sidebar. The macro/API remains available if a custom theme hides this button.
+Hooks.on("renderActorDirectory", (_app, html) => {
+  if (!game.user?.isGM) return;
+  const root = html instanceof HTMLElement ? html : html?.[0];
+  if (!root || root.querySelector(".frn-open-btn")) return;
+  const header = root.querySelector(".directory-header .header-actions, .directory-header") || root;
+  const button = document.createElement("button");
+  button.type="button";
+  button.className="frn-open-btn";
+  button.innerHTML='<i class="fa-solid fa-shield-halved"></i> Faerûn Renown';
+  button.addEventListener("click", () => game.modules.get(ID)?.api?.open());
+  header.append(button);
+});

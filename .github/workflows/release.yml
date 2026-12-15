@@ -1,0 +1,50 @@
+name: Publish Foundry module
+on:
+  push:
+    tags:
+      - 'v*'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate and test
+        run: |
+          node --check src/main.mjs
+          node --check src/core.mjs
+          node tests/test_core.mjs
+          node tests/test_foundry_mock.mjs
+      - name: Package release
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, zipfile
+          from pathlib import Path
+          tag = os.environ['GITHUB_REF_NAME']
+          base = 'https://github.com/' + os.environ['GITHUB_REPOSITORY']
+          manifest = json.loads(Path('module.json').read_text())
+          if tag != 'v' + manifest['version']:
+              raise SystemExit('Tag does not match module.json version')
+          manifest.update(url=base, manifest=base+'/releases/latest/download/module.json', download=base+'/releases/download/'+tag+'/faerun-renown.zip')
+          out = Path('dist'); out.mkdir(exist_ok=True)
+          (out/'module.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n')
+          with zipfile.ZipFile(out/'faerun-renown.zip', 'w', zipfile.ZIP_DEFLATED) as z:
+              z.write(out/'module.json', 'module.json')
+              z.write('README.md')
+              for folder in ('src','styles','templates','lang','data'):
+                  for p in sorted(Path(folder).rglob('*')):
+                      if p.is_file(): z.write(p, p.as_posix())
+          with zipfile.ZipFile(out/'faerun-renown.zip') as z:
+              assert z.testzip() is None
+              assert z.read('module.json') == (out/'module.json').read_bytes()
+          PY
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/module.json dist/faerun-renown.zip --verify-tag --title "Faerûn Renown $GITHUB_REF_NAME" --generate-notes --latest

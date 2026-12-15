@@ -1,0 +1,100 @@
+<div class="frn-shell">
+  <header class="frn-hero">
+    <div><div class="frn-kicker">FORGOTTEN REALMS · KAMPAGNENJAHR {{year}} DR</div>
+      <h1>Faerûn Renown</h1><p>Fraktionen, Ruf, Rangstufen und Gefallen – ein Werkzeug für die Spielleitung.</p>
+    </div>
+    <div class="frn-hero-stats"><strong>{{catalogCount}}</strong><span>Fraktionen im Katalog</span><small>davon {{importedCount}} Wiki-Importe</small></div>
+  </header>
+  <div class="frn-three-col">
+    <aside class="frn-panel frn-factions">
+      <div class="frn-panel-head"><h2>Fraktionen</h2><span class="frn-count">{{resultCount}} Treffer</span></div>
+      <input data-role="search" type="search" value="{{query}}" placeholder="Name, Region, Typ …" aria-label="Fraktionen suchen" />
+      <select data-role="filter" aria-label="Filter für das Jahr {{year}} DR">
+        {{#each statusOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+      <div class="frn-faction-list">
+      {{#each factions}}
+        <button type="button" class="frn-faction-button {{#if selected}}active{{/if}}" data-action="selectFaction" data-id="{{id}}">
+          <span class="frn-faction-name">{{name}}</span>
+          <small>{{region}}</small>
+          <span class="frn-mini-status frn-status-{{status}}">{{statusLabel}}</span>
+        </button>
+      {{else}}
+        <div class="frn-empty">Keine passenden Fraktionen.</div>
+      {{/each}}
+      </div>
+      {{#if limited}}<p class="frn-hint">Nur die ersten 140 Treffer angezeigt. Mit der Suche weiter eingrenzen.</p>{{/if}}
+    </aside>
+    <main class="frn-panel frn-detail">
+      {{#if selectedFaction}}
+      <div class="frn-detail-head">
+        <div><div class="frn-kicker">{{selectedFaction.region}} · {{selectedFaction.archetype}}</div>
+          <h2>{{selectedFaction.name}}</h2>
+          <span class="frn-chip">{{selectedFaction.statusLabel}}</span>
+        </div>
+        {{#if selectedFaction.sourceUrl}}<button type="button" class="frn-secondary frn-small" data-action="openSource" data-url="{{selectedFaction.sourceUrl}}"><i class="fa-solid fa-arrow-up-right-from-square"></i> Wiki</button>{{/if}}
+      </div>
+      <p class="frn-description">{{selectedFaction.note}}</p>
+      <div class="frn-notice"><i class="fa-solid fa-circle-info"></i> Die Privilegien sind <strong>Homebrew-Vorschläge</strong>, keine offiziell belegten Fraktionsregeln. Freigaben liegen beim DM.</div>
+      <div class="frn-subhead"><h3>Renown des Charakters</h3></div>
+      {{#unless actorMissing}}
+      <div class="frn-controls">
+        <label for="frn-actor-choice">Charakter</label>
+        <select id="frn-actor-choice" data-role="actor">
+          {{#each actors}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{name}}</option>{{/each}}
+        </select>
+      </div>
+      <div class="frn-renown-card">
+        <div><span class="frn-muted">Aktueller Rang</span><strong>{{rank}}</strong>{{#if nextThreshold}}<small>Nächste Schwelle: {{nextThreshold}}</small>{{else}}<small>Höchste Schwelle erreicht</small>{{/if}}</div>
+        <div class="frn-points">{{points}}<small>Renown</small></div>
+      </div>
+      <div class="frn-award">
+        <div class="frn-field"><label>Änderung</label><input data-role="delta" type="number" min="-20" max="20" step="1" value="2" /></div>
+        <div class="frn-field frn-grow"><label>Begründung (Historie)</label><input data-role="reason" type="text" maxlength="240" placeholder="z. B. Fraktionsauftrag abgeschlossen" /></div>
+        <button type="button" data-action="award"><i class="fa-solid fa-plus-minus"></i> Anwenden</button>
+      </div>
+      {{else}}<div class="frn-empty">Lege zuerst einen Charakter-Actor in Foundry an.</div>{{/unless}}
+      <div class="frn-subhead"><h3>Rangvorteile</h3><span class="frn-muted">3 · 10 · 25 · 50</span></div>
+      <div class="frn-benefits">
+        {{#each benefits}}
+        <div class="frn-benefit {{#unless unlocked}}locked{{/unless}}">
+          <div class="frn-level">{{threshold}}</div>
+          <div class="frn-benefit-body"><strong>{{title}}</strong><small>{{type}} · Homebrew</small><p>{{description}}</p></div>
+          <i class="fa-solid {{#if unlocked}}fa-lock-open{{else}}fa-lock{{/if}}"></i>
+        </div>
+        {{/each}}
+      </div>
+      <div class="frn-subhead"><h3>Letzte Änderungen</h3></div>
+      <div class="frn-history">
+      {{#each history}}<div><span class="frn-history-delta">{{signed}}</span><span>{{reason}}<small>{{when}} · {{gm}}</small></span><strong>{{after}}</strong></div>
+      {{else}}<p class="frn-empty">Noch keine Renown-Änderungen für diese Kombination.</p>{{/each}}
+      </div>
+      {{else}}<p>Fraktionskatalog ist leer. Bitte Seed-Daten prüfen.</p>{{/if}}
+    </main>
+    <aside class="frn-panel frn-actions">
+      <div class="frn-panel-head"><h2>Werkzeugkasten</h2></div>
+      <div class="frn-action-block">
+        <h3>Fraktion ergänzen</h3>
+        <p>Eigene Organisationen werden direkt in dieser Foundry-Welt gespeichert.</p>
+        <label>Name</label><input data-role="new-name" type="text" maxlength="150" placeholder="z. B. Graumantel-Gilde" />
+        <label>Region</label><input data-role="new-region" type="text" maxlength="100" placeholder="Waterdeep" />
+        <label>Archetyp</label>
+        <select data-role="new-type">{{#each archetypes}}<option value="{{id}}">{{label}}</option>{{/each}}</select>
+        <button type="button" data-action="addFaction"><i class="fa-solid fa-plus"></i> Fraktion anlegen</button>
+      </div>
+      <div class="frn-action-block">
+        <h3>Sicherung</h3>
+        <p>Exportiert eigene Fraktionen, Renown-Werte und Historie als JSON. Der große Wiki-Katalog bleibt in den Moduldateien.</p>
+        <button type="button" class="frn-secondary" data-action="exportData"><i class="fa-solid fa-download"></i> JSON exportieren</button>
+      </div>
+      <div class="frn-action-block frn-legend">
+        <h3>Epoche · 1492 DR</h3>
+        <p><span class="frn-legend-dot active"></span> Aktiv (bewusste Kampagnensetzung)</p>
+        <p><span class="frn-legend-dot unverified"></span> Historische Einordnung ungeprüft</p>
+        <p><span class="frn-legend-dot historical"></span> Zu diesem Zeitpunkt bereits aufgelöst</p>
+        <p>Aus dem Wiki importierte Einträge sind zunächst <strong>ungeprüft</strong> – die Zugehörigkeit zur Kategorie beweist keine Aktivität im Jahr 1492.</p>
+      </div>
+      <small class="frn-bottom-note">Prototyp 0.1.0 · Spielleitungsansicht · Kein automatisches Ändern von Charakterwerten oder Inventaren</small>
+    </aside>
+  </div>
+</div>

@@ -1,2 +1,110 @@
-# faerun-renown
-Faction and Renown management for Forgotten Realms campaigns in Foundry VTT.
+# Faerûn Renown · 1492 DR — Prototyp 0.1.0
+
+Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
+
+> **Wichtig:** Das ist ein entwickelter Prototyp. JavaScript und Daten wurden offline geprüft, **nicht** in einer laufenden Foundry-V14-Instanz getestet. Vor Benutzung in einer echten Kampagnenwelt zuerst in einer Testwelt ausprobieren.
+
+## Installation über Manifest (empfohlen)
+
+Im Foundry-Setup unter **Add-on Modules → Install Module** folgende Manifest-URL einfügen:
+
+```text
+https://github.com/schmalle-cmd/faerun-renown/releases/latest/download/module.json
+```
+
+Nach Installation in der Testwelt aktivieren. Zugriff auf das Foundry-Setup ist erforderlich.
+
+## Manuelle Installation
+
+1. Foundry beenden oder sicherstellen, dass die Testwelt geschlossen ist.
+2. Den Ordner `faerun-renown` vollständig nach **`<Foundry-UserData>/Data/modules/faerun-renown/`** kopieren. Die Datei `module.json` muss direkt im Ordner liegen.
+3. Foundry starten, eine D&D-5e-Testwelt öffnen und in **Module verwalten** „Faerûn Renown · 1492 DR“ aktivieren.
+4. **Als GM** im **Actors-/Charaktere-Reiter** auf „Faerûn Renown“ klicken. Wenn dein Foundry-Thema den Button nicht zeigt, nutze ein **Script-Makro**:
+
+   ```js
+   game.modules.get('faerun-renown').api.open();
+   ```
+
+5. In der Oberfläche eine Fraktion und einen Charakter wählen, Renown ändern (z. B. `+2` mit Begründung). Der Stand und ein Änderungsprotokoll werden als World-Settings gespeichert.
+
+**Keine externe API oder Konten benötigt.** Der kleine Startkatalog enthält 23 Beispielorganisationen und Kampagneneinträge. Weitere lassen sich im UI hinzufügen.
+
+## Ganzen Wiki-Katalog importieren
+
+Die Kategorie [Organizations in Faerûn](https://forgottenrealms.fandom.com/wiki/Category:Organizations_in_Faer%C3%BBn) enthält zahlreiche Organisationsseiten und Unterkategorien. Die aktuelle ZIP **enthält noch keinen vollständigen Abruf** – die automatisch importierte Datendatei `data/wiki-organizations.json` startet leer.
+
+Das mitgelieferte Skript lädt auf **deinem eigenen Rechner mit Internetzugang** öffentlich zugängliche **Seitentitel und Links**, auch rekursiv aus Unterkategorien. Es kopiert bewusst **keine Wiki-Artikeltexte oder Bilder** und behauptet nicht, alle diese Gruppen seien 1492 DR aktiv.
+
+Im Ordner `faerun-renown` ausführen:
+
+```bash
+python3 tools/import_forgotten_realms_wiki.py --out data/wiki-organizations.json
+```
+
+Falls die Fandom-API abrufbar ist, zeigt das Skript den Fortschritt an. **Bei API-Blockade, Rate Limit oder Fehler wird die bisherige Datei nicht überschrieben.** Es gibt keinen Umgehungsmechanismus für Zugriffsbeschränkungen. Nach erfolgreichem Import Moduldatei aktualisieren und Foundry neu starten. Mit `--help` erhältst du weitere Optionen. Rekursion kann sehr viele Seiten sammeln und umfasst möglicherweise auch übergeordnete Organisationen außerhalb der gesuchten Epoche. Dubletten oder historische Ungenauigkeiten müssen wir schrittweise bereinigen.
+
+Der Eintrag `status1492: "unverified"` ist bei allen importierten Artikeln absichtlich gesetzt. Für eine Veröffentlichung mit besserem Katalog brauchen wir anschließend eine überprüfte historische Datierung, korrekte Kategorien, Schreibweisen und Quellen.
+
+## Datenspeicherung / Datenschutz
+
+- **Eigene Fraktionen:** World-Setting `customFactions`.
+- **Renown je Actor/Fraktion:** World-Setting `ledger`.
+- **Letzte 600 Änderungen:** World-Setting `history`.
+- **Wiki und Starterfraktionen:** Statische Moduldateien.
+- Nur der **GM** kann das Verwaltungsfenster über die vorgesehenen Bedienelemente öffnen und Werte verändern. World-Settings sind **keine Vertraulichkeitsgrenze**: Technisch versierte Mitspieler könnten möglicherweise Daten einsehen. Für wirklich geheime GM-Daten wäre eine spätere GM-only-Persistenzlösung erforderlich.
+- Der **JSON-Export** sichert eigene Fraktionen, Werte und Historie. **Import dieser Sicherungsdatei** ist in 0.1.0 noch nicht implementiert; sie bleibt als Datensicherung und Austauschformat hilfreich.
+
+## Ränge und Belohnungen
+
+| Renown | Vorschlag für die Rangstufe |
+|---:|---|
+| 0 | Außenstehend |
+| 3 | Bekannt |
+| 10 | Bewährt |
+| 25 | Einflussreich |
+| 50 | Führungsrang |
+
+Die Schwellen orientieren sich am Renown-System für D&D 5e. **Rangtitel und sämtliche vom Modul generierten Vorteile sind eigene, nichtkanonische Vorschläge.** Je nach Fraktion können zusätzliche Voraussetzungen (Stufe, Missionen, Mitgliedschaft) erforderlich sein; diese werden noch nicht automatisiert. Ein angezeigter Vorteil vergibt keinen magischen Gegenstand und verändert keine Actor-Daten oder Charakterwerte. Belohnungen erscheinen zunächst als anwendbare DM-Vorschläge.
+
+Archetypen: `general`, `intrigue`, `military`, `magic`, `nature`, `faith`, `trade`, `criminal`, `noble`, `scholarly`, `mercenary`, `cult`.
+
+## Tests
+
+```bash
+node --check src/main.mjs
+node tests/test_core.mjs
+```
+
+Optionaler Offline-Importtest:
+
+```bash
+printf 'Harpers\nZhentarim\n' >/tmp/frn-titles.txt
+python3 tools/import_forgotten_realms_wiki.py --titles-file /tmp/frn-titles.txt --out /tmp/frn-test.json
+```
+
+## Nächste Ausbaustufen
+
+- **0.2:** Kompletter Wiki-Titelimport und Datenreinigung, Statusprüfungen für 1492 DR, regionenspezifische Filter, Dublettenabgleich.
+- **0.3:** Individuell editierbare Fraktionsränge und Belohnungen, mehrere Belohnungen pro Stufe, Voraussetzungen, Rang-vs.-Renown-Trennung.
+- **0.4:** Mehrfachvergabe an eine Gruppe, zurücknehmbare Einträge, Suche in Historie, Import/Restore.
+- **0.5:** Optional Actor-Sheet-Panel, Quest-Integrationen, Berechtigungsmodell für Spieler.
+- **1.0:** Dokumentierte Fraktionsdaten und geprüfte Foundry-Kompatibilität für Veröffentlichung.
+
+## Quellen und Lizenzvorbehalt
+
+- Foundry-Modulentwicklung: https://foundryvtt.com/article/module-development/
+- Foundry-V14-API: https://foundryvtt.com/api/v14/
+- Renown-Regelbeispiele: https://roll20.net/compendium/dnd5e/Rules:Renown
+- Forgotten Realms Wiki, Kategorie: https://forgottenrealms.fandom.com/wiki/Category:Organizations_in_Faer%C3%BBn
+
+Organisationsnamen und Weblinks werden zur Referenzierung der Quellen genutzt. **Keine Texte oder Grafiken aus dem Wiki werden in den Katalog übertragen.** Eigene Beschreibungen und sämtliche Belohnungstexte sind neu formuliert. Vor einer öffentlichen Veröffentlichung muss die konkrete Nutzung von geschützten Eigennamen, Marken und ggf. lizenziertem Inhalt noch separat bewertet werden. Es ist kein offizielles D&D-Produkt.
+
+Zusätzlicher Starttest ohne echte Foundry-Installation:
+
+```bash
+node tests/test_foundry_mock.mjs
+```
+
+## Releases erstellen
+
+Version in `module.json` aktualisieren (inklusive `download`-URL mit passendem Tag), committen und auf `main` pushen. Anschließend den passenden Tag `vX.Y.Z` pushen. GitHub Actions prüft das Modul und veröffentlicht `module.json` und `faerun-renown.zip` als Release-Assets. Der Tag muss exakt zur Version passen.

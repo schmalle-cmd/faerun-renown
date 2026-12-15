@@ -1,0 +1,148 @@
+/** Pure game logic. No Foundry globals here, so it can be tested with Node. */
+export const THRESHOLDS = [0, 3, 10, 25, 50];
+export const RANK_NAMES = ["Außenstehend", "Bekannt", "Bewährt", "Einflussreich", "Führungsrang"];
+export const VALID_ARCHETYPES = ["general", "intrigue", "military", "magic", "nature", "faith", "trade", "criminal", "noble", "scholarly", "mercenary", "cult"];
+export const REWARDS = {
+  general: [
+    ["Lokaler Kontakt", "Ein einfacher Ansprechpartner innerhalb von {name} kann Hinweise oder Kontakte vermitteln.", "Kontakt"],
+    ["Unterstützung", "Eine begrenzte Gefälligkeit oder lokale Unterstützung durch {name}.", "Gefallen"],
+    ["Priorität", "Bevorzugte Unterstützung bei wichtigen Anliegen der Organisation.", "Privileg"],
+    ["Einfluss", "Kann ausgewählte Ressourcen von {name} für eine größere Unternehmung anfragen; Entscheidung beim SL.", "Privileg"]
+  ],
+  intrigue: [
+    ["Informant", "Ein lokaler Informant von {name} ist erreichbar.", "Kontakt"],
+    ["Verdeckte Nachricht", "Einmal je Abenteuer eine diskrete Informationsanfrage stellen.", "Gefallen"],
+    ["Sicheres Haus", "Zugang zu einem geschützten Treffpunkt und vertraulichen Briefwegen.", "Privileg"],
+    ["Eigenes Netzwerk", "Kann im Auftrag von {name} ein kleines Netz von Kontaktpersonen koordinieren.", "Privileg"]
+  ],
+  military: [
+    ["Garnisonskontakt", "Eine freundliche Ansprechperson in einem Stützpunkt von {name}.", "Kontakt"],
+    ["Versorgungsnachschub", "Bei genehmigten Einsätzen einfache nichtmagische Versorgung anfordern.", "Gefallen"],
+    ["Begleitschutz", "Bei passender Mission begrenzte Unterstützung durch ausgebildete Kräfte beantragen.", "Gefallen"],
+    ["Befehlsbefugnis", "Kann im Rahmen einer Mission eigene Kräfte von {name} führen; SL-Entscheid.", "Privileg"]
+  ],
+  magic: [
+    ["Arkaner Kontakt", "Kontakt zu einem kundigen Mitglied von {name}.", "Kontakt"],
+    ["Schriftrollendienst", "Kann begrenzte magische Forschung oder eine einfache Schriftrolle anfragen.", "Gefallen"],
+    ["Forschungszugang", "Zugang zu ausgewählten Archiven, Laboren und Fachleuten.", "Privileg"],
+    ["Arkaner Auftrag", "Kann eine größere Untersuchung oder Unterstützung durch Fachmagier anregen.", "Privileg"]
+  ],
+  nature: [
+    ["Pfadfinderkontakt", "Kontakt zu ortskundigen Mitgliedern von {name}.", "Kontakt"],
+    ["Sicherer Pfad", "Einmal je Reise eine Empfehlung zu Gefahren oder sicheren Wegen erhalten.", "Gefallen"],
+    ["Naturrefugium", "Zugang zu geschützten Lagern, Heilern oder Hütern.", "Privileg"],
+    ["Ruf der Hüter", "Kann ein wichtiges Anliegen im Netzwerk von {name} priorisieren lassen.", "Privileg"]
+  ],
+  faith: [
+    ["Tempelgast", "Einfachen Schutz, Rat und Unterkunft bei einer passenden Gemeinde erhalten.", "Kontakt"],
+    ["Seelsorge", "Eine kleine religiöse Dienstleistung oder Fürsprache erbitten.", "Gefallen"],
+    ["Heilige Zuflucht", "Zugang zu ausgewählten Heilkundigen oder geschützten Orten.", "Privileg"],
+    ["Hohe Fürsprache", "Ein bedeutsames Anliegen vor leitende Vertreter bringen.", "Privileg"]
+  ],
+  trade: [
+    ["Händlerkontakt", "Ein verlässlicher Händlerkontakt von {name}.", "Kontakt"],
+    ["Handelsvorteil", "Bevorzugten Zugang zu Waren oder Transportangeboten anfragen.", "Gefallen"],
+    ["Logistiknetz", "Vermittlung eines begrenzten Transports oder einer Handelsroute.", "Privileg"],
+    ["Handelsautorität", "Kann strategische Handelsunterstützung innerhalb von {name} beantragen.", "Privileg"]
+  ],
+  criminal: [
+    ["Diskreter Kontakt", "Ein Verbindungsmann im Milieu von {name}.", "Kontakt"],
+    ["Schwarzmarkt", "Unter Auflagen Zugang zu seltenen, nicht zwingend legalen Gütern.", "Gefallen"],
+    ["Verdeckter Transport", "Kann unauffälligen Transport oder Verstecke organisieren lassen.", "Privileg"],
+    ["Schattenmacht", "Darf wichtige Geschäfte von {name} mitgestalten; mit erheblichen Risiken.", "Privileg"]
+  ],
+  noble: [
+    ["Empfang", "Einladung zu ausgewählten gesellschaftlichen Veranstaltungen.", "Kontakt"],
+    ["Empfehlungsschreiben", "Einmal je Abenteuer ein Schreiben für ein konkretes Anliegen erbitten.", "Gefallen"],
+    ["Hofzugang", "Vermittlung einer Audienz bei hochrangigen Verbündeten.", "Privileg"],
+    ["Politischer Einfluss", "Darf ein größeres Anliegen in die Agenda von {name} einbringen.", "Privileg"]
+  ],
+  scholarly: [
+    ["Bibliothekskontakt", "Eine kundige Person hilft mit öffentlichen Aufzeichnungen.", "Kontakt"],
+    ["Recherchehilfe", "Einmal je Abenteuer eine anspruchsvollere Recherche anfragen.", "Gefallen"],
+    ["Sonderarchiv", "Zugang zu beaufsichtigten Spezialbeständen.", "Privileg"],
+    ["Forschungsauftrag", "Kann eine größere Forschungsgruppe um Unterstützung bitten.", "Privileg"]
+  ],
+  mercenary: [
+    ["Quartiermeisterkontakt", "Vermittlung von Ausrüstung und Logis im Umfeld von {name}.", "Kontakt"],
+    ["Auftragsvermittlung", "Zugang zu ausgewählten Verträgen und Auftraggebern.", "Gefallen"],
+    ["Söldnerhilfe", "Unter Bedingungen eine kleine Eskorte oder Fachkraft anfragen.", "Gefallen"],
+    ["Kompaniekommando", "Kann eine Einheit im Rahmen einer vereinbarten Mission führen.", "Privileg"]
+  ],
+  cult: [
+    ["Geheimer Kontakt", "Eine eingeschworene Verbindungsperson von {name}.", "Kontakt"],
+    ["Ritueller Zugang", "Zugang zu einfachen Lehren und ausgewählten Ritualorten.", "Privileg"],
+    ["Innerer Kreis", "Einfluss bei einem begrenzten Kreis von Eingeweihten.", "Privileg"],
+    ["Geheimer Auftrag", "Kann eine größere Operation von {name} anstoßen, mit hohem Risiko.", "Privileg"]
+  ]
+};
+
+export function rankFor(value) {
+  const n = Math.max(0, Math.trunc(Number(value) || 0));
+  let i = THRESHOLDS.length - 1;
+  while (i > 0 && n < THRESHOLDS[i]) i--;
+  return { index: i, threshold: THRESHOLDS[i], title: RANK_NAMES[i] };
+}
+
+export function yearStatus(f, year = 1492) {
+  const start = f.startDR == null ? null : Number(f.startDR);
+  const end = f.endDR == null ? null : Number(f.endDR);
+  if (Number.isFinite(start) && start !== null && start > year) return "future";
+  if (Number.isFinite(end) && end !== null && end < year) return "historical";
+  if (f.status1492 === "historical") return "historical";
+  if (f.status1492 === "active") return "active";
+  return "unverified";
+}
+
+export function rewardsFor(faction, renown) {
+  const source = REWARDS[faction.archetype] || REWARDS.general;
+  return [3, 10, 25, 50].map((threshold, i) => ({
+    threshold,
+    title: source[i][0],
+    description: source[i][1].replaceAll("{name}", faction.name),
+    type: source[i][2],
+    unlocked: renown >= threshold,
+    origin: "homebrew"
+  }));
+}
+
+export function normaliseFaction(f) {
+  if (typeof f !== "object" || !f || typeof f.name !== "string") return null;
+  const name = f.name.trim().slice(0, 150);
+  if (!name) return null;
+  const id = String(f.id || "").trim();
+  if (!/^[a-z0-9][a-z0-9-_]{1,100}$/i.test(id)) return null;
+  return {
+    id,
+    name,
+    archetype: VALID_ARCHETYPES.includes(f.archetype) ? f.archetype : "general",
+    region: String(f.region || "Unbekannt").slice(0, 100),
+    status1492: ["active", "historical", "unverified"].includes(f.status1492) ? f.status1492 : "unverified",
+    startDR: Number.isInteger(f.startDR) ? f.startDR : null,
+    endDR: Number.isInteger(f.endDR) ? f.endDR : null,
+    sourceUrl: /^https:\/\//.test(String(f.sourceUrl || "")) ? f.sourceUrl : "",
+    note: String(f.note || "").slice(0, 400),
+    origin: ["curated", "wiki-import", "custom"].includes(f.origin) ? f.origin : "custom"
+  };
+}
+
+export function mergeCatalog(seed, wiki, custom) {
+  const map = new Map();
+  // Custom entries can override imported and curated entries with the same id.
+  for (const f of [...seed, ...wiki, ...custom]) {
+    const clean = normaliseFaction(f);
+    if (clean) map.set(clean.id, clean);
+  }
+  return Array.from(map.values()).sort((a,b) => a.name.localeCompare(b.name, "de"));
+}
+
+export function updateRenown(ledger, actorId, factionId, delta) {
+  if (!actorId || !factionId || !Number.isInteger(delta) || delta < -20 || delta > 20 || delta === 0) {
+    throw new Error("Ungültige Renown-Änderung (nur ganze Werte von -20 bis +20, ohne 0).");
+  }
+  const key = `${actorId}::${factionId}`;
+  const before = Math.max(0, Math.trunc(Number(ledger[key]) || 0));
+  const after = Math.max(0, Math.min(10000, before + delta));
+  if (after === before) throw new Error("Dieser Wert würde sich nicht ändern.");
+  return { next: {...ledger, [key]: after}, before, after, appliedDelta: after - before };
+}
