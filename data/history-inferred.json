@@ -1,0 +1,5912 @@
+{
+  "wiki-ddb5fcdf59d84e": {
+    "name": "Adarbrent",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Adarbrent"
+  },
+  "wiki-6860f93f6801b1": {
+    "name": "Adjudicators",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Adjudicators"
+  },
+  "wiki-cc3b4683475074": {
+    "name": "Adreum",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Adreum"
+  },
+  "wiki-8c886bd360b017": {
+    "name": "Agency",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Agency"
+  },
+  "wiki-80a30ba3ed9449": {
+    "name": "Agency of Cartographic Investigations",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Agency_of_Cartographic_Investigations"
+  },
+  "wiki-e773ec6057526a": {
+    "name": "Agents of the Eye",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Agents_of_the_Eye"
+  },
+  "wiki-89cce2bfc7c3ca": {
+    "name": "Aglarondan griffonrider",
+    "archetype": "military",
+    "region": "Aglarond",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Aglarondan_griffonrider"
+  },
+  "wiki-748e0dfe148b99": {
+    "name": "Agundar",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Agundar"
+  },
+  "wiki-01dc1047846cd8": {
+    "name": "Akash (house)",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Akash_(house)"
+  },
+  "wiki-5e447252bd38fb": {
+    "name": "Akh'Faer",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Akh'Faer"
+  },
+  "wiki-3d8f6c12c90483": {
+    "name": "Akh'Velahr",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Akh'Velahr"
+  },
+  "wiki-6dd5c483040fb9": {
+    "name": "Alastrarra",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Alastrarra"
+  },
+  "wiki-3c79869bf995bd": {
+    "name": "Albrath",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Albrath"
+  },
+  "wiki-b995d9f00377c5": {
+    "name": "Aldimer",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Aldimer"
+  },
+  "wiki-fb5e1c648cb54d": {
+    "name": "Alleviators",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Alleviators"
+  },
+  "wiki-88b9469df89b8c": {
+    "name": "Alliance of Midwinter's Teeth",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Alliance_of_Midwinter's_Teeth"
+  },
+  "wiki-8e09d72e960810": {
+    "name": "Alsevir",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Alsevir"
+  },
+  "wiki-28a2c991c01474": {
+    "name": "Amarthen",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Amarthen"
+  },
+  "wiki-a1835e6c695570": {
+    "name": "Ambershield",
+    "archetype": "noble",
+    "nobleContinuity": true,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ambershield"
+  },
+  "wiki-a1b5d2ca947463": {
+    "name": "Amcathra",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Amcathra"
+  },
+  "wiki-eb320d86852090": {
+    "name": "Ammakyl",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ammakyl"
+  },
+  "wiki-a86012511168a2": {
+    "name": "Ampner",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ampner"
+  },
+  "wiki-b34d3e11c8bf83": {
+    "name": "Amskar's army",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Amskar's_army"
+  },
+  "wiki-71a736ab2b8256": {
+    "name": "Anchor (specialty priest)",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Anchor_(specialty_priest)"
+  },
+  "wiki-f0e35eddfacf11": {
+    "name": "Anchorites of Talos",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Anchorites_of_Talos"
+  },
+  "wiki-238ef041f117e1": {
+    "name": "Anteos",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Anteos"
+  },
+  "wiki-7842a06475d1c4": {
+    "name": "Aquarian",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Aquarian"
+  },
+  "wiki-24adbdba615c49": {
+    "name": "Aquatic drow",
+    "region": "the Sea of Fallen Stars",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Aquatic_drow"
+  },
+  "wiki-4c5751e7a9e788": {
+    "name": "Arbitrators of the Quiet One",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Arbitrators_of_the_Quiet_One"
+  },
+  "wiki-642305556f63ab": {
+    "name": "Archenriders",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Archenriders"
+  },
+  "wiki-5d999367c4b219": {
+    "name": "Argent",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Argent"
+  },
+  "wiki-fea4da9efffb7d": {
+    "name": "Argent Legion",
+    "archetype": "military",
+    "region": "Luruar",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Argent_Legion"
+  },
+  "wiki-4d6817ba12fdaf": {
+    "name": "Armed forces of Waterdeep",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Armed_forces_of_Waterdeep"
+  },
+  "wiki-06a271a251d03e": {
+    "name": "Armorers of the Wonderbringer",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Armorers_of_the_Wonderbringer"
+  },
+  "wiki-5176b023cf892e": {
+    "name": "Army of Darkness",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Army_of_Darkness"
+  },
+  "wiki-1d48bf166a7a87": {
+    "name": "Army of Gold",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Army_of_Gold"
+  },
+  "wiki-94082165c5d623": {
+    "name": "Army of Steel",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Army_of_Steel"
+  },
+  "wiki-ea3709f4e80cf0": {
+    "name": "Army of the Black Spider",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Army_of_the_Black_Spider"
+  },
+  "wiki-297679fe475771": {
+    "name": "Army of the Lion",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Army_of_the_Lion"
+  },
+  "wiki-9eb431bc7c7f3d": {
+    "name": "Army of the Vale",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Army_of_the_Vale"
+  },
+  "wiki-b83b18d4d16d7b": {
+    "name": "Artemel",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Artemel"
+  },
+  "wiki-b629932b04c12b": {
+    "name": "Ashen Order",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ashen_Order"
+  },
+  "wiki-ecd0ab67ea42f5": {
+    "name": "Assassins Guild of the Galenas",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Assassins_Guild_of_the_Galenas"
+  },
+  "wiki-95a898e9ecb378": {
+    "name": "Assumbar",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Assumbar"
+  },
+  "wiki-baf85c79df3995": {
+    "name": "Astorians",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Astorians"
+  },
+  "wiki-bce00c4e195104": {
+    "name": "Auglamyr",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Auglamyr"
+  },
+  "wiki-5ae4dba436bff4": {
+    "name": "Aumar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Aumar"
+  },
+  "wiki-02853dd920a254": {
+    "name": "Axe of Mirabar",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Axe_of_Mirabar"
+  },
+  "wiki-fe5851959eb1b5": {
+    "name": "Azure Wolves",
+    "archetype": "mercenary",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Azure_Wolves"
+  },
+  "wiki-be96d851349121": {
+    "name": "Balathorp",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Balathorp"
+  },
+  "wiki-595250023d065c": {
+    "name": "Bannerless Legion",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bannerless_Legion"
+  },
+  "wiki-68f37915d8e325": {
+    "name": "Bantakent",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bantakent"
+  },
+  "wiki-0dc19fd9bd1821": {
+    "name": "Baraedin",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baraedin"
+  },
+  "wiki-5a5c96fbce7626": {
+    "name": "Barelder",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Barelder"
+  },
+  "wiki-f3b8e99b26ecf0": {
+    "name": "Barodal chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Barodal_chaka"
+  },
+  "wiki-c996bf72b1d755": {
+    "name": "Battlebar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Battlebar"
+  },
+  "wiki-585e4099f50194": {
+    "name": "Bear-Tooth tribe",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bear-Tooth_tribe"
+  },
+  "wiki-7fde5b05c3a513": {
+    "name": "Becloaked",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Becloaked"
+  },
+  "wiki-efc7d2b8ec23c5": {
+    "name": "Belabranta",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belabranta"
+  },
+  "wiki-43a5c9171f8d9f": {
+    "name": "Belark",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belark"
+  },
+  "wiki-4abf94a32a0941": {
+    "name": "Belasore chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belasore_chaka"
+  },
+  "wiki-0050148c82d43c": {
+    "name": "Believers",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Believers"
+  },
+  "wiki-cff1540e4d7c3c": {
+    "name": "Bell-Breakers",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bell-Breakers"
+  },
+  "wiki-b1bbdfaf2cdbb9": {
+    "name": "Bellari chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bellari_chaka"
+  },
+  "wiki-af4434bf8f011f": {
+    "name": "Bellas",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bellas"
+  },
+  "wiki-fecd7d35c5c0bc": {
+    "name": "Belorgan",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belorgan"
+  },
+  "wiki-0ef6e6e96dba3c": {
+    "name": "Belt (family)",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belt_(family)"
+  },
+  "wiki-0f1d51d63b059d": {
+    "name": "Benaral chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Benaral_chaka"
+  },
+  "wiki-625bd34b87c060": {
+    "name": "Benson's Hedges",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Benson's_Hedges"
+  },
+  "wiki-35b3d8976bd05b": {
+    "name": "Bentillail",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bentillail"
+  },
+  "wiki-bffaca2a534012": {
+    "name": "Beutaleen'dal",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Beutaleen'dal"
+  },
+  "wiki-d602ddc580a3bd": {
+    "name": "Bhuklyn",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bhuklyn"
+  },
+  "wiki-b4dbe307adead6": {
+    "name": "Bihar chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bihar_chaka"
+  },
+  "wiki-757f070059fd64": {
+    "name": "Bitterroot Clan",
+    "region": "Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bitterroot_Clan"
+  },
+  "wiki-719a55f3e5c495": {
+    "name": "Black Buckler",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Black_Buckler"
+  },
+  "wiki-0b680f1e39ccfd": {
+    "name": "Black Claw Mercantile Company",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Black_Claw_Mercantile_Company"
+  },
+  "wiki-2e0fae1722ae87": {
+    "name": "Black Daggers",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Black_Daggers"
+  },
+  "wiki-32dcfcd5e8eff7": {
+    "name": "Black Eagle Coster",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Black_Eagle_Coster"
+  },
+  "wiki-32900bf7545dac": {
+    "name": "Black Horde",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Black_Horde"
+  },
+  "wiki-a52f2a2e85cde1": {
+    "name": "Black Raven tribe",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Black_Raven_tribe"
+  },
+  "wiki-83620a736b3388": {
+    "name": "Black Watch",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Black_Watch"
+  },
+  "wiki-033f9bc8bc70d3": {
+    "name": "Blackblades",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blackblades"
+  },
+  "wiki-b1a9462595d595": {
+    "name": "Blackdagger Bandits",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blackdagger_Bandits"
+  },
+  "wiki-c67e9313e5d539": {
+    "name": "Blackened Fist",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blackened_Fist"
+  },
+  "wiki-1d08db2ea5707b": {
+    "name": "Blackriver Bandits",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blackriver_Bandits"
+  },
+  "wiki-15f614af3ceb49": {
+    "name": "Blacktalons Mercenary Company",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blacktalons_Mercenary_Company"
+  },
+  "wiki-9201bb89c996f0": {
+    "name": "Blacktree",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blacktree"
+  },
+  "wiki-6f700385988790": {
+    "name": "Bladesemmer",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bladesemmer"
+  },
+  "wiki-cf1eed0408f3f2": {
+    "name": "Bleth",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bleth"
+  },
+  "wiki-4653700c8ace82": {
+    "name": "Bleyshar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bleyshar"
+  },
+  "wiki-e8fde281fbe5b8": {
+    "name": "Blood Axe Smashers",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blood_Axe_Smashers"
+  },
+  "wiki-2b2940bb6665d3": {
+    "name": "Blood Riders",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blood_Riders"
+  },
+  "wiki-eb475fb7d76b59": {
+    "name": "Blood Screamers",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blood_Screamers"
+  },
+  "wiki-2535447283414e": {
+    "name": "Blood Tide",
+    "region": "Interior Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blood_Tide"
+  },
+  "wiki-a93ab225138e88": {
+    "name": "Bloodsailors",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bloodsailors"
+  },
+  "wiki-83371902e8052c": {
+    "name": "Bloody Buccaneers",
+    "region": "Southwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bloody_Buccaneers"
+  },
+  "wiki-7307ae7bec180c": {
+    "name": "Bloody Buggers",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bloody_Buggers"
+  },
+  "wiki-3b0a49628f407e": {
+    "name": "Bloody Tusk",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bloody_Tusk"
+  },
+  "wiki-a0440885b2acd8": {
+    "name": "Blue Dragons",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blue_Dragons"
+  },
+  "wiki-9d50826268015a": {
+    "name": "Blue Feather (lizardfolk)",
+    "region": "West Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blue_Feather_(lizardfolk)"
+  },
+  "wiki-a3486181949367": {
+    "name": "Blue Sigil",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blue_Sigil"
+  },
+  "wiki-2bf712fce610dc": {
+    "name": "Blue Star Trading Company",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blue_Star_Trading_Company"
+  },
+  "wiki-dcc259cfdfb189": {
+    "name": "Bodyguard Royal",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bodyguard_Royal"
+  },
+  "wiki-73ca89a9a8cbd5": {
+    "name": "Boldtalon",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Boldtalon"
+  },
+  "wiki-f98649b41be03b": {
+    "name": "Bounty Hunters of Cavus Dun",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bounty_Hunters_of_Cavus_Dun"
+  },
+  "wiki-019101ca5a7a16": {
+    "name": "Bounty seekers",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bounty_seekers"
+  },
+  "wiki-9d2b6c0edf7c6e": {
+    "name": "Bowsuntide",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bowsuntide"
+  },
+  "wiki-20b8e33c3a8ab0": {
+    "name": "Bracegauntlet",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bracegauntlet"
+  },
+  "wiki-cf03a8704cc5a1": {
+    "name": "Braeder Merchant Collective",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Braeder_Merchant_Collective"
+  },
+  "wiki-6483a48951e5f6": {
+    "name": "Braerwinter",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Braerwinter"
+  },
+  "wiki-dc3cf7b574a3b7": {
+    "name": "Braethar",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Braethar"
+  },
+  "wiki-77952a9705c71f": {
+    "name": "Brain Brokerage",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brain_Brokerage"
+  },
+  "wiki-b1e405077cc4e8": {
+    "name": "Bralzaer's Bold Basilisks",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bralzaer's_Bold_Basilisks"
+  },
+  "wiki-a2560e83f33022": {
+    "name": "Branch of Linden",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Branch_of_Linden"
+  },
+  "wiki-a536533de6dc91": {
+    "name": "Brave Blades",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brave_Blades"
+  },
+  "wiki-8ec9b1ff62ac92": {
+    "name": "Bright Shields",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bright_Shields"
+  },
+  "wiki-14fb592a04eebe": {
+    "name": "Brightstar Sash",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brightstar_Sash"
+  },
+  "wiki-e6d2bbdb6bafd3": {
+    "name": "Broken Ones",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Broken_Ones"
+  },
+  "wiki-9bbe7e0086644d": {
+    "name": "Brokengulf",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brokengulf"
+  },
+  "wiki-4c7b2916980ab7": {
+    "name": "Brossfeather",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brossfeather"
+  },
+  "wiki-5bc79a9d1afdb0": {
+    "name": "Brotherhood of Light",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brotherhood_of_Light"
+  },
+  "wiki-34118a579cd9a5": {
+    "name": "Brotherhood of the Glorious Sun",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brotherhood_of_the_Glorious_Sun"
+  },
+  "wiki-b41bfc86d7b1c7": {
+    "name": "Brotherhood of the Pick",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brotherhood_of_the_Pick"
+  },
+  "wiki-ff8c0e81577f1b": {
+    "name": "Brothers and Sisters of the Pure Flame",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brothers_and_Sisters_of_the_Pure_Flame"
+  },
+  "wiki-c914bb7fe81e93": {
+    "name": "Brothers and Sisters of the Quill",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brothers_and_Sisters_of_the_Quill"
+  },
+  "wiki-f292284976b6b9": {
+    "name": "Brothers of Blood",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brothers_of_Blood"
+  },
+  "wiki-f97c7bf9943699": {
+    "name": "Brothers of the Sword",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brothers_of_the_Sword"
+  },
+  "wiki-bb759a03b27147": {
+    "name": "Brown Mushroom Mercantile Company",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brown_Mushroom_Mercantile_Company"
+  },
+  "wiki-15a58df756cb98": {
+    "name": "Burning Daggers",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Burning_Daggers"
+  },
+  "wiki-4e4c70b6fa47ab": {
+    "name": "Burntbone Horde",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Burntbone_Horde"
+  },
+  "wiki-88e9b8696b3f3e": {
+    "name": "Cadorna",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cadorna"
+  },
+  "wiki-5e97dd74606c1d": {
+    "name": "Caladanter",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Caladanter"
+  },
+  "wiki-8ddff6cf1ab22c": {
+    "name": "Calauth",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Calauth"
+  },
+  "wiki-9f20e2ed43beb7": {
+    "name": "Caldwell",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Caldwell"
+  },
+  "wiki-2a59446a4c7f8c": {
+    "name": "Callidyrr dragoons",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Callidyrr_dragoons"
+  },
+  "wiki-15fe6865954b33": {
+    "name": "Cambridge",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cambridge"
+  },
+  "wiki-3f415b70ab867d": {
+    "name": "Camel Corps",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Camel_Corps"
+  },
+  "wiki-73c7b1b7775145": {
+    "name": "Campion Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Campion_Dynasty"
+  },
+  "wiki-f4c17f7a9624d5": {
+    "name": "Carrathal",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Carrathal"
+  },
+  "wiki-6427798c2a70ad": {
+    "name": "Casin Cu Calas",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Casin_Cu_Calas"
+  },
+  "wiki-19cb1a6c5b053b": {
+    "name": "Cathone",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cathone"
+  },
+  "wiki-36f3e7712f3a9b": {
+    "name": "Cavaliers of the Ever-Changing Truth",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cavaliers_of_the_Ever-Changing_Truth"
+  },
+  "wiki-3b56c8d2058dd0": {
+    "name": "Cavaliers of the Seven Seas",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cavaliers_of_the_Seven_Seas"
+  },
+  "wiki-6db40434a362da": {
+    "name": "Chainstone",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Chainstone"
+  },
+  "wiki-84a106e6e062c9": {
+    "name": "Chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Chaka"
+  },
+  "wiki-717b37605972b2": {
+    "name": "Chakas of 31",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Chakas_of_31"
+  },
+  "wiki-1af068a31159b5": {
+    "name": "Chamar chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Chamar_chaka"
+  },
+  "wiki-56e38445825a8a": {
+    "name": "Charisk Expeditionary Outfitters",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Charisk_Expeditionary_Outfitters"
+  },
+  "wiki-98b4d6299bf898": {
+    "name": "Chemcheaux",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Chemcheaux"
+  },
+  "wiki-9efadde045566f": {
+    "name": "Children of the Passive Voice",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Children_of_the_Passive_Voice"
+  },
+  "wiki-9d42c258a88ba0": {
+    "name": "Children of the Starry Quill",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Children_of_the_Starry_Quill"
+  },
+  "wiki-2dc0126768efec": {
+    "name": "Chronologian",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Chronologian"
+  },
+  "wiki-2ff43c70ed5811": {
+    "name": "Church of Akadi",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Akadi"
+  },
+  "wiki-f7357d1a0af49e": {
+    "name": "Church of Amaunator",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Amaunator"
+  },
+  "wiki-496b4a2fb08272": {
+    "name": "Church of Bahgtru",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Bahgtru"
+  },
+  "wiki-b8c605ec98935a": {
+    "name": "Church of Deep Duerra",
+    "archetype": "faith",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Deep_Duerra"
+  },
+  "wiki-1c297dc2ffd951": {
+    "name": "Church of Dugmaren Brightmantle",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Dugmaren_Brightmantle"
+  },
+  "wiki-e37fab1d4ee616": {
+    "name": "Church of Eshowdow",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Eshowdow"
+  },
+  "wiki-6f765e4be748c0": {
+    "name": "Church of Finder Wyvernspur",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Finder_Wyvernspur"
+  },
+  "wiki-38b79a835f5692": {
+    "name": "Church of Garagos",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Garagos"
+  },
+  "wiki-39bc0962d08f09": {
+    "name": "Church of Gargauth",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Gargauth"
+  },
+  "wiki-e4da1856d0613c": {
+    "name": "Church of Ghaunadaur",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Ghaunadaur"
+  },
+  "wiki-3c76cacc402856": {
+    "name": "Church of Haela Brightaxe",
+    "archetype": "faith",
+    "region": "West Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Haela_Brightaxe"
+  },
+  "wiki-ceeedf71322586": {
+    "name": "Church of Hoar",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Hoar"
+  },
+  "wiki-230535ec0f7ffe": {
+    "name": "Church of Ilneval",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Ilneval"
+  },
+  "wiki-3f64b4b1061931": {
+    "name": "Church of Jergal",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Jergal"
+  },
+  "wiki-846d89c7e88443": {
+    "name": "Church of Kelemvor",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Kelemvor"
+  },
+  "wiki-bd71258e6c8e0a": {
+    "name": "Church of Labelas Enoreth",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Labelas_Enoreth"
+  },
+  "wiki-96f706ec2ae018": {
+    "name": "Church of Lurue",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Lurue"
+  },
+  "wiki-ee388bbffe71f1": {
+    "name": "Church of Moander",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Moander"
+  },
+  "wiki-bf012b1e12f0b7": {
+    "name": "Church of Mystryl",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Mystryl"
+  },
+  "wiki-cfd0f3adf30fa4": {
+    "name": "Church of Nobanion",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Nobanion"
+  },
+  "wiki-d3ebe822b0c5b3": {
+    "name": "Church of Savras",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Savras"
+  },
+  "wiki-e878ff30465381": {
+    "name": "Church of Sebek",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Sebek"
+  },
+  "wiki-4fcc7f3d982282": {
+    "name": "Church of Sharess",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Sharess"
+  },
+  "wiki-89506e090719a7": {
+    "name": "Church of Shaundakul",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Shaundakul"
+  },
+  "wiki-313b8aed8a94cb": {
+    "name": "Church of Shiallia",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Shiallia"
+  },
+  "wiki-418d28ed4800a0": {
+    "name": "Church of Siamorphe",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Siamorphe"
+  },
+  "wiki-789a3bb62521c4": {
+    "name": "Church of Sseth",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Sseth"
+  },
+  "wiki-12bfd76c6558f6": {
+    "name": "Church of Tchazzar",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Tchazzar"
+  },
+  "wiki-a96ad4e02c75df": {
+    "name": "Church of the Red Knight",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_the_Red_Knight"
+  },
+  "wiki-6f2e89b09572e2": {
+    "name": "Church of Ubtao",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Ubtao"
+  },
+  "wiki-f695045446ba15": {
+    "name": "Church of Valkur",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Valkur"
+  },
+  "wiki-86b0eddb35966a": {
+    "name": "Church of Velsharoon",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Velsharoon"
+  },
+  "wiki-99205fe81559db": {
+    "name": "Church Royal",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_Royal"
+  },
+  "wiki-737066d88c71ca": {
+    "name": "Circle of Friends",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Circle_of_Friends"
+  },
+  "wiki-0e6c8156f965a6": {
+    "name": "Circle of Steel",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Circle_of_Steel"
+  },
+  "wiki-e97ddde0bb18c8": {
+    "name": "Circle of the Stag",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Circle_of_the_Stag"
+  },
+  "wiki-dd36c127c9061e": {
+    "name": "Circle singer",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Circle_singer"
+  },
+  "wiki-4d5ba15d5eb97a": {
+    "name": "City Guard (Hafaya)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/City_Guard_(Hafaya)"
+  },
+  "wiki-0901370dd303fc": {
+    "name": "City Guard (Hawa)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/City_Guard_(Hawa)"
+  },
+  "wiki-668ddb85611119": {
+    "name": "City Guard (Liham)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/City_Guard_(Liham)"
+  },
+  "wiki-4b517df9d765f5": {
+    "name": "City Guard (Muluk)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/City_Guard_(Muluk)"
+  },
+  "wiki-6095b48863b9b3": {
+    "name": "City Guard (Ordulin)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/City_Guard_(Ordulin)"
+  },
+  "wiki-25c38ac0029dc6": {
+    "name": "City Guard (Qadib)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/City_Guard_(Qadib)"
+  },
+  "wiki-26258f07109ad3": {
+    "name": "City Guard (Qudra)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/City_Guard_(Qudra)"
+  },
+  "wiki-558d798c406c73": {
+    "name": "City Guard (Saerloon)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/City_Guard_(Saerloon)"
+  },
+  "wiki-60463cbbf7dca0": {
+    "name": "City Guard (Umara)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/City_Guard_(Umara)"
+  },
+  "wiki-860be7393865c0": {
+    "name": "City Guard (Utaqa)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/City_Guard_(Utaqa)"
+  },
+  "wiki-2f9d3c6f29f78a": {
+    "name": "Clan Belnak",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Belnak"
+  },
+  "wiki-f1af2e4dbc553a": {
+    "name": "Clan Churirajachi",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Churirajachi"
+  },
+  "wiki-8b23afc4654205": {
+    "name": "Clan Clethtinthtiallor",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Clethtinthtiallor"
+  },
+  "wiki-ca7a728036253a": {
+    "name": "Clan Daardendrien",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Daardendrien"
+  },
+  "wiki-439e7b1607f638": {
+    "name": "Clan Duergar",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Duergar"
+  },
+  "wiki-591aaf3f08a515": {
+    "name": "Clan Fenkenkabradon",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Fenkenkabradon"
+  },
+  "wiki-5d918bedb4f45f": {
+    "name": "Clan Flameshade",
+    "region": "Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Flameshade"
+  },
+  "wiki-f8599c9621c191": {
+    "name": "Clan Gethmara",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Gethmara"
+  },
+  "wiki-ff1b919cdf57eb": {
+    "name": "Clan Ibeig",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Ibeig"
+  },
+  "wiki-06e1870d4862fc": {
+    "name": "Clan Jalt",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Jalt"
+  },
+  "wiki-d0981df99fb879": {
+    "name": "Clan Kanjentellequor",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Kanjentellequor"
+  },
+  "wiki-3029e41f790cd8": {
+    "name": "Clan Karuck",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Karuck"
+  },
+  "wiki-9c98f0ea60b508": {
+    "name": "Clan Kepeshkmolik",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Kepeshkmolik"
+  },
+  "wiki-7ff0a65e6d4beb": {
+    "name": "Clan Linxakasendalor",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Linxakasendalor"
+  },
+  "wiki-36882e18a49f26": {
+    "name": "Clan Nordor",
+    "region": "the Whamite Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Nordor"
+  },
+  "wiki-b4c31ec22ba851": {
+    "name": "Clan Ophinshtalajiir",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Ophinshtalajiir"
+  },
+  "wiki-3efa90673640b7": {
+    "name": "Clan Prexijandilin",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Prexijandilin"
+  },
+  "wiki-b0739bf56b84c7": {
+    "name": "Clan Shestandeliath",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Shestandeliath"
+  },
+  "wiki-956250d7e0564e": {
+    "name": "Clan Tlassian",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Tlassian"
+  },
+  "wiki-738fe2848014d6": {
+    "name": "Clan Travek",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Travek"
+  },
+  "wiki-4e466920475766": {
+    "name": "Clan Treg",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Treg"
+  },
+  "wiki-e894446e755a76": {
+    "name": "Clan Verthisathurgiesh",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Verthisathurgiesh"
+  },
+  "wiki-9a0f55fc9d4b96": {
+    "name": "Clan Wardragon",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Wardragon"
+  },
+  "wiki-2cd574f4129c45": {
+    "name": "Clan Xornbane",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Xornbane"
+  },
+  "wiki-d4fa61081d2b02": {
+    "name": "Clan Yrjixtilex",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clan_Yrjixtilex"
+  },
+  "wiki-a2f6dbb07b6537": {
+    "name": "Clangeddin's Hearth",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clangeddin's_Hearth"
+  },
+  "wiki-7460c937e076da": {
+    "name": "Claunkrar Coster",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Claunkrar_Coster"
+  },
+  "wiki-3d2df5cb98dc1f": {
+    "name": "Claws of the Sun and the Ankh",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Claws_of_the_Sun_and_the_Ankh"
+  },
+  "wiki-f9052eb904dbc2": {
+    "name": "Cleeith",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cleeith"
+  },
+  "wiki-f01129058698fb": {
+    "name": "Clenched Fist (mercenary company)",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clenched_Fist_(mercenary_company)"
+  },
+  "wiki-d7798c7cb79e55": {
+    "name": "Clerical Circle",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Clerical_Circle"
+  },
+  "wiki-d3fa0ebb8620a9": {
+    "name": "Coalition",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Coalition"
+  },
+  "wiki-bfd5be2a4ea195": {
+    "name": "Cochin chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cochin_chaka"
+  },
+  "wiki-63cf836d25e275": {
+    "name": "Coin Spinners",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Coin_Spinners"
+  },
+  "wiki-3959d087a7c6af": {
+    "name": "Companions of the Noble Heart",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Companions_of_the_Noble_Heart"
+  },
+  "wiki-a8d283c103bef0": {
+    "name": "Companions of the Silver Strings",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Companions_of_the_Silver_Strings"
+  },
+  "wiki-15324282f34141": {
+    "name": "Companions of the Summer Wind",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Companions_of_the_Summer_Wind"
+  },
+  "wiki-f7a8ebcc5d4500": {
+    "name": "Company of Dawn",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_Dawn"
+  },
+  "wiki-47d91ae2b9f737": {
+    "name": "Company of Frozen Trees",
+    "region": "West Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_Frozen_Trees"
+  },
+  "wiki-c81c311e2f2430": {
+    "name": "Company of Shields",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_Shields"
+  },
+  "wiki-5d3e6d757a66e8": {
+    "name": "Company of the Black Hand",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_the_Black_Hand"
+  },
+  "wiki-c0167a2d1e28a3": {
+    "name": "Company of the Brazen Pennant",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_the_Brazen_Pennant"
+  },
+  "wiki-76285a7a62ec1a": {
+    "name": "Company of the Chimera",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_the_Chimera"
+  },
+  "wiki-6f3c2434620936": {
+    "name": "Company of the Crushed Grapes",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_the_Crushed_Grapes"
+  },
+  "wiki-237553855a703b": {
+    "name": "Company of the Gryphon",
+    "archetype": "mercenary",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_the_Gryphon"
+  },
+  "wiki-7d9a5a5afa9502": {
+    "name": "Company of the Howling Harpoon",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_the_Howling_Harpoon"
+  },
+  "wiki-271b7e64128bbc": {
+    "name": "Company of the Scorpions",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_the_Scorpions"
+  },
+  "wiki-5792a6267affef": {
+    "name": "Company Yargo",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Company_Yargo"
+  },
+  "wiki-5b71b179558ae8": {
+    "name": "Conclave of Doom",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Conclave_of_Doom"
+  },
+  "wiki-3a1540eda59acf": {
+    "name": "Copper Guard",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Copper_Guard"
+  },
+  "wiki-c2e11ff032231d": {
+    "name": "Cormal Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cormal_Dynasty"
+  },
+  "wiki-ad3321008e093c": {
+    "name": "Council Army",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Council_Army"
+  },
+  "wiki-6b500ae14d1575": {
+    "name": "Council of Loggers",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Council_of_Loggers"
+  },
+  "wiki-dc5569280dca4f": {
+    "name": "Council of Lords (Melvaunt)",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Council_of_Lords_(Melvaunt)"
+  },
+  "wiki-5427ee005623de": {
+    "name": "Council of Merchants",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Council_of_Merchants"
+  },
+  "wiki-eec0510aaa7422": {
+    "name": "Cragmire",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cragmire"
+  },
+  "wiki-a79fc56d128611": {
+    "name": "Cragsmere",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cragsmere"
+  },
+  "wiki-e82d7bba03219e": {
+    "name": "Craumerdaun",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Craumerdaun"
+  },
+  "wiki-0718f1e6bc89f7": {
+    "name": "Creth",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Creth"
+  },
+  "wiki-ab38c11a4d8528": {
+    "name": "Crimmor Guard",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Crimmor_Guard"
+  },
+  "wiki-be0b677d95789f": {
+    "name": "Crimson Guard",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Crimson_Guard"
+  },
+  "wiki-6d5b9bb4e5aaf1": {
+    "name": "Crommor",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Crommor"
+  },
+  "wiki-c06265dda8a757": {
+    "name": "Crones of Thanatos",
+    "archetype": "faith",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Crones_of_Thanatos"
+  },
+  "wiki-0b7a83785a6dce": {
+    "name": "Cryptskulls",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cryptskulls"
+  },
+  "wiki-e6308e36dd20f8": {
+    "name": "Cult of Istishia",
+    "archetype": "cult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_Istishia"
+  },
+  "wiki-49e75744ee6df8": {
+    "name": "Cult of Jathiman",
+    "archetype": "cult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_Jathiman"
+  },
+  "wiki-ce56a90d2a312a": {
+    "name": "Cult of Maegera",
+    "archetype": "cult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_Maegera"
+  },
+  "wiki-60f7b030a932a0": {
+    "name": "Cult of the Beast",
+    "archetype": "cult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_the_Beast"
+  },
+  "wiki-79f1f3d3d94177": {
+    "name": "Cult of the Black Earth",
+    "archetype": "cult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_the_Black_Earth"
+  },
+  "wiki-464082ecd65310": {
+    "name": "Cult of the Eyeless",
+    "archetype": "cult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_the_Eyeless"
+  },
+  "wiki-345e0f67eff082": {
+    "name": "Cult of Voldini",
+    "archetype": "cult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_Voldini"
+  },
+  "wiki-48546d18d29d5b": {
+    "name": "Cyl",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cyl"
+  },
+  "wiki-cf0f9be07fad4e": {
+    "name": "Cymrych",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cymrych"
+  },
+  "wiki-652022587fad2c": {
+    "name": "Cyric (family)",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cyric_(family)"
+  },
+  "wiki-6fa49429475e77": {
+    "name": "Cyric's Legion",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cyric's_Legion"
+  },
+  "wiki-102bbcd3b3d277": {
+    "name": "D.R. Shipping of Ravens Bluff",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/D.R._Shipping_of_Ravens_Bluff"
+  },
+  "wiki-0d18c9d3efdf6b": {
+    "name": "Daggerford militia",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daggerford_militia"
+  },
+  "wiki-ac2b6119948061": {
+    "name": "Daggers of Truth",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daggers_of_Truth"
+  },
+  "wiki-866f66fd8dc4a8": {
+    "name": "Dagohnlar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dagohnlar"
+  },
+  "wiki-24918101e65ab4": {
+    "name": "Dale Wind Troubadours",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dale_Wind_Troubadours"
+  },
+  "wiki-1d4307dca71cad": {
+    "name": "Daradusk",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daradusk"
+  },
+  "wiki-053834e80d8c3a": {
+    "name": "Daramos",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daramos"
+  },
+  "wiki-5164077b9ea650": {
+    "name": "Dargren",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dargren"
+  },
+  "wiki-3ea2207bdf8ec8": {
+    "name": "Dark Dagger",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dark_Dagger"
+  },
+  "wiki-756596bb90baca": {
+    "name": "Dark House",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dark_House"
+  },
+  "wiki-4049656179f3ed": {
+    "name": "Dark Justiciars",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dark_Justiciars"
+  },
+  "wiki-a91d5cedddcc04": {
+    "name": "Dark Wave",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dark_Wave"
+  },
+  "wiki-bf39ff0f6d82e3": {
+    "name": "Darkcloak",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Darkcloak"
+  },
+  "wiki-64a3d9c59ee22c": {
+    "name": "Datharathi",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Datharathi"
+  },
+  "wiki-67dc04f17022ac": {
+    "name": "Daudil Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daudil_Dynasty"
+  },
+  "wiki-3481bc115ae9a6": {
+    "name": "Dauntinghorn",
+    "archetype": "noble",
+    "nobleContinuity": true,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dauntinghorn"
+  },
+  "wiki-d3be53acc20294": {
+    "name": "De La Sunya",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/De_La_Sunya"
+  },
+  "wiki-dc96f47eddc236": {
+    "name": "Dead Rats",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dead_Rats"
+  },
+  "wiki-bd1f7d34a3c53d": {
+    "name": "Death's Head Phalanx",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Death's_Head_Phalanx"
+  },
+  "wiki-9dc9729c3c7385": {
+    "name": "Deepwinter (family)",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Deepwinter_(family)"
+  },
+  "wiki-5e43cd3f323b58": {
+    "name": "Defenders Three",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Defenders_Three"
+  },
+  "wiki-b3b6c0242f2eed": {
+    "name": "Demaz Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Demaz_Dynasty"
+  },
+  "wiki-7e6646109525aa": {
+    "name": "Desert Fire",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Desert_Fire"
+  },
+  "wiki-b38c53fa6cb00d": {
+    "name": "DeSheers",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/DeSheers"
+  },
+  "wiki-ae38bb148e0ad7": {
+    "name": "Destroyers",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Destroyers"
+  },
+  "wiki-f4161d6169fe53": {
+    "name": "DeVillars",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/DeVillars"
+  },
+  "wiki-33b5e9aaf19792": {
+    "name": "DeVillars Shipping Company",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/DeVillars_Shipping_Company"
+  },
+  "wiki-741489e943255e": {
+    "name": "Dezlentyr",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dezlentyr"
+  },
+  "wiki-361f385c5698fa": {
+    "name": "Dhaeraowathila",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dhaeraowathila"
+  },
+  "wiki-43bd3311bc216d": {
+    "name": "Dheolur",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dheolur"
+  },
+  "wiki-b8f19e43db0fc7": {
+    "name": "Diamond Legion",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Diamond_Legion"
+  },
+  "wiki-7b71ee47943124": {
+    "name": "Disciples of Spring's Breeze",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Disciples_of_Spring's_Breeze"
+  },
+  "wiki-99c682e59f561e": {
+    "name": "Disciples of St. Sollars the Twice-Martyred",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Disciples_of_St._Sollars_the_Twice-Martyred"
+  },
+  "wiki-b8e427050f272a": {
+    "name": "Disciples of the Free Word",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Disciples_of_the_Free_Word"
+  },
+  "wiki-ce42c47f6b87e2": {
+    "name": "Disciples of the Phoenix",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Disciples_of_the_Phoenix"
+  },
+  "wiki-b7a4b248bb0d04": {
+    "name": "Disciples of the Salamander",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Disciples_of_the_Salamander"
+  },
+  "wiki-c03a224f599e1a": {
+    "name": "Disciples of the Yielding Way",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Disciples_of_the_Yielding_Way"
+  },
+  "wiki-a6662d971f3cfe": {
+    "name": "Dlusker",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dlusker"
+  },
+  "wiki-496ad528ad054f": {
+    "name": "DMI Incorporated",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/DMI_Incorporated"
+  },
+  "wiki-fbd619ffc0686f": {
+    "name": "Doegan Dogs",
+    "region": "the Utter East",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Doegan_Dogs"
+  },
+  "wiki-8525cf75d2fc0b": {
+    "name": "Doomed Legion",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Doomed_Legion"
+  },
+  "wiki-1478c567094a75": {
+    "name": "Doomscribe",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Doomscribe"
+  },
+  "wiki-8e732de602b2f3": {
+    "name": "Doumath",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Doumath"
+  },
+  "wiki-e25725387832e2": {
+    "name": "Dracohorn",
+    "archetype": "noble",
+    "nobleContinuity": true,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dracohorn"
+  },
+  "wiki-d4807c9dcbd6e0": {
+    "name": "Dragon's Hoard",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dragon's_Hoard"
+  },
+  "wiki-f130c857e4ce38": {
+    "name": "Dragonbloods",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dragonbloods"
+  },
+  "wiki-20c98843576512": {
+    "name": "Dragoneye Dealing Coster",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dragoneye_Dealing_Coster"
+  },
+  "wiki-96b343d22a95e7": {
+    "name": "Drauthglas",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Drauthglas"
+  },
+  "wiki-314bb439d5cf1b": {
+    "name": "Dreadspells",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dreadspells"
+  },
+  "wiki-379497c0321566": {
+    "name": "Dree",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dree"
+  },
+  "wiki-3424748b58a12e": {
+    "name": "Dulkaster and Sons",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dulkaster_and_Sons"
+  },
+  "wiki-99901352c2c83a": {
+    "name": "Durdyn's Devils",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Durdyn's_Devils"
+  },
+  "wiki-80afb71727e3a4": {
+    "name": "Durinbold",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Durinbold"
+  },
+  "wiki-548b44d8b1b738": {
+    "name": "Durlarven Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Durlarven_Dynasty"
+  },
+  "wiki-b4b436135658f7": {
+    "name": "Durothil",
+    "region": "Myth Drannor",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Durothil"
+  },
+  "wiki-d415b9d4c944be": {
+    "name": "Dustclaws",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dustclaws"
+  },
+  "wiki-c4515bcbca3a9f": {
+    "name": "Eagleshield",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eagleshield"
+  },
+  "wiki-971cb9bbd5db40": {
+    "name": "Ealoeth",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ealoeth"
+  },
+  "wiki-cc5af64b8148f7": {
+    "name": "Ear Seekers",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ear_Seekers"
+  },
+  "wiki-6ae88a9830c05a": {
+    "name": "Ebon Claws",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ebon_Claws"
+  },
+  "wiki-5ac121902e943b": {
+    "name": "Echorn",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Echorn"
+  },
+  "wiki-abf65f0ccf77da": {
+    "name": "Efead",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Efead"
+  },
+  "wiki-1aa1163c95892f": {
+    "name": "Eirontalar",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eirontalar"
+  },
+  "wiki-9415e51410fd05": {
+    "name": "El Ahimar",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/El_Ahimar"
+  },
+  "wiki-80bf96111cafef": {
+    "name": "El Ashnarti",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/El_Ashnarti"
+  },
+  "wiki-bce0e989e06882": {
+    "name": "El Kahmir",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/El_Kahmir"
+  },
+  "wiki-8274bef09c92d5": {
+    "name": "El Pesarkhal",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/El_Pesarkhal"
+  },
+  "wiki-bb47e0e3652cce": {
+    "name": "El Vyndahla",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/El_Vyndahla"
+  },
+  "wiki-944c5fc754ee3b": {
+    "name": "Elder Concord",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Elder_Concord"
+  },
+  "wiki-4c38ca1a79bde5": {
+    "name": "Eldermore",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eldermore"
+  },
+  "wiki-9261b963b5266d": {
+    "name": "Elethlim Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Elethlim_Dynasty"
+  },
+  "wiki-c478c2950ade69": {
+    "name": "Eltan (family)",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eltan_(family)"
+  },
+  "wiki-1fed7fe8bbc8d5": {
+    "name": "Eltorchul",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eltorchul"
+  },
+  "wiki-51286cf571e3e5": {
+    "name": "Elves of Cormanthor",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Elves_of_Cormanthor"
+  },
+  "wiki-c32cca737aaa69": {
+    "name": "Emmarask",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Emmarask"
+  },
+  "wiki-11fd7ca8c6bf86": {
+    "name": "Emmerdin",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Emmerdin"
+  },
+  "wiki-25585faeb4ee8e": {
+    "name": "Emveolstone",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Emveolstone"
+  },
+  "wiki-1fc7b150fe431d": {
+    "name": "Eradsari",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eradsari"
+  },
+  "wiki-d0f868a750dd5c": {
+    "name": "Errant Thoughts",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Errant_Thoughts"
+  },
+  "wiki-91ea0a6a32692d": {
+    "name": "Estelmer",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Estelmer"
+  },
+  "wiki-10f167f479e239": {
+    "name": "Eternal Brigade",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eternal_Brigade"
+  },
+  "wiki-c75fc0a0061781": {
+    "name": "Eternal Order of Kelemvor",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eternal_Order_of_Kelemvor"
+  },
+  "wiki-9f5643b0e527cd": {
+    "name": "Ethgil",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ethgil"
+  },
+  "wiki-670819b8a4aec1": {
+    "name": "Ettercap lodge",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ettercap_lodge"
+  },
+  "wiki-5b5cd8e53d3582": {
+    "name": "Evendusk",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Evendusk"
+  },
+  "wiki-1d29bf4509a5b4": {
+    "name": "Evereskan tomb guardian",
+    "archetype": "military",
+    "region": "Evereska",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Evereskan_tomb_guardian"
+  },
+  "wiki-fe611bde10c695": {
+    "name": "Everet",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Everet"
+  },
+  "wiki-5ec4c6648fd0e8": {
+    "name": "Everwatch Knights",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Everwatch_Knights"
+  },
+  "wiki-93d5af1c6f9633": {
+    "name": "Exeltis",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Exeltis"
+  },
+  "wiki-70dd7688dc9c52": {
+    "name": "Eye of Justice",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eye_of_Justice"
+  },
+  "wiki-cab37ccb4c6a77": {
+    "name": "Eyeless Mask",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eyeless_Mask"
+  },
+  "wiki-09b7eaabfacb8a": {
+    "name": "Eyes of the Darkbringer",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eyes_of_the_Darkbringer"
+  },
+  "wiki-6f0ba95c969069": {
+    "name": "Eyes of the Evening",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eyes_of_the_Evening"
+  },
+  "wiki-bbc02bc1ee4294": {
+    "name": "Faceless Guard",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Faceless_Guard"
+  },
+  "wiki-b32f6976a193fb": {
+    "name": "Falanae",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Falanae"
+  },
+  "wiki-e85a80f6b2d71a": {
+    "name": "Fallen Justice",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fallen_Justice"
+  },
+  "wiki-74e3c57f525706": {
+    "name": "Fangs of Set",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fangs_of_Set"
+  },
+  "wiki-2f2e54f0a3d260": {
+    "name": "Farrowbrace",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Farrowbrace"
+  },
+  "wiki-287abffaa6bab8": {
+    "name": "Farthing Custom & Trade",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Farthing_Custom_%26_Trade"
+  },
+  "wiki-0613919481ff30": {
+    "name": "Fated Winds",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fated_Winds"
+  },
+  "wiki-dfdd3e091207f2": {
+    "name": "Fatemakers",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fatemakers"
+  },
+  "wiki-2146d8fcb3916f": {
+    "name": "Fellows of Free Fate",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fellows_of_Free_Fate"
+  },
+  "wiki-3270026c255fd8": {
+    "name": "Fellows of the Forest",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fellows_of_the_Forest"
+  },
+  "wiki-1e29b5b521a31e": {
+    "name": "Fellowship of Poetic Justices",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fellowship_of_Poetic_Justices"
+  },
+  "wiki-f30e60bdb506de": {
+    "name": "Fellowship of the Mithral Mountain",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fellowship_of_the_Mithral_Mountain"
+  },
+  "wiki-45f3ccd4385623": {
+    "name": "Fellowship of the Purple Staff",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fellowship_of_the_Purple_Staff"
+  },
+  "wiki-b4f11829b8fe9d": {
+    "name": "Fengrath",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fengrath"
+  },
+  "wiki-727990f8228afa": {
+    "name": "Feywarden",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Feywarden"
+  },
+  "wiki-67c954a5184f59": {
+    "name": "Fire Knives",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fire_Knives"
+  },
+  "wiki-4655f80fcef8f6": {
+    "name": "Firehands Group",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Firehands_Group"
+  },
+  "wiki-28b88fb7a28774": {
+    "name": "Firestorm",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Firestorm"
+  },
+  "wiki-b0f8a73e1a5d52": {
+    "name": "Firestorm Cabal",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Firestorm_Cabal"
+  },
+  "wiki-2f7bf80a67cb7b": {
+    "name": "First Dynasty of the Moonshaes",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/First_Dynasty_of_the_Moonshaes"
+  },
+  "wiki-210d58c221d2da": {
+    "name": "Fisherling",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fisherling"
+  },
+  "wiki-c3c0f256dec824": {
+    "name": "Five Furies",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Five_Furies"
+  },
+  "wiki-057d104ed4dd15": {
+    "name": "Flamaerdown",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flamaerdown"
+  },
+  "wiki-1486661590d4db": {
+    "name": "Flame Guard",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flame_Guard"
+  },
+  "wiki-f05d5f909ed025": {
+    "name": "Flametresses",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flametresses"
+  },
+  "wiki-7a7e4b0145bda7": {
+    "name": "Flass",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flass"
+  },
+  "wiki-935c3d5fba7777": {
+    "name": "Fleetwood",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fleetwood"
+  },
+  "wiki-8d997e33248529": {
+    "name": "Flermeer",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flermeer"
+  },
+  "wiki-1d42fe4b6f389e": {
+    "name": "Floshin",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Floshin"
+  },
+  "wiki-10f6ac327b9d0f": {
+    "name": "Flotilla of DEATH",
+    "region": "Tasloiomitasloi",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flotilla_of_DEATH"
+  },
+  "wiki-7ee3c336e116bf": {
+    "name": "Flying Auxiliary",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flying_Auxiliary"
+  },
+  "wiki-3c8bb8cbd26bcd": {
+    "name": "Fnebish Armada",
+    "archetype": "mercenary",
+    "region": "the Whamite Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fnebish_Armada"
+  },
+  "wiki-587d01166a4010": {
+    "name": "Fnebish Legion",
+    "archetype": "mercenary",
+    "region": "the Whamite Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fnebish_Legion"
+  },
+  "wiki-45ed7805535725": {
+    "name": "Foresters",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Foresters"
+  },
+  "wiki-d374da53bc5ad7": {
+    "name": "Forgehard",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgehard"
+  },
+  "wiki-7b547c8efbff0b": {
+    "name": "Forgotten Lords",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Lords"
+  },
+  "wiki-c449e9c7a13c03": {
+    "name": "Forthright Band of Investigators",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forthright_Band_of_Investigators"
+  },
+  "wiki-496744f235ba1d": {
+    "name": "Foulweather",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Foulweather"
+  },
+  "wiki-b72a9d1a59109a": {
+    "name": "Four Anchors House",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Four_Anchors_House"
+  },
+  "wiki-d675b766b97f14": {
+    "name": "Foxmantle",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Foxmantle"
+  },
+  "wiki-43db3c07920eff": {
+    "name": "Freedom Riders",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Freedom_Riders"
+  },
+  "wiki-d3a1ae79b24430": {
+    "name": "Freedom Warriors",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Freedom_Warriors"
+  },
+  "wiki-1a5e3727e343e7": {
+    "name": "Frost druid",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Frost_druid"
+  },
+  "wiki-2db87a3844335a": {
+    "name": "Frost Witches",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Frost_Witches"
+  },
+  "wiki-52574cc145cc35": {
+    "name": "Gallaway Trade Depot",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gallaway_Trade_Depot"
+  },
+  "wiki-bb1862f396fa3d": {
+    "name": "Gatherers of Gond",
+    "archetype": "faith",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gatherers_of_Gond"
+  },
+  "wiki-19fe6d72bdd2d0": {
+    "name": "Gauntyl",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gauntyl"
+  },
+  "wiki-844242f566ba1a": {
+    "name": "Ghastkill",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ghastkill"
+  },
+  "wiki-8e987befb603d9": {
+    "name": "Gheldieg",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gheldieg"
+  },
+  "wiki-1dd543115708b7": {
+    "name": "Ghost Swords (militia)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ghost_Swords_(militia)"
+  },
+  "wiki-e48c6fab96689e": {
+    "name": "Gilded Gallows",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gilded_Gallows"
+  },
+  "wiki-6b9fe49125974d": {
+    "name": "Gillian's Hill Gang",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gillian's_Hill_Gang"
+  },
+  "wiki-33e433824ff6bf": {
+    "name": "Gist",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gist"
+  },
+  "wiki-f3b3ab81b9a3be": {
+    "name": "Glarmeir",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Glarmeir"
+  },
+  "wiki-1a5a73da6632d2": {
+    "name": "Glimmertree House",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Glimmertree_House"
+  },
+  "wiki-8174c01f541f43": {
+    "name": "Goblin lodge",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Goblin_lodge"
+  },
+  "wiki-4a5ff5fd3bea69": {
+    "name": "Golden Sails",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Golden_Sails"
+  },
+  "wiki-58bef736804f1f": {
+    "name": "Golden Vault",
+    "region": "the Outer Planes",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Golden_Vault"
+  },
+  "wiki-35087df70e7b36": {
+    "name": "Goldeye Trading Company",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Goldeye_Trading_Company"
+  },
+  "wiki-0e9a122c135528": {
+    "name": "Goldsword",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Goldsword"
+  },
+  "wiki-660c84c6dd1932": {
+    "name": "Gost",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gost"
+  },
+  "wiki-2464c4aa0c96da": {
+    "name": "Grand Army of the Tuigan",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Grand_Army_of_the_Tuigan"
+  },
+  "wiki-e82c79c486daed": {
+    "name": "Grayclaws",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Grayclaws"
+  },
+  "wiki-6768a63589976d": {
+    "name": "Graycloaks of Neverwinter",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Graycloaks_of_Neverwinter"
+  },
+  "wiki-10387f6154d268": {
+    "name": "Great Stag lodge",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Great_Stag_lodge"
+  },
+  "wiki-41f99b2b4fd71b": {
+    "name": "Greatgaunt",
+    "archetype": "noble",
+    "nobleContinuity": true,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Greatgaunt"
+  },
+  "wiki-30c89ff7e2e280": {
+    "name": "Green Priests",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Green_Priests"
+  },
+  "wiki-766db7b7615e81": {
+    "name": "Grimblades",
+    "region": "Interior Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Grimblades"
+  },
+  "wiki-08b4250aec36dc": {
+    "name": "Ground Defense League",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ground_Defense_League"
+  },
+  "wiki-9be51a779358c5": {
+    "name": "Guard (Tantras)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guard_(Tantras)"
+  },
+  "wiki-444157e13616da": {
+    "name": "Guarded Mind Order",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guarded_Mind_Order"
+  },
+  "wiki-5ba68d517fb53b": {
+    "name": "Guardians of Light",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guardians_of_Light"
+  },
+  "wiki-07c9abe905b1ed": {
+    "name": "Guardians of Skuld",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guardians_of_Skuld"
+  },
+  "wiki-685c3a02d0e462": {
+    "name": "Guild (Wolfenbutte)",
+    "region": "the Whamite Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guild_(Wolfenbutte)"
+  },
+  "wiki-562af01ee1bbf3": {
+    "name": "Guild of Foreign Trade",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guild_of_Foreign_Trade"
+  },
+  "wiki-a767365aac393d": {
+    "name": "Guild of Locked Doors",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guild_of_Locked_Doors"
+  },
+  "wiki-9e91f42a0d3e6d": {
+    "name": "Gulderhorn",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gulderhorn"
+  },
+  "wiki-9647e3c4c99a30": {
+    "name": "Gultoss",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gultoss"
+  },
+  "wiki-f3b74f633c35af": {
+    "name": "Gunder",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gunder"
+  },
+  "wiki-d77ab64f45712a": {
+    "name": "Gundwynd",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gundwynd"
+  },
+  "wiki-822ca8d648aa3a": {
+    "name": "Gutbuster Brigade",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gutbuster_Brigade"
+  },
+  "wiki-403cbbc8e9c8fa": {
+    "name": "Guthmere",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guthmere"
+  },
+  "wiki-0ef1495ae6342d": {
+    "name": "Gwaelon",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gwaelon"
+  },
+  "wiki-ba761f7aefddea": {
+    "name": "Gwarlor chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gwarlor_chaka"
+  },
+  "wiki-51c4a46526ccc8": {
+    "name": "Gyrlond",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gyrlond"
+  },
+  "wiki-a65f7a5f2e02c3": {
+    "name": "Haedi",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Haedi"
+  },
+  "wiki-2c3ade33e7877c": {
+    "name": "Hakahrsi chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hakahrsi_chaka"
+  },
+  "wiki-d526a979a5147c": {
+    "name": "Haladavar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Haladavar"
+  },
+  "wiki-cbdd52c51a99a8": {
+    "name": "Halanthor",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Halanthor"
+  },
+  "wiki-2b8d694d3b7445": {
+    "name": "Halcyon (specialty priest)",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Halcyon_(specialty_priest)"
+  },
+  "wiki-2aa291ad66761b": {
+    "name": "Half-Elven Renegades",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Half-Elven_Renegades"
+  },
+  "wiki-b531ad4470d448": {
+    "name": "Halfling Inc.",
+    "region": "Interior Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Halfling_Inc."
+  },
+  "wiki-ad4bc82aacff80": {
+    "name": "Hall of Mental Splendor",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hall_of_Mental_Splendor"
+  },
+  "wiki-fe6da4b5619f5d": {
+    "name": "Hammaver House",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hammaver_House"
+  },
+  "wiki-5528a5c097d000": {
+    "name": "Hammers",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hammers"
+  },
+  "wiki-2540225a5538e9": {
+    "name": "Hand of Jergal",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hand_of_Jergal"
+  },
+  "wiki-d62967df6d91f5": {
+    "name": "Hand of Yartar",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hand_of_Yartar"
+  },
+  "wiki-36721a0bcac446": {
+    "name": "Handmaidens of the Spider Queen",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Handmaidens_of_the_Spider_Queen"
+  },
+  "wiki-ac5cea7762f41b": {
+    "name": "Handragon",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Handragon"
+  },
+  "wiki-5c865a4d625daa": {
+    "name": "Harbingers of Ixthul",
+    "region": "South Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Harbingers_of_Ixthul"
+  },
+  "wiki-d5490a00e7cea2": {
+    "name": "Harlhaun",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Harlhaun"
+  },
+  "wiki-071e52dc327e54": {
+    "name": "Harmonious Order",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Harmonious_Order"
+  },
+  "wiki-0850b056af77c7": {
+    "name": "Harrowcoaster Coster",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Harrowcoaster_Coster"
+  },
+  "wiki-9bd7fa3d9f0a69": {
+    "name": "Harvestshield Reapers",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Harvestshield_Reapers"
+  },
+  "wiki-b756a7709378b3": {
+    "name": "Hawkdragon",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawkdragon"
+  },
+  "wiki-981a2b1f36754f": {
+    "name": "Hawklin",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawklin"
+  },
+  "wiki-8b1c1b68f1573d": {
+    "name": "Hawkwinter",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawkwinter"
+  },
+  "wiki-a542b1ffda92d6": {
+    "name": "Hawkynfleur",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawkynfleur"
+  },
+  "wiki-cff6fa40ac47c2": {
+    "name": "Headless Serpent, Secret Venom",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Headless_Serpent%2C_Secret_Venom"
+  },
+  "wiki-35124efed69832": {
+    "name": "Heirs of Azure",
+    "archetype": "cult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Heirs_of_Azure"
+  },
+  "wiki-aa2985088f43a5": {
+    "name": "Helm's Hundred",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Helm's_Hundred"
+  },
+  "wiki-efe8aad63a10e3": {
+    "name": "Helmfast",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Helmfast"
+  },
+  "wiki-2925700c990a2f": {
+    "name": "Helms",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Helms"
+  },
+  "wiki-4a88d943c77eaf": {
+    "name": "Heroes of Ascore",
+    "region": "the Savage Frontier",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Heroes_of_Ascore"
+  },
+  "wiki-b369171043af64": {
+    "name": "Hethcanter (family)",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hethcanter_(family)"
+  },
+  "wiki-a1b8ac63d833dd": {
+    "name": "High Forest scout",
+    "region": "the High Forest",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/High_Forest_scout"
+  },
+  "wiki-f01e612c5531f3": {
+    "name": "Highmoon Trading Coster",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Highmoon_Trading_Coster"
+  },
+  "wiki-0632b979cc2684": {
+    "name": "Hiilgauntlet",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hiilgauntlet"
+  },
+  "wiki-bc804c1b68f94f": {
+    "name": "Hillsfar Rogues' Guild",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hillsfar_Rogues'_Guild"
+  },
+  "wiki-0122d158563a4c": {
+    "name": "Hirehook",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hirehook"
+  },
+  "wiki-6acc1af94d18f2": {
+    "name": "Hlath (family)",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hlath_(family)"
+  },
+  "wiki-3347aa8045dd00": {
+    "name": "Hlombur",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hlombur"
+  },
+  "wiki-37f52b3527ef8b": {
+    "name": "Hoktant chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hoktant_chaka"
+  },
+  "wiki-9b92253c302c1e": {
+    "name": "Holy Ones",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Holy_Ones"
+  },
+  "wiki-a45cd04afbc387": {
+    "name": "Holy Order of the Most Skilled Architects and Bridgemakers",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Holy_Order_of_the_Most_Skilled_Architects_and_Bridgemakers"
+  },
+  "wiki-9add7dc5ed5be5": {
+    "name": "Holy Warriors of Suffering",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Holy_Warriors_of_Suffering"
+  },
+  "wiki-2bc4e82daf0242": {
+    "name": "Homurr Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Homurr_Dynasty"
+  },
+  "wiki-06800f660f39f6": {
+    "name": "Horde of the Wastes",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Horde_of_the_Wastes"
+  },
+  "wiki-86e0e8ecb4088f": {
+    "name": "Hordes of Dragonspear (army)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hordes_of_Dragonspear_(army)"
+  },
+  "wiki-fa1a203d73bf1e": {
+    "name": "Horgardin",
+    "archetype": "faith",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Horgardin"
+  },
+  "wiki-da3c0b2c78d436": {
+    "name": "Horthlaer",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Horthlaer"
+  },
+  "wiki-9f167c82db4d8d": {
+    "name": "Hothemer",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hothemer"
+  },
+  "wiki-38d99239b14e6b": {
+    "name": "House Agrach Dyrr",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Agrach_Dyrr"
+  },
+  "wiki-60db39c5f0c521": {
+    "name": "House Aleval",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Aleval"
+  },
+  "wiki-6d0e36de5067fa": {
+    "name": "House Arabani",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Arabani"
+  },
+  "wiki-21b6110cc35860": {
+    "name": "House Basadoni",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Basadoni"
+  },
+  "wiki-6d6b887011799f": {
+    "name": "House Belek'tyr",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Belek'tyr"
+  },
+  "wiki-0f19d7980a16d2": {
+    "name": "House Bron'tej",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Bron'tej"
+  },
+  "wiki-441e529d393d25": {
+    "name": "House Celofraie",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Celofraie"
+  },
+  "wiki-c4d9c64cc2e31a": {
+    "name": "House Do'Urden",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Do'Urden"
+  },
+  "wiki-cdbfe6c96b41ce": {
+    "name": "House Druu'giir",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Druu'giir"
+  },
+  "wiki-88f154c32e87ac": {
+    "name": "House Duskryn",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Duskryn"
+  },
+  "wiki-42d164c7a10c92": {
+    "name": "House Elec'thil",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Elec'thil"
+  },
+  "wiki-d47d0e172b1685": {
+    "name": "House Everhate",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Everhate"
+  },
+  "wiki-40ba2d81a3ce10": {
+    "name": "House Fathomlin",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Fathomlin"
+  },
+  "wiki-62e1e00ea1e48a": {
+    "name": "House Freth",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Freth"
+  },
+  "wiki-eb7544f7b0b2b2": {
+    "name": "House Godeep",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Godeep"
+  },
+  "wiki-abfe0be368eeaa": {
+    "name": "House H'kar",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_H'kar"
+  },
+  "wiki-9d875be841b4c2": {
+    "name": "House Higure",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Higure"
+  },
+  "wiki-831e51a10d067b": {
+    "name": "House Hrost Ulu'ar",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Hrost_Ulu'ar"
+  },
+  "wiki-feb268e49cd79e": {
+    "name": "House Hun'ett",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Hun'ett"
+  },
+  "wiki-efad0c8ea3ab23": {
+    "name": "House Jaelre",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Jaelre"
+  },
+  "wiki-74b204bb8e30ff": {
+    "name": "House Maevret",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Maevret"
+  },
+  "wiki-6828de8c47a847": {
+    "name": "House Masq'il'yr",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Masq'il'yr"
+  },
+  "wiki-0f1cc060dd5693": {
+    "name": "House Melarn (Menzoberranzan)",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Melarn_(Menzoberranzan)"
+  },
+  "wiki-45a13103f08577": {
+    "name": "House Millithor",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Millithor"
+  },
+  "wiki-f20b5953e20002": {
+    "name": "House Mlin'thobbyn",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Mlin'thobbyn"
+  },
+  "wiki-be898d4dc229c8": {
+    "name": "House Nasadra",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Nasadra"
+  },
+  "wiki-e05188ac1978c6": {
+    "name": "House Norjah",
+    "archetype": "noble",
+    "nobleContinuity": true,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Norjah"
+  },
+  "wiki-a832be3adfd658": {
+    "name": "House Nurbonnis",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Nurbonnis"
+  },
+  "wiki-2fcc69b28f0d2a": {
+    "name": "House of Dilvanthor",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_of_Dilvanthor"
+  },
+  "wiki-5ae2b4fcd1fbf9": {
+    "name": "House of Helcaliant",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_of_Helcaliant"
+  },
+  "wiki-4c2219f787dd69": {
+    "name": "House of Osriant",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_of_Osriant"
+  },
+  "wiki-210345b9427b51": {
+    "name": "House of Ramathant",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_of_Ramathant"
+  },
+  "wiki-3ebc2e9d150db8": {
+    "name": "House of the Black Flame",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_of_the_Black_Flame"
+  },
+  "wiki-f14b9dfbd2abbc": {
+    "name": "House of Tholaunt",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_of_Tholaunt"
+  },
+  "wiki-6051ceeeee6fee": {
+    "name": "House of Whelk",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_of_Whelk"
+  },
+  "wiki-a02887e23fd9c3": {
+    "name": "House of Yarthin",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_of_Yarthin"
+  },
+  "wiki-c54c8a431ef51f": {
+    "name": "House Orogoth",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Orogoth"
+  },
+  "wiki-1c4d21ef3ebbff": {
+    "name": "House Ousstyl (Menzoberranzan)",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Ousstyl_(Menzoberranzan)"
+  },
+  "wiki-a2e21762500270": {
+    "name": "House S'sril",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_S'sril"
+  },
+  "wiki-394820921a0e2e": {
+    "name": "House Serrat",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Serrat"
+  },
+  "wiki-e039b9b6f09c72": {
+    "name": "House Shadalun",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Shadalun"
+  },
+  "wiki-707138bcf193fe": {
+    "name": "House Srune'Lett",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Srune'Lett"
+  },
+  "wiki-1732b690c0aad3": {
+    "name": "House Syr'thaerl",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Syr'thaerl"
+  },
+  "wiki-db33a32c821171": {
+    "name": "House T'orgh",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_T'orgh"
+  },
+  "wiki-054e5eaf35b820": {
+    "name": "House Teken'duis",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Teken'duis"
+  },
+  "wiki-d4ac7fe0c7d9d5": {
+    "name": "House Tethyr",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Tethyr"
+  },
+  "wiki-9f10ab99645187": {
+    "name": "House Thaeyalla",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Thaeyalla"
+  },
+  "wiki-d1c5ff70f913db": {
+    "name": "House Tuin'Tarl",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Tuin'Tarl"
+  },
+  "wiki-ccff3dc5bba679": {
+    "name": "House Uoswiir",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Uoswiir"
+  },
+  "wiki-dce189658db977": {
+    "name": "House Veruna",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Veruna"
+  },
+  "wiki-29eef8c0997740": {
+    "name": "House X'larraz'et'soj",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_X'larraz'et'soj"
+  },
+  "wiki-0f1e871d8ddad0": {
+    "name": "Hunabar",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hunabar"
+  },
+  "wiki-8c72b58e547c0f": {
+    "name": "Hunt",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hunt"
+  },
+  "wiki-24c331b6ff4552": {
+    "name": "Huntcrown",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Huntcrown"
+  },
+  "wiki-d0724374ff4c07": {
+    "name": "Hunters of Vengeance",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hunters_of_Vengeance"
+  },
+  "wiki-4248392a8665a5": {
+    "name": "Huntingdown",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Huntingdown"
+  },
+  "wiki-10cb5a505e1e3f": {
+    "name": "Huntinghorn",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Huntinghorn"
+  },
+  "wiki-b17b49d8856f93": {
+    "name": "Husteem",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Husteem"
+  },
+  "wiki-2d586ce8b94888": {
+    "name": "Hyraken",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hyraken"
+  },
+  "wiki-566fe60d856395": {
+    "name": "Ibryiil",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ibryiil"
+  },
+  "wiki-81b2981cdac53a": {
+    "name": "Ice Troll lodge",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ice_Troll_lodge"
+  },
+  "wiki-5f68de721f818d": {
+    "name": "Icy Claws",
+    "region": "Northeast Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Icy_Claws"
+  },
+  "wiki-7fef1c719102ac": {
+    "name": "Idogyr",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Idogyr"
+  },
+  "wiki-305ca2f06b24b1": {
+    "name": "Ildacer Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ildacer_Dynasty"
+  },
+  "wiki-12fb94ad016fcd": {
+    "name": "Ilitul",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ilitul"
+  },
+  "wiki-cd49b9083c77a6": {
+    "name": "Illance",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Illance"
+  },
+  "wiki-19a187230c08f4": {
+    "name": "Ilvastarr",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ilvastarr"
+  },
+  "wiki-29b85fa3e0a7a0": {
+    "name": "Ilzimmer",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ilzimmer"
+  },
+  "wiki-031188d0be7a2b": {
+    "name": "Imperial Air Corps",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Imperial_Air_Corps"
+  },
+  "wiki-298ac819246d71": {
+    "name": "Imperial Army",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Imperial_Army"
+  },
+  "wiki-a7110e640c7f7a": {
+    "name": "Imperial Guard of Agenais",
+    "archetype": "military",
+    "region": "the Whamite Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Imperial_Guard_of_Agenais"
+  },
+  "wiki-995d1dda63a832": {
+    "name": "Impilturan demonslayer",
+    "region": "Impiltur",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Impilturan_demonslayer"
+  },
+  "wiki-b237af7194e2bd": {
+    "name": "Indemmer",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Indemmer"
+  },
+  "wiki-2a2307610acda7": {
+    "name": "Indesm",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Indesm"
+  },
+  "wiki-d77e5d324ff1e1": {
+    "name": "Industrious Brothers and Sisters of Carpentry, Cabinetry, Puppetry, and Toymaking",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Industrious_Brothers_and_Sisters_of_Carpentry%2C_Cabinetry%2C_Puppetry%2C_and_Toymaking"
+  },
+  "wiki-4b57196c610a17": {
+    "name": "Iravan",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Iravan"
+  },
+  "wiki-484908caad9d31": {
+    "name": "Irithyl",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Irithyl"
+  },
+  "wiki-6526d4d5a6cb38": {
+    "name": "Irlingstar",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Irlingstar"
+  },
+  "wiki-43e8d9d056c86c": {
+    "name": "Iron Collar Band",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Iron_Collar_Band"
+  },
+  "wiki-5153b3520536bc": {
+    "name": "Iron Guards",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Iron_Guards"
+  },
+  "wiki-fd09e64d325934": {
+    "name": "Ironfell Council",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ironfell_Council"
+  },
+  "wiki-aed20f042064d7": {
+    "name": "Ironseth",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ironseth"
+  },
+  "wiki-da69119c70a21f": {
+    "name": "Irooukudel",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Irooukudel"
+  },
+  "wiki-d8dbc6535b6bbd": {
+    "name": "Isterin",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Isterin"
+  },
+  "wiki-28e776dd1e454d": {
+    "name": "Jaipur chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jaipur_chaka"
+  },
+  "wiki-2b75d52c96a263": {
+    "name": "Janessar",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Janessar"
+  },
+  "wiki-e4edd3c0d5f48a": {
+    "name": "Jardeth",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jardeth"
+  },
+  "wiki-b1fd089d7528ac": {
+    "name": "Jarthoon",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jarthoon"
+  },
+  "wiki-65684a5326c23f": {
+    "name": "Jathlet",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jathlet"
+  },
+  "wiki-eab5b296362d85": {
+    "name": "Jedea",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jedea"
+  },
+  "wiki-9342865214b401": {
+    "name": "Jhansczil",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jhansczil"
+  },
+  "wiki-4e9f48e551adb2": {
+    "name": "Jhasinnar Sodality",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jhasinnar_Sodality"
+  },
+  "wiki-3f9f84eb8ce237": {
+    "name": "Jotunslayers",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jotunslayers"
+  },
+  "wiki-b80554f27b4ada": {
+    "name": "Jungle druid",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jungle_druid"
+  },
+  "wiki-92bce199ebcd60": {
+    "name": "Kant Family",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kant_Family"
+  },
+  "wiki-6d13045afbd5c5": {
+    "name": "Karakil chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Karakil_chaka"
+  },
+  "wiki-d3c3330f5b8dd6": {
+    "name": "Kardic Legion",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kardic_Legion"
+  },
+  "wiki-a62096b338cef6": {
+    "name": "Karn",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Karn"
+  },
+  "wiki-27e16f83743f0b": {
+    "name": "Kashik",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kashik"
+  },
+  "wiki-47d8de461afa61": {
+    "name": "Kavalrachni",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kavalrachni"
+  },
+  "wiki-f6ad338f8dd8a7": {
+    "name": "Keepers of the Mystic Flame",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Keepers_of_the_Mystic_Flame"
+  },
+  "wiki-6d7638a02656cc": {
+    "name": "Kendrick",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kendrick"
+  },
+  "wiki-5015d5a4fe89a7": {
+    "name": "Keskrel",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Keskrel"
+  },
+  "wiki-cb6d435b5c268b": {
+    "name": "Kimball",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kimball"
+  },
+  "wiki-310bef459f0694": {
+    "name": "Kincaid",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kincaid"
+  },
+  "wiki-253601d40ac8f9": {
+    "name": "Kirinar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kirinar"
+  },
+  "wiki-790e4f1faf3806": {
+    "name": "Knights Fallen",
+    "archetype": "faith",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_Fallen"
+  },
+  "wiki-512c0cbfe7e98a": {
+    "name": "Knights of Ilmater",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_Ilmater"
+  },
+  "wiki-4e9be5b313e926": {
+    "name": "Knights of Samular",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_Samular"
+  },
+  "wiki-54ae77a74cd68e": {
+    "name": "Knights of Synnoria",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_Synnoria"
+  },
+  "wiki-fb57cea4a10652": {
+    "name": "Knights of the Black Fist",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Black_Fist"
+  },
+  "wiki-a74ff62990eaef": {
+    "name": "Knights of the Black Gauntlet",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Black_Gauntlet"
+  },
+  "wiki-9c69914453d6d2": {
+    "name": "Knights of the Bleeding Shield",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Bleeding_Shield"
+  },
+  "wiki-ae89ea187c4597": {
+    "name": "Knights of the Crescent Moon",
+    "archetype": "military",
+    "region": "the Lands of Intrigue",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Crescent_Moon"
+  },
+  "wiki-a463c51403f832": {
+    "name": "Knights of the Eternal Order",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Eternal_Order"
+  },
+  "wiki-c18c1a322167a6": {
+    "name": "Knights of the Fire Drake",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Fire_Drake"
+  },
+  "wiki-edb7de96fc6d3e": {
+    "name": "Knights of the Five-Thorned Rose",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Five-Thorned_Rose"
+  },
+  "wiki-26af5bea7ad974": {
+    "name": "Knights of the Golden Rooster",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Golden_Rooster"
+  },
+  "wiki-29d6dfb8acda6d": {
+    "name": "Knights of the Mystic Fire",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Mystic_Fire"
+  },
+  "wiki-3c460123d01cb0": {
+    "name": "Knights of the North",
+    "archetype": "military",
+    "region": "North Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_North"
+  },
+  "wiki-3c1a7705da7429": {
+    "name": "Knights of the Phoenix",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Phoenix"
+  },
+  "wiki-0eb26f6bee9213": {
+    "name": "Knights of the Raven",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Raven"
+  },
+  "wiki-bc1ec0f6da6e6c": {
+    "name": "Knights of the Sword Coast",
+    "region": "West Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Sword_Coast"
+  },
+  "wiki-986d7838854ac7": {
+    "name": "Knights of the Unicorn",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Unicorn"
+  },
+  "wiki-dd62c3e05efdbb": {
+    "name": "Knights of the Wind's Four Quarters",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Wind's_Four_Quarters"
+  },
+  "wiki-6490784d5751eb": {
+    "name": "Knights Royal",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_Royal"
+  },
+  "wiki-4bd24375626831": {
+    "name": "Kormallis",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kormallis"
+  },
+  "wiki-3eb527cc3c3228": {
+    "name": "Korrunhel Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Korrunhel_Dynasty"
+  },
+  "wiki-56eae211c37a8e": {
+    "name": "Kothont",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kothont"
+  },
+  "wiki-965e7d97b69fbf": {
+    "name": "Kraliqh",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kraliqh"
+  },
+  "wiki-92bcd0bfe03556": {
+    "name": "Kuldath",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kuldath"
+  },
+  "wiki-7b05fa82fd73e0": {
+    "name": "Lance Defenders",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lance_Defenders"
+  },
+  "wiki-6a96670be0e89f": {
+    "name": "Lancers of Death",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lancers_of_Death"
+  },
+  "wiki-600700f3458b2b": {
+    "name": "Lances of Leilon",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lances_of_Leilon"
+  },
+  "wiki-72f36de51cb303": {
+    "name": "Lanngolyn",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lanngolyn"
+  },
+  "wiki-e7fbc22d5a6c49": {
+    "name": "Lar & Sons Imports",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lar_%26_Sons_Imports"
+  },
+  "wiki-4e58bbcb88201c": {
+    "name": "Lathkule",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lathkule"
+  },
+  "wiki-27714ebb55f837": {
+    "name": "Legion of Bone",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Legion_of_Bone"
+  },
+  "wiki-231f1f927c22d5": {
+    "name": "Leorduin",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Leorduin"
+  },
+  "wiki-e9ada57e3c111e": {
+    "name": "Lightfingers",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lightfingers"
+  },
+  "wiki-3e33e2a3476c28": {
+    "name": "Linnacker",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Linnacker"
+  },
+  "wiki-daf418c8fe3462": {
+    "name": "Lionshield Coster",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lionshield_Coster"
+  },
+  "wiki-97e1e6f08b782f": {
+    "name": "Liontower",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Liontower"
+  },
+  "wiki-b9f5fcccc7dd02": {
+    "name": "Literate Brotherhood",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Literate_Brotherhood"
+  },
+  "wiki-5ee7ba6a364703": {
+    "name": "Living Axe",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Living_Axe"
+  },
+  "wiki-3bb51e94b3d41d": {
+    "name": "Lobilyn",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lobilyn"
+  },
+  "wiki-cab918c2a3a4f6": {
+    "name": "Lockkeepers",
+    "archetype": "faith",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lockkeepers"
+  },
+  "wiki-4bfeadc9d340d2": {
+    "name": "Lone wolf",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lone_wolf"
+  },
+  "wiki-1f4e9cf1b10445": {
+    "name": "Longbottle",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Longbottle"
+  },
+  "wiki-fa91ff43d75934": {
+    "name": "Longbrooke",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Longbrooke"
+  },
+  "wiki-a8731395620380": {
+    "name": "Lord's Men",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lord's_Men"
+  },
+  "wiki-b564465c027e10": {
+    "name": "Lords of the Inner Reach",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lords_of_the_Inner_Reach"
+  },
+  "wiki-827f73eb38a46d": {
+    "name": "Loroun",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Loroun"
+  },
+  "wiki-fad420ef166be5": {
+    "name": "Lostafinga",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lostafinga"
+  },
+  "wiki-65da792555886b": {
+    "name": "Loudwater Guard",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Loudwater_Guard"
+  },
+  "wiki-0a78473c2e0e3f": {
+    "name": "Luminaries",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Luminaries"
+  },
+  "wiki-053a457062e7fe": {
+    "name": "Lurian",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lurian"
+  },
+  "wiki-38e2c9b62e054d": {
+    "name": "Maces of Elversult",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Maces_of_Elversult"
+  },
+  "wiki-f5692442c23789": {
+    "name": "MacIntyre",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/MacIntyre"
+  },
+  "wiki-e5ec5176618df3": {
+    "name": "Maendellyn",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Maendellyn"
+  },
+  "wiki-fb55d663f257a7": {
+    "name": "Maerklos",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Maerklos"
+  },
+  "wiki-845739ab226dbd": {
+    "name": "Maernos",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Maernos"
+  },
+  "wiki-7fba830cb8f519": {
+    "name": "Mages of Saruun",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mages_of_Saruun"
+  },
+  "wiki-b9c886fad45623": {
+    "name": "Mairshar",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mairshar"
+  },
+  "wiki-5ab64434942c37": {
+    "name": "Majarra",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Majarra"
+  },
+  "wiki-c31246f2ca8f78": {
+    "name": "Malauthar",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Malauthar"
+  },
+  "wiki-e4049aae218339": {
+    "name": "Malgath",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Malgath"
+  },
+  "wiki-2cba8fcec87053": {
+    "name": "Mallyth",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mallyth"
+  },
+  "wiki-8eed4d7791f621": {
+    "name": "Malsander",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Malsander"
+  },
+  "wiki-6e73225f66c390": {
+    "name": "Maluradek",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Maluradek"
+  },
+  "wiki-f107074f51e8c1": {
+    "name": "Malveen",
+    "archetype": "noble",
+    "nobleContinuity": true,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Malveen"
+  },
+  "wiki-f186db49e642da": {
+    "name": "Mameluks",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mameluks"
+  },
+  "wiki-0f0f752070f269": {
+    "name": "Mandible",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mandible"
+  },
+  "wiki-1cf8029caa8bc7": {
+    "name": "Manthar",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Manthar"
+  },
+  "wiki-c9946dcbc125b0": {
+    "name": "Many Long Arms",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Many_Long_Arms"
+  },
+  "wiki-28c9cf8c646254": {
+    "name": "Many-Fanged Serpent",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Many-Fanged_Serpent"
+  },
+  "wiki-270658e56b367f": {
+    "name": "Maquar",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Maquar"
+  },
+  "wiki-567d39c3389d34": {
+    "name": "Margaster",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Margaster"
+  },
+  "wiki-920e24b7b14e53": {
+    "name": "Marhana Shipping",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Marhana_Shipping"
+  },
+  "wiki-9d672b824d3c56": {
+    "name": "Marines of the Seven Seas",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Marines_of_the_Seven_Seas"
+  },
+  "wiki-81d19339c4a4cf": {
+    "name": "Marliir",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Marliir"
+  },
+  "wiki-c58548904b929b": {
+    "name": "Marsember Watch",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Marsember_Watch"
+  },
+  "wiki-bedd04d330e0ed": {
+    "name": "Martyr's Progeny",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Martyr's_Progeny"
+  },
+  "wiki-b9c41dc9e4f6de": {
+    "name": "Massalan",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Massalan"
+  },
+  "wiki-c2d305b2e881a7": {
+    "name": "Mathlin",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mathlin"
+  },
+  "wiki-45e87f8d444812": {
+    "name": "Mazewalker",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mazewalker"
+  },
+  "wiki-491df9d395274f": {
+    "name": "Melshimber",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Melshimber"
+  },
+  "wiki-9dda84877ee4c6": {
+    "name": "Merchant houses of Ravens Bluff",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Merchant_houses_of_Ravens_Bluff"
+  },
+  "wiki-a63669ad910b08": {
+    "name": "Merchant's League",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Merchant's_League"
+  },
+  "wiki-fac1aceca88f8b": {
+    "name": "Merchants Council (Ravens Bluff)",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Merchants_Council_(Ravens_Bluff)"
+  },
+  "wiki-81ff60a322a8a2": {
+    "name": "Merchants Guild (Arrabar)",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Merchants_Guild_(Arrabar)"
+  },
+  "wiki-cdc4d298b068cd": {
+    "name": "Merchants' Guild",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Merchants'_Guild"
+  },
+  "wiki-9a52eb0c80c718": {
+    "name": "Merendil",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Merendil"
+  },
+  "wiki-0bebf1e18f6574": {
+    "name": "Mier Clan",
+    "region": "the Whamite Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mier_Clan"
+  },
+  "wiki-bdd3fc8f88b486": {
+    "name": "Mindosel Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mindosel_Dynasty"
+  },
+  "wiki-c0625d3bcff5b7": {
+    "name": "Mindulgulph Mercenary Company",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mindulgulph_Mercenary_Company"
+  },
+  "wiki-99a9b96d042c6c": {
+    "name": "Minstrelwish",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Minstrelwish"
+  },
+  "wiki-8bd0d7fa5bee25": {
+    "name": "Mirandor Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mirandor_Dynasty"
+  },
+  "wiki-7b9fe50472580a": {
+    "name": "Mischiefmaker",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mischiefmaker"
+  },
+  "wiki-fe914ec099f8e7": {
+    "name": "Mist of Shadows",
+    "region": "Cormanthor",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mist_of_Shadows"
+  },
+  "wiki-06ce64fac20078": {
+    "name": "Mistwind",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mistwind"
+  },
+  "wiki-2b46b943e3662d": {
+    "name": "Mithertul",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mithertul"
+  },
+  "wiki-3974eed622ab3f": {
+    "name": "Mithril Legion",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mithril_Legion"
+  },
+  "wiki-fa33c15892d475": {
+    "name": "Moneylenders' Coalition",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moneylenders'_Coalition"
+  },
+  "wiki-9bfe9e37384ade": {
+    "name": "Monks of Nabbach",
+    "region": "the Whamite Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Monks_of_Nabbach"
+  },
+  "wiki-e2caa2e596ecc5": {
+    "name": "Monthor",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Monthor"
+  },
+  "wiki-0e0ad06cdd8ca7": {
+    "name": "Moon Daggers",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moon_Daggers"
+  },
+  "wiki-426e735df9d79e": {
+    "name": "Moon knights",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moon_knights"
+  },
+  "wiki-c031e95c714008": {
+    "name": "Moonbrace",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moonbrace"
+  },
+  "wiki-26e4fd1fd78f7b": {
+    "name": "Moonclaws",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moonclaws"
+  },
+  "wiki-bf69d26da26b84": {
+    "name": "Moonglow (family)",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moonglow_(family)"
+  },
+  "wiki-83d8c12241ed5f": {
+    "name": "Moonstar (family)",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moonstar_(family)"
+  },
+  "wiki-0141398c0ed3ab": {
+    "name": "Moorland",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moorland"
+  },
+  "wiki-2cccdc3097b14b": {
+    "name": "Morada Topolino",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Morada_Topolino"
+  },
+  "wiki-d0552ffba1b497": {
+    "name": "Morn",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Morn"
+  },
+  "wiki-33e541129f682b": {
+    "name": "Morvaeril",
+    "archetype": "noble",
+    "region": "Cormanthor",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Morvaeril"
+  },
+  "wiki-39b6e3f2a70d8d": {
+    "name": "Most Arcane Order of Gearmakers, Clockmakers, and Automationists",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Most_Arcane_Order_of_Gearmakers%2C_Clockmakers%2C_and_Automationists"
+  },
+  "wiki-deb189b227fd96": {
+    "name": "Most Holy Order of the Sacred Shrike",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Most_Holy_Order_of_the_Sacred_Shrike"
+  },
+  "wiki-c5f76878ef16d3": {
+    "name": "Most Solemn Order of the Silent Shroud",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Most_Solemn_Order_of_the_Silent_Shroud"
+  },
+  "wiki-2f0f335f634301": {
+    "name": "Most Transcendent Affiliation of Paradisiacal Pens",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Most_Transcendent_Affiliation_of_Paradisiacal_Pens"
+  },
+  "wiki-6e1940be95b7a7": {
+    "name": "Mrolgyet's Legion",
+    "archetype": "military",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mrolgyet's_Legion"
+  },
+  "wiki-2576442443271c": {
+    "name": "Myrkul's Legion",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Myrkul's_Legion"
+  },
+  "wiki-29a12548400442": {
+    "name": "N'Vaelahr",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/N'Vaelahr"
+  },
+  "wiki-b888e10967a57b": {
+    "name": "Naelishti's Naturals",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Naelishti's_Naturals"
+  },
+  "wiki-d6a275c9d99142": {
+    "name": "Naerhand",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Naerhand"
+  },
+  "wiki-e7cbacb3e4dd63": {
+    "name": "Nalander",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nalander"
+  },
+  "wiki-ae7d988d8e9f04": {
+    "name": "Nallojal",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nallojal"
+  },
+  "wiki-8a9a08aa0a5f5c": {
+    "name": "Nandar",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nandar"
+  },
+  "wiki-8c8f6a4d3adf5c": {
+    "name": "Naskurl",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Naskurl"
+  },
+  "wiki-4773da426edf58": {
+    "name": "Naug-orls",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Naug-orls"
+  },
+  "wiki-4f3ad0b38345db": {
+    "name": "Nebelungen",
+    "region": "the Whamite Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nebelungen"
+  },
+  "wiki-c8c121e9ecf8c1": {
+    "name": "Neddic Legion",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Neddic_Legion"
+  },
+  "wiki-374a00d0fc7297": {
+    "name": "Nemrin",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nemrin"
+  },
+  "wiki-4df5600755cf4f": {
+    "name": "Nesher",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nesher"
+  },
+  "wiki-3f5aaaffb70ef7": {
+    "name": "Nethertide Horde",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nethertide_Horde"
+  },
+  "wiki-921f71a18d50f5": {
+    "name": "Neverember",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Neverember"
+  },
+  "wiki-efb37cb3b3582a": {
+    "name": "Neverwinter Guard",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Neverwinter_Guard"
+  },
+  "wiki-bc747ab72859b7": {
+    "name": "Ni'Tessine",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ni'Tessine"
+  },
+  "wiki-9b53ea4240a50f": {
+    "name": "Night Brigade",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Night_Brigade"
+  },
+  "wiki-710af8a01ed36d": {
+    "name": "Night Knives",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Night_Knives"
+  },
+  "wiki-81cb24651bd2a5": {
+    "name": "Night Masks",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Night_Masks"
+  },
+  "wiki-d53f2d1f7b13d5": {
+    "name": "Nightbird",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nightbird"
+  },
+  "wiki-f436af07b7eb0e": {
+    "name": "Nightfire Lances",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nightfire_Lances"
+  },
+  "wiki-ab99cef10c8b53": {
+    "name": "Nlossae",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nlossae"
+  },
+  "wiki-6c2b4a64d3f063": {
+    "name": "Norwood",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Norwood"
+  },
+  "wiki-353dc6558cbd05": {
+    "name": "Nyaril",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nyaril"
+  },
+  "wiki-6d8e19087b6064": {
+    "name": "Nyntynel",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nyntynel"
+  },
+  "wiki-b491031068d3de": {
+    "name": "Oberon (family)",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Oberon_(family)"
+  },
+  "wiki-d7a548c591f892": {
+    "name": "Olaundran",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Olaundran"
+  },
+  "wiki-4341c6d7ee3aa5": {
+    "name": "Old Lodge",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Old_Lodge"
+  },
+  "wiki-5b73e5410f1736": {
+    "name": "Old Order",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Old_Order"
+  },
+  "wiki-ce30e4c06577d6": {
+    "name": "Olyrnn",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Olyrnn"
+  },
+  "wiki-3de264f69c422e": {
+    "name": "Onsil",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Onsil"
+  },
+  "wiki-5be3175d158856": {
+    "name": "Oracles of the Moon",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Oracles_of_the_Moon"
+  },
+  "wiki-05f5676593bfae": {
+    "name": "Order of Belox",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_Belox"
+  },
+  "wiki-b97acaba4e9bd0": {
+    "name": "Order of Crimson Warlocks",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_Crimson_Warlocks"
+  },
+  "wiki-5235791ae87047": {
+    "name": "Order of Cryptic Transformational Purity",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_Cryptic_Transformational_Purity"
+  },
+  "wiki-186fce7a27d33a": {
+    "name": "Order of Ilmater's Brethren",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_Ilmater's_Brethren"
+  },
+  "wiki-9afbda38ecd24e": {
+    "name": "Order of One Thousand Nightmares",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_One_Thousand_Nightmares"
+  },
+  "wiki-01af2b37748967": {
+    "name": "Order of Puissant Stonemasons and Stonecarvers",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_Puissant_Stonemasons_and_Stonecarvers"
+  },
+  "wiki-e553a95bbef21c": {
+    "name": "Order of Rainbow Monks",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_Rainbow_Monks"
+  },
+  "wiki-fe6450e0f906b2": {
+    "name": "Order of the Black Flame",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Black_Flame"
+  },
+  "wiki-7100b14fbbaf0a": {
+    "name": "Order of the Bladewright",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Bladewright"
+  },
+  "wiki-cc67f6f25b21e9": {
+    "name": "Order of the Broken Blade",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Broken_Blade"
+  },
+  "wiki-89d31b37c13d00": {
+    "name": "Order of the Burning Dawn",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Burning_Dawn"
+  },
+  "wiki-43faa9a724f2fd": {
+    "name": "Order of the Calming Wave",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Calming_Wave"
+  },
+  "wiki-4071cfb811d95f": {
+    "name": "Order of the Forgotten Page",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Forgotten_Page"
+  },
+  "wiki-aa24e4596ed1bc": {
+    "name": "Order of the Gilt Laurel",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Gilt_Laurel"
+  },
+  "wiki-93891dcc029c86": {
+    "name": "Order of the Golden Coin",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Golden_Coin"
+  },
+  "wiki-a2f22f0216241d": {
+    "name": "Order of the Golden Cup",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Golden_Cup"
+  },
+  "wiki-3be32ceadc878f": {
+    "name": "Order of the Golden Lion",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Golden_Lion"
+  },
+  "wiki-1884a0baf55833": {
+    "name": "Order of the Half Moon",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Half_Moon"
+  },
+  "wiki-547e25abf0c30a": {
+    "name": "Order of the Ibis Feather",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Ibis_Feather"
+  },
+  "wiki-0597432e4baa6a": {
+    "name": "Order of the Red Falcon",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Red_Falcon"
+  },
+  "wiki-8461b5b003bef2": {
+    "name": "Order of the Risen Scepter",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Risen_Scepter"
+  },
+  "wiki-daaf780518b690": {
+    "name": "Order of the Unicorn",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Unicorn"
+  },
+  "wiki-088335441e3624": {
+    "name": "Order of the Unicorn's Horn",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Unicorn's_Horn"
+  },
+  "wiki-96dec83d8d1f84": {
+    "name": "Order of the Watchful Lion",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Watchful_Lion"
+  },
+  "wiki-06e1bd530fed90": {
+    "name": "Order of Tye",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_Tye"
+  },
+  "wiki-e83d0c02b12d7b": {
+    "name": "Orissar chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Orissar_chaka"
+  },
+  "wiki-6d5ceecc8e906e": {
+    "name": "Ormitar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ormitar"
+  },
+  "wiki-c44c291a9c03d1": {
+    "name": "Ormynd",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ormynd"
+  },
+  "wiki-3b84bf66aa452c": {
+    "name": "Ornwindsea",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ornwindsea"
+  },
+  "wiki-d4beab19bf2648": {
+    "name": "Oromanche",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Oromanche"
+  },
+  "wiki-65fe3b3f64cfdf": {
+    "name": "Ortauré",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ortaur%C3%A9"
+  },
+  "wiki-c4b5d76b608826": {
+    "name": "Orthodox Church of Oghma",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Orthodox_Church_of_Oghma"
+  },
+  "wiki-62a1803cf95532": {
+    "name": "Owlbear lodge",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Owlbear_lodge"
+  },
+  "wiki-ff72f19198e7be": {
+    "name": "Padhran religion",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Padhran_religion"
+  },
+  "wiki-1a353d1e2160ee": {
+    "name": "Paeral",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Paeral"
+  },
+  "wiki-eca548ec16dc29": {
+    "name": "Paerindon",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Paerindon"
+  },
+  "wiki-21876f9ab57812": {
+    "name": "Paertrover",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Paertrover"
+  },
+  "wiki-60b5828e0bbe0e": {
+    "name": "Paladins of Velen",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Paladins_of_Velen"
+  },
+  "wiki-604c1acf8417d6": {
+    "name": "Palraedinor",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Palraedinor"
+  },
+  "wiki-4348bb544ca3dd": {
+    "name": "Panthras Procuring",
+    "archetype": "trade",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Panthras_Procuring"
+  },
+  "wiki-5c8cb875d09b7c": {
+    "name": "Peacemen",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Peacemen"
+  },
+  "wiki-74cc52669c95a9": {
+    "name": "Pearled Harp",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Pearled_Harp"
+  },
+  "wiki-d97af5bea5c7fa": {
+    "name": "Pegasus Archery Company",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Pegasus_Archery_Company"
+  },
+  "wiki-d522ca32707d26": {
+    "name": "Pemberton",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Pemberton"
+  },
+  "wiki-e43397b23faf85": {
+    "name": "Perfectone Mercantile",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Perfectone_Mercantile"
+  },
+  "wiki-c30d2fe06237ff": {
+    "name": "Phaelbart Nobles",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phaelbart_Nobles"
+  },
+  "wiki-726c03bb94e7d9": {
+    "name": "Phaulkon",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phaulkon"
+  },
+  "wiki-9dd909c1661014": {
+    "name": "Phelaniityr",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phelaniityr"
+  },
+  "wiki-8ac20e068099b0": {
+    "name": "Phull",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phull"
+  },
+  "wiki-a7da751ee6352a": {
+    "name": "Phylund",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phylund"
+  },
+  "wiki-af2bea1f1c379e": {
+    "name": "Piiradost",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Piiradost"
+  },
+  "wiki-59f89b0907245e": {
+    "name": "Pillars of the Realms",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Pillars_of_the_Realms"
+  },
+  "wiki-6f72f97c363b35": {
+    "name": "Plague-mother's Children",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Plague-mother's_Children"
+  },
+  "wiki-795ed03b0b2201": {
+    "name": "Platinum Cadre",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Platinum_Cadre"
+  },
+  "wiki-e981f8ade4cff6": {
+    "name": "Poisoned Quill",
+    "region": "the Sea of Fallen Stars",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Poisoned_Quill"
+  },
+  "wiki-d65c50cf28120b": {
+    "name": "Portyr",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Portyr"
+  },
+  "wiki-eba2c07e367809": {
+    "name": "Preservers of the Ordered Way",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Preservers_of_the_Ordered_Way"
+  },
+  "wiki-58fb2543b0fc88": {
+    "name": "Prince Templars",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Prince_Templars"
+  },
+  "wiki-411eabacf67c01": {
+    "name": "Provoss",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Provoss"
+  },
+  "wiki-7926ae638cd90f": {
+    "name": "Purple Dragon Highknights",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Purple_Dragon_Highknights"
+  },
+  "wiki-ae52815ed69261": {
+    "name": "Purple Dragon Knights (order)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Purple_Dragon_Knights_(order)"
+  },
+  "wiki-257d1c2560e41b": {
+    "name": "Purple Flame",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Purple_Flame"
+  },
+  "wiki-3b043c9fd25136": {
+    "name": "Purple Masks Guild",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Purple_Masks_Guild"
+  },
+  "wiki-ca677dbf5bdade": {
+    "name": "Pursenose",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Pursenose"
+  },
+  "wiki-b56d7a6af34291": {
+    "name": "Pursuers of Pure Knowledge",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Pursuers_of_Pure_Knowledge"
+  },
+  "wiki-2b4ba83d808da8": {
+    "name": "Quallem",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Quallem"
+  },
+  "wiki-2259aa7485836e": {
+    "name": "Queens' Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Queens'_Dynasty"
+  },
+  "wiki-96ed547dbc3957": {
+    "name": "Quelemter",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Quelemter"
+  },
+  "wiki-6d137e44c74957": {
+    "name": "Rallyhorn",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rallyhorn"
+  },
+  "wiki-f5c32e8eb4970a": {
+    "name": "Ramedaran Brotherhood",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ramedaran_Brotherhood"
+  },
+  "wiki-74b6025b19be38": {
+    "name": "Raphiel",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Raphiel"
+  },
+  "wiki-00e4f6a99549f1": {
+    "name": "Rashemaar berserkers",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rashemaar_berserkers"
+  },
+  "wiki-d0e796adb6dd93": {
+    "name": "Rauthtor",
+    "archetype": "cult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rauthtor"
+  },
+  "wiki-2a2bbb153aeb2e": {
+    "name": "Ravensgar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ravensgar"
+  },
+  "wiki-70103a02e1505c": {
+    "name": "Ravenshade",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ravenshade"
+  },
+  "wiki-e9b93c9df7ab58": {
+    "name": "Raventree",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Raventree"
+  },
+  "wiki-8d53a3a26c4fa6": {
+    "name": "Rawnpore chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rawnpore_chaka"
+  },
+  "wiki-d2f674cdf64912": {
+    "name": "Rayburton",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rayburton"
+  },
+  "wiki-2caa672f238a5a": {
+    "name": "Red Brigade",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Brigade"
+  },
+  "wiki-8655698ce771e2": {
+    "name": "Red Fang Marauders",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Fang_Marauders"
+  },
+  "wiki-9b2ce4825e5217": {
+    "name": "Red Flayers",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Flayers"
+  },
+  "wiki-f85402f2bb8620": {
+    "name": "Red Mountain Sect",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Mountain_Sect"
+  },
+  "wiki-521f61e5c434d6": {
+    "name": "Red Ravens",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Ravens"
+  },
+  "wiki-11c980614f13f8": {
+    "name": "Red Sail Coster",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Sail_Coster"
+  },
+  "wiki-e33dbcdeee8c43": {
+    "name": "Red Sashes",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Sashes"
+  },
+  "wiki-168668d6302a7f": {
+    "name": "Red Sisters",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Sisters"
+  },
+  "wiki-d62eecc62660cb": {
+    "name": "Red Spears",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Spears"
+  },
+  "wiki-16681257375fe6": {
+    "name": "Red Sword (mercenary company)",
+    "archetype": "mercenary",
+    "region": "Northeast Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Sword_(mercenary_company)"
+  },
+  "wiki-6f5a22866cda5f": {
+    "name": "Reforged Ring",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Reforged_Ring"
+  },
+  "wiki-f6e6f08e732d82": {
+    "name": "Rewen",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rewen"
+  },
+  "wiki-173c96ef72e72d": {
+    "name": "Riders in Red Cloaks",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Riders_in_Red_Cloaks"
+  },
+  "wiki-2ae71ed2ea0b71": {
+    "name": "Riders of Mistledale",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Riders_of_Mistledale"
+  },
+  "wiki-00a51c38019813": {
+    "name": "Right Hand of Tyr",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Right_Hand_of_Tyr"
+  },
+  "wiki-46a429c673ae0e": {
+    "name": "Riker",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Riker"
+  },
+  "wiki-c3a299982928be": {
+    "name": "Ripped Gut",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ripped_Gut"
+  },
+  "wiki-2783a598ec2c2d": {
+    "name": "Riturba",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Riturba"
+  },
+  "wiki-2f216c0f12a1fb": {
+    "name": "Riverborn",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Riverborn"
+  },
+  "wiki-e8aa5d0ead98cf": {
+    "name": "Riverside Rats",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Riverside_Rats"
+  },
+  "wiki-7730b4cf10cdd8": {
+    "name": "Roaringhorn (house)",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Roaringhorn_(house)"
+  },
+  "wiki-5b0670ddf4e453": {
+    "name": "Roaringhorn (Waterdeep)",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Roaringhorn_(Waterdeep)"
+  },
+  "wiki-a25bdbc8bca813": {
+    "name": "Rogues of Tilverton",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rogues_of_Tilverton"
+  },
+  "wiki-d4b9503b3a8c70": {
+    "name": "Rosznar",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rosznar"
+  },
+  "wiki-96123f2c7a822a": {
+    "name": "Rot Grubs",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rot_Grubs"
+  },
+  "wiki-42bf132d505a2f": {
+    "name": "Royal Horse Corps",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Royal_Horse_Corps"
+  },
+  "wiki-9b7a9ef645f837": {
+    "name": "Ruldegost",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ruldegost"
+  },
+  "wiki-8c555eec57cd2e": {
+    "name": "Runescarred berserker",
+    "region": "Rashemen",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Runescarred_berserker"
+  },
+  "wiki-50e64e80335be6": {
+    "name": "Sadimmin",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sadimmin"
+  },
+  "wiki-20ea35b471ed44": {
+    "name": "Sahdein",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sahdein"
+  },
+  "wiki-aaf298e3001d13": {
+    "name": "Salicur chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Salicur_chaka"
+  },
+  "wiki-c06485dd8f132e": {
+    "name": "Salvation Army",
+    "archetype": "mercenary",
+    "region": "the Whamite Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Salvation_Army"
+  },
+  "wiki-488d276137c72b": {
+    "name": "Sarifal feywardens",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sarifal_feywardens"
+  },
+  "wiki-18b3f6bb246f89": {
+    "name": "Sashenstar",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sashenstar"
+  },
+  "wiki-274780f415bb41": {
+    "name": "Scar Company",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scar_Company"
+  },
+  "wiki-be6aad8b4e3b6b": {
+    "name": "Scarlet Mummers",
+    "archetype": "faith",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scarlet_Mummers"
+  },
+  "wiki-3c78866f7bec1e": {
+    "name": "Scatterstars",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scatterstars"
+  },
+  "wiki-0d054c3a59cd3d": {
+    "name": "Scepters",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scepters"
+  },
+  "wiki-27ba9b32c8c352": {
+    "name": "School of the Penitents",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/School_of_the_Penitents"
+  },
+  "wiki-88db850417b71a": {
+    "name": "School of the Shadow Weave",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/School_of_the_Shadow_Weave"
+  },
+  "wiki-87d60e295764fc": {
+    "name": "Scions of the Green Regent",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scions_of_the_Green_Regent"
+  },
+  "wiki-5c814651a30dc8": {
+    "name": "Scoril",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scoril"
+  },
+  "wiki-4f59162eb3674a": {
+    "name": "Scoured Legion",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scoured_Legion"
+  },
+  "wiki-62102436a38634": {
+    "name": "Scriveners of Doom",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scriveners_of_Doom"
+  },
+  "wiki-20b812f2cd844c": {
+    "name": "Sea druid",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sea_druid"
+  },
+  "wiki-e3dd6746408824": {
+    "name": "Sea Queen's Breakers",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sea_Queen's_Breakers"
+  },
+  "wiki-2ef0efad7f8899": {
+    "name": "Seasilver",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seasilver"
+  },
+  "wiki-eff7f6ef0128fb": {
+    "name": "Seeds of Cultivation",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seeds_of_Cultivation"
+  },
+  "wiki-59a2c6a8640322": {
+    "name": "Seekers of the Dawn",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seekers_of_the_Dawn"
+  },
+  "wiki-6055b906d49c51": {
+    "name": "Selorn",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Selorn"
+  },
+  "wiki-787f12c47777a8": {
+    "name": "Selvetargtlin",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Selvetargtlin"
+  },
+  "wiki-beb2aad5adcf00": {
+    "name": "Serpent Guards",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Serpent_Guards"
+  },
+  "wiki-79369c822f6cc3": {
+    "name": "Seven Scourges",
+    "archetype": "mercenary",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seven_Scourges"
+  },
+  "wiki-d906572dc619ac": {
+    "name": "Seven Sentinels of Silvanus",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seven_Sentinels_of_Silvanus"
+  },
+  "wiki-2a04c876772fe0": {
+    "name": "Seven Snakes",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seven_Snakes"
+  },
+  "wiki-a46a0241c9013a": {
+    "name": "Seven Suns Trading Coster",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seven_Suns_Trading_Coster"
+  },
+  "wiki-999b3848d3cc20": {
+    "name": "Seven Traders",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seven_Traders"
+  },
+  "wiki-91d3e0a849c1d2": {
+    "name": "Shadow Tongue",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shadow_Tongue"
+  },
+  "wiki-8d7b60864385eb": {
+    "name": "Shadowcloaks",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shadowcloaks"
+  },
+  "wiki-0d6bac93f72d1e": {
+    "name": "Shadowdusk",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shadowdusk"
+  },
+  "wiki-f08965a2329424": {
+    "name": "Shadoweirs",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shadoweirs"
+  },
+  "wiki-dc3d3bbf5dfc65": {
+    "name": "Shadowkind",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shadowkind"
+  },
+  "wiki-aca8b4e9059db7": {
+    "name": "Shadows of the Night",
+    "archetype": "faith",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shadows_of_the_Night"
+  },
+  "wiki-b8750e15a7e550": {
+    "name": "Shaeremae",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shaeremae"
+  },
+  "wiki-aa0190fa9b720f": {
+    "name": "Sharwomen",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sharwomen"
+  },
+  "wiki-09a8187113bc07": {
+    "name": "Shattershield",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shattershield"
+  },
+  "wiki-57e573d69b6b8e": {
+    "name": "Shield of Iriaebor",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shield_of_Iriaebor"
+  },
+  "wiki-50eb38d5a495d7": {
+    "name": "Shield of Myth Drannor",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shield_of_Myth_Drannor"
+  },
+  "wiki-66312ca530c3da": {
+    "name": "Shield of the Lady",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shield_of_the_Lady"
+  },
+  "wiki-e2bf49226a2494": {
+    "name": "Shield Trading Company",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shield_Trading_Company"
+  },
+  "wiki-af2292762eeaea": {
+    "name": "Shields of Hope",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shields_of_Hope"
+  },
+  "wiki-d2c4b987d85b9b": {
+    "name": "Shields of Yartar",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shields_of_Yartar"
+  },
+  "wiki-f20f0b9b1bead0": {
+    "name": "Shieldsar",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shieldsar"
+  },
+  "wiki-5d9f55adad9f67": {
+    "name": "Shining Steel Mercenary Company",
+    "archetype": "mercenary",
+    "region": "Interior Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shining_Steel_Mercenary_Company"
+  },
+  "wiki-0ce86caac21ecd": {
+    "name": "Sholapur chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sholapur_chaka"
+  },
+  "wiki-e030d1a4958fda": {
+    "name": "Shoreside Shipping Consortium",
+    "archetype": "trade",
+    "region": "Daggerford",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shoreside_Shipping_Consortium"
+  },
+  "wiki-a72e5695371f7a": {
+    "name": "Shumokh",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shumokh"
+  },
+  "wiki-51087b827a910c": {
+    "name": "Shymon and Scarbunkel",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shymon_and_Scarbunkel"
+  },
+  "wiki-5fd06b3348b133": {
+    "name": "Sibylline Sisterhood",
+    "archetype": "faith",
+    "region": "West Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sibylline_Sisterhood"
+  },
+  "wiki-096c3a759533fe": {
+    "name": "Siirist",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Siirist"
+  },
+  "wiki-64e0666db93694": {
+    "name": "Silent Helpers",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silent_Helpers"
+  },
+  "wiki-05228e0ed0bc56": {
+    "name": "Silent Sail",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silent_Sail"
+  },
+  "wiki-a4957ca422dcfd": {
+    "name": "Silmerhelve",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silmerhelve"
+  },
+  "wiki-351a09b195cbba": {
+    "name": "Silver (half-elf house)",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_(half-elf_house)"
+  },
+  "wiki-c4cceffaa8932f": {
+    "name": "Silver (human house)",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_(human_house)"
+  },
+  "wiki-379d29209e125a": {
+    "name": "Silver ladies",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_ladies"
+  },
+  "wiki-c8266197a13756": {
+    "name": "Silver Path",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_Path"
+  },
+  "wiki-d9ace0b3bd2b4d": {
+    "name": "Silver Ravens",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_Ravens"
+  },
+  "wiki-06038bdc44838f": {
+    "name": "Silver Sheaf",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_Sheaf"
+  },
+  "wiki-46f039a3ee45a2": {
+    "name": "Silver Swordpoint",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_Swordpoint"
+  },
+  "wiki-3c848db9076103": {
+    "name": "Silverhair Knights",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silverhair_Knights"
+  },
+  "wiki-e832c2c1915ad9": {
+    "name": "Silverhand chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silverhand_chaka"
+  },
+  "wiki-aab52605f80e7b": {
+    "name": "Silverhand House",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silverhand_House"
+  },
+  "wiki-84bd37b1d15655": {
+    "name": "Silverhorn",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silverhorn"
+  },
+  "wiki-1142689b8d294b": {
+    "name": "Silvermace",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silvermace"
+  },
+  "wiki-df87ebb8b6a6f8": {
+    "name": "Silvermaid",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silvermaid"
+  },
+  "wiki-2f70092aa3e005": {
+    "name": "Silvershield",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silvershield"
+  },
+  "wiki-ee932e9da653b8": {
+    "name": "Silversword",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silversword"
+  },
+  "wiki-9c2b54f30feed0": {
+    "name": "Silvertor",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silvertor"
+  },
+  "wiki-058cc29bfc4bfa": {
+    "name": "Silverwane Catering",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silverwane_Catering"
+  },
+  "wiki-3ac7cc98b12ee2": {
+    "name": "Simbulmyn",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Simbulmyn"
+  },
+  "wiki-08ca9df6279494": {
+    "name": "Sinaran",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sinaran"
+  },
+  "wiki-71926c0197f88f": {
+    "name": "Sindarian",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sindarian"
+  },
+  "wiki-b35384369b1ab5": {
+    "name": "Sisterhood of the Silver Fire",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sisterhood_of_the_Silver_Fire"
+  },
+  "wiki-ca5ee2cb0ba95e": {
+    "name": "Sisters and Brothers of the Ruby Rose",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sisters_and_Brothers_of_the_Ruby_Rose"
+  },
+  "wiki-4469f900d0e871": {
+    "name": "Sisters of Istishia",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sisters_of_Istishia"
+  },
+  "wiki-1e96469a5fa610": {
+    "name": "Sisters of Life",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sisters_of_Life"
+  },
+  "wiki-7dd81f7251d12d": {
+    "name": "Sisters of Life and Mercy",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sisters_of_Life_and_Mercy"
+  },
+  "wiki-64ed149af5bee5": {
+    "name": "Sisters of Synnoria",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sisters_of_Synnoria"
+  },
+  "wiki-7d89746a9078fb": {
+    "name": "Sisters of the Merciful Mother",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sisters_of_the_Merciful_Mother"
+  },
+  "wiki-e041ddd6258556": {
+    "name": "Six Coffers Market Priakos",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Six_Coffers_Market_Priakos"
+  },
+  "wiki-7115548c169218": {
+    "name": "Skatterhawk",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Skatterhawk"
+  },
+  "wiki-c63283ca401065": {
+    "name": "Skeletal Finger",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Skeletal_Finger"
+  },
+  "wiki-214f3a0a13508f": {
+    "name": "Sky Guard",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sky_Guard"
+  },
+  "wiki-75ac60e5b2b42b": {
+    "name": "Skyhawk",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Skyhawk"
+  },
+  "wiki-866f00a20c61ab": {
+    "name": "Skyriders of Aglandar",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Skyriders_of_Aglandar"
+  },
+  "wiki-9656d8151c30a8": {
+    "name": "Slickers",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Slickers"
+  },
+  "wiki-f31d514d0ea76d": {
+    "name": "Slime Clan",
+    "region": "the Underdark",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Slime_Clan"
+  },
+  "wiki-260b1594a94b96": {
+    "name": "Smokeflower House",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Smokeflower_House"
+  },
+  "wiki-9780b69f5886de": {
+    "name": "Snome",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Snome"
+  },
+  "wiki-73c070d37a1d36": {
+    "name": "Snow Tiger lodge",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Snow_Tiger_lodge"
+  },
+  "wiki-368f6a12b4e8b6": {
+    "name": "Soargyl",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Soargyl"
+  },
+  "wiki-bc85ef6b4f9dab": {
+    "name": "Society of Creative Castle Design and Construction",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Society_of_Creative_Castle_Design_and_Construction"
+  },
+  "wiki-9d24b6cd5725d4": {
+    "name": "Soft Claws",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Soft_Claws"
+  },
+  "wiki-4a7f97cbeaa3c9": {
+    "name": "Soravian Talebringers",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Soravian_Talebringers"
+  },
+  "wiki-4d358a7c21f970": {
+    "name": "South Sea Trading Company",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/South_Sea_Trading_Company"
+  },
+  "wiki-8e2557a1d81038": {
+    "name": "Speakers of the Shadow",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Speakers_of_the_Shadow"
+  },
+  "wiki-a91f8db84e643c": {
+    "name": "Spurbright",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Spurbright"
+  },
+  "wiki-4f11e79b5888c6": {
+    "name": "Stags Caravan Company",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stags_Caravan_Company"
+  },
+  "wiki-afacbefc2e448e": {
+    "name": "Starburst Swords",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Starburst_Swords"
+  },
+  "wiki-31364e98a58cda": {
+    "name": "Starfall",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Starfall"
+  },
+  "wiki-613a338ea16af0": {
+    "name": "Steel Shadows",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Steel_Shadows"
+  },
+  "wiki-58ff37681c0d14": {
+    "name": "Stone Spears",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stone_Spears"
+  },
+  "wiki-f2c817155b0906": {
+    "name": "Stone-Cold Reavers",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stone-Cold_Reavers"
+  },
+  "wiki-61bcf29553fa8f": {
+    "name": "Stoneshoulder (noble family)",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stoneshoulder_(noble_family)"
+  },
+  "wiki-312b5651769b51": {
+    "name": "Storm Dragon House",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Storm_Dragon_House"
+  },
+  "wiki-83bc2ab8bd1995": {
+    "name": "Stormbanner Wolves",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stormbanner_Wolves"
+  },
+  "wiki-f0b286080feaac": {
+    "name": "Stormweather",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stormweather"
+  },
+  "wiki-082948ef48a8da": {
+    "name": "Strangestars",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Strangestars"
+  },
+  "wiki-dae90b9fbb67ce": {
+    "name": "Stray Thoughts",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stray_Thoughts"
+  },
+  "wiki-04cc504b1dfe1c": {
+    "name": "Strifeleader",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Strifeleader"
+  },
+  "wiki-16c1ed151c0797": {
+    "name": "Sultlue",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sultlue"
+  },
+  "wiki-5a194687532553": {
+    "name": "Summerstar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Summerstar"
+  },
+  "wiki-06ff6ce9bf095e": {
+    "name": "Sunlords",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sunlords"
+  },
+  "wiki-aa62f53e1e0c16": {
+    "name": "Surefeet Trademasters",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Surefeet_Trademasters"
+  },
+  "wiki-d47cf94eb9f68f": {
+    "name": "Sweetwater Traders",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sweetwater_Traders"
+  },
+  "wiki-3a99062636a588": {
+    "name": "Swilissaire Slicers",
+    "region": "the Whamite Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Swilissaire_Slicers"
+  },
+  "wiki-8eebce71cd9645": {
+    "name": "Swivelback",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Swivelback"
+  },
+  "wiki-6553492975758a": {
+    "name": "Swords of Evereska",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Swords_of_Evereska"
+  },
+  "wiki-2fdddfe93428fc": {
+    "name": "Swords of Suldolphor",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Swords_of_Suldolphor"
+  },
+  "wiki-477ec3c9428e16": {
+    "name": "Swords of Tempus",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Swords_of_Tempus"
+  },
+  "wiki-18900eead6994f": {
+    "name": "Swords of the Lady",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Swords_of_the_Lady"
+  },
+  "wiki-fd4ad9fd4fe04b": {
+    "name": "Synd chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Synd_chaka"
+  },
+  "wiki-1eb25ab011a944": {
+    "name": "Syndicate of Celestial and Righteous Lawmakers",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Syndicate_of_Celestial_and_Righteous_Lawmakers"
+  },
+  "wiki-44331ea672e0e2": {
+    "name": "Sythillisian Empire",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sythillisian_Empire"
+  },
+  "wiki-6e7c0f778c91e9": {
+    "name": "Szarr",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Szarr"
+  },
+  "wiki-fc2c19c76b3a97": {
+    "name": "Tabaxi shaman",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tabaxi_shaman"
+  },
+  "wiki-b30ac9b603a457": {
+    "name": "Talcontin",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talcontin"
+  },
+  "wiki-010c7e96a5dcdd": {
+    "name": "Taldavar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Taldavar"
+  },
+  "wiki-9f99f2cf1fcfa2": {
+    "name": "Talendar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talendar"
+  },
+  "wiki-c4461a3cd18559": {
+    "name": "Talking Skull House",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talking_Skull_House"
+  },
+  "wiki-a15ad9d2b45adf": {
+    "name": "Tall Ones",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tall_Ones"
+  },
+  "wiki-89f37077ace2b8": {
+    "name": "Talltankard (clan)",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talltankard_(clan)"
+  },
+  "wiki-4e97bf61065dea": {
+    "name": "Talmost",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talmost"
+  },
+  "wiki-606de7e0e0197b": {
+    "name": "Talons of Justice",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talons_of_Justice"
+  },
+  "wiki-72dbf44fd55401": {
+    "name": "Tammarast",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tammarast"
+  },
+  "wiki-ddfdcbdfb73862": {
+    "name": "Tamoah",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tamoah"
+  },
+  "wiki-3f6762b8c56080": {
+    "name": "Tanthul",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tanthul"
+  },
+  "wiki-234a08c93673d3": {
+    "name": "Tarm",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tarm"
+  },
+  "wiki-104dafe78c6f45": {
+    "name": "Tarmalune Trade House",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tarmalune_Trade_House"
+  },
+  "wiki-8803346b5a3504": {
+    "name": "Tassarion",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tassarion"
+  },
+  "wiki-d072eea1fcaaf1": {
+    "name": "Tathcrown",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tathcrown"
+  },
+  "wiki-0d1bfe6900dec8": {
+    "name": "Tathtard's Rose",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tathtard's_Rose"
+  },
+  "wiki-2f49565fcdc1b9": {
+    "name": "Tattered Cloth",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tattered_Cloth"
+  },
+  "wiki-f180d08d5ca710": {
+    "name": "Taver's Talons",
+    "region": "Buckralam's Starn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Taver's_Talons"
+  },
+  "wiki-0ddb838a735586": {
+    "name": "Tavernant",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tavernant"
+  },
+  "wiki-db5ac2d189eb1d": {
+    "name": "Tchazzam",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tchazzam"
+  },
+  "wiki-73b72c4bde163e": {
+    "name": "Telsark's House",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Telsark's_House"
+  },
+  "wiki-6df977309c2a2d": {
+    "name": "Tempest Rose",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tempest_Rose"
+  },
+  "wiki-1ba2ee3e94f30b": {
+    "name": "Tenebrous Creed",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tenebrous_Creed"
+  },
+  "wiki-d265207d05eb8a": {
+    "name": "Tesper",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tesper"
+  },
+  "wiki-b61a317d23d509": {
+    "name": "Testers",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Testers"
+  },
+  "wiki-461d33b990106c": {
+    "name": "Thann",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thann"
+  },
+  "wiki-cd2750c2665e66": {
+    "name": "Thanterim",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thanterim"
+  },
+  "wiki-ff68c3ebd1cffd": {
+    "name": "Thardresk",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thardresk"
+  },
+  "wiki-bc3b423de04ac5": {
+    "name": "Tharthyn",
+    "region": "West Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tharthyn"
+  },
+  "wiki-46a60c3500e1a1": {
+    "name": "The Company of the Fiery Fane",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Company_of_the_Fiery_Fane"
+  },
+  "wiki-dcf01394d9c407": {
+    "name": "The Curious Eye",
+    "region": "the Moonshae Isles",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Curious_Eye"
+  },
+  "wiki-4770effc08cbd2": {
+    "name": "The Golden Stag",
+    "region": "North Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Golden_Stag"
+  },
+  "wiki-899c048fcabc79": {
+    "name": "The Guild",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Guild"
+  },
+  "wiki-4756949faa52c2": {
+    "name": "The Hand Behind the Mirror",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Hand_Behind_the_Mirror"
+  },
+  "wiki-e5f98b469fb879": {
+    "name": "The Nail",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Nail"
+  },
+  "wiki-80061ce25bee78": {
+    "name": "The Razorhides",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Razorhides"
+  },
+  "wiki-203b9df961bc07": {
+    "name": "The Riders of the Sword",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Riders_of_the_Sword"
+  },
+  "wiki-ad36626c4f4e46": {
+    "name": "The Teeth of Calaunt",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Teeth_of_Calaunt"
+  },
+  "wiki-15e8022579263c": {
+    "name": "The Watch",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Watch"
+  },
+  "wiki-76fee07f939d1e": {
+    "name": "The Watch (Shaar)",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/The_Watch_(Shaar)"
+  },
+  "wiki-fbfe475379c088": {
+    "name": "Therogeon",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Therogeon"
+  },
+  "wiki-55077528e683b1": {
+    "name": "Thistle (family)",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thistle_(family)"
+  },
+  "wiki-f2dce3c935af32": {
+    "name": "Thoden",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thoden"
+  },
+  "wiki-c9cbd3f3d81483": {
+    "name": "Thongolir",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thongolir"
+  },
+  "wiki-a834ca8197d0b3": {
+    "name": "Thorntower",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thorntower"
+  },
+  "wiki-0318f02dd78e95": {
+    "name": "Thorp (family)",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thorp_(family)"
+  },
+  "wiki-c82e03e466bd10": {
+    "name": "Thousandheads Trading Coster",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thousandheads_Trading_Coster"
+  },
+  "wiki-ba51cbe6f3da59": {
+    "name": "Three Scourges",
+    "region": "Southwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Three_Scourges"
+  },
+  "wiki-61842288302897": {
+    "name": "Thultyrl",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thultyrl"
+  },
+  "wiki-3932cc4e981476": {
+    "name": "Thunderstaff",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thunderstaff"
+  },
+  "wiki-0deb1504b6b36a": {
+    "name": "Thundersword",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thundersword"
+  },
+  "wiki-89a43f32af0ad3": {
+    "name": "Tightpurse",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tightpurse"
+  },
+  "wiki-289ba0a809628d": {
+    "name": "Tiiraklar Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tiiraklar_Dynasty"
+  },
+  "wiki-d0220c53d4be4f": {
+    "name": "Tillerturn",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tillerturn"
+  },
+  "wiki-1608663ab35393": {
+    "name": "Torchriders",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Torchriders"
+  },
+  "wiki-6ad1149d4c3009": {
+    "name": "Torchtower",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Torchtower"
+  },
+  "wiki-ced0d5d64b7301": {
+    "name": "Torchwinter",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Torchwinter"
+  },
+  "wiki-74b569e9e133bc": {
+    "name": "Tornamn Dynasty",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tornamn_Dynasty"
+  },
+  "wiki-069d990fdd31e1": {
+    "name": "Tornglara",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tornglara"
+  },
+  "wiki-647d196da8ce30": {
+    "name": "Tornskulls",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tornskulls"
+  },
+  "wiki-15152cc01d3f8b": {
+    "name": "Toroth",
+    "archetype": "noble",
+    "nobleContinuity": true,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Toroth"
+  },
+  "wiki-943e4811e1bf89": {
+    "name": "Totem sister",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Totem_sister"
+  },
+  "wiki-78303f2fa70617": {
+    "name": "Trade Authority",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Trade_Authority"
+  },
+  "wiki-fa2c542be45a4a": {
+    "name": "Trade of Blades",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Trade_of_Blades"
+  },
+  "wiki-93029dc2c6accb": {
+    "name": "Trail Lords",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Trail_Lords"
+  },
+  "wiki-3b84db8358046c": {
+    "name": "Treespeakers",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Treespeakers"
+  },
+  "wiki-87716ab3642935": {
+    "name": "Tresendar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tresendar"
+  },
+  "wiki-6305b2c572b2a9": {
+    "name": "True Soul",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/True_Soul"
+  },
+  "wiki-560e5d5550f127": {
+    "name": "Trueblades",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Trueblades"
+  },
+  "wiki-912b89d17df60d": {
+    "name": "Trueshield Trading Priakos",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Trueshield_Trading_Priakos"
+  },
+  "wiki-9623d4339996c1": {
+    "name": "Tuskar",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tuskar"
+  },
+  "wiki-9b3a737b060ff1": {
+    "name": "Twelve Short Adventurers",
+    "region": "the Sea of Swords",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Twelve_Short_Adventurers"
+  },
+  "wiki-237f463310bc30": {
+    "name": "Twilight Traders",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Twilight_Traders"
+  },
+  "wiki-15d4699e1087d5": {
+    "name": "Uirthur",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Uirthur"
+  },
+  "wiki-6cc81ef28e47c5": {
+    "name": "Ul-shim Guild",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ul-shim_Guild"
+  },
+  "wiki-7abf50275004fd": {
+    "name": "Ulbrinter",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ulbrinter"
+  },
+  "wiki-27b788bfc30d43": {
+    "name": "Ulvax",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ulvax"
+  },
+  "wiki-f56b6ddb250e66": {
+    "name": "Unseen",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Unseen"
+  },
+  "wiki-308bf7a9396fa8": {
+    "name": "Unyielding Sword",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Unyielding_Sword"
+  },
+  "wiki-d5f377ace9e2be": {
+    "name": "Urddusk",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Urddusk"
+  },
+  "wiki-f7d8b44c8cf0df": {
+    "name": "Urmbrusk",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Urmbrusk"
+  },
+  "wiki-9b66b9c2d439e3": {
+    "name": "Urshani",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Urshani"
+  },
+  "wiki-5ba1d4077a311c": {
+    "name": "Uruthkurt",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Uruthkurt"
+  },
+  "wiki-c7b402392ae8e9": {
+    "name": "Uskevren",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Uskevren"
+  },
+  "wiki-20f12e0a46a877": {
+    "name": "Vaeren",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vaeren"
+  },
+  "wiki-85aa43adb30e56": {
+    "name": "Vale Guard",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vale_Guard"
+  },
+  "wiki-afc0a1d4981577": {
+    "name": "Valwater",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Valwater"
+  },
+  "wiki-00aea5eb88609a": {
+    "name": "Vammas",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vammas"
+  },
+  "wiki-75cdd1e27b09c0": {
+    "name": "Vannath",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vannath"
+  },
+  "wiki-132e661ba12729": {
+    "name": "Vaylan",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vaylan"
+  },
+  "wiki-33d5460c0a62be": {
+    "name": "Velgath",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Velgath"
+  },
+  "wiki-5fd82bf5ea0822": {
+    "name": "Velvet Hands",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Velvet_Hands"
+  },
+  "wiki-4f46db31894488": {
+    "name": "Vernadsky",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vernadsky"
+  },
+  "wiki-48059273195412": {
+    "name": "Vespers",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vespers"
+  },
+  "wiki-c5b5a578a1e8af": {
+    "name": "Vigilant (Sundabar)",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vigilant_(Sundabar)"
+  },
+  "wiki-8e7db08ae8649f": {
+    "name": "Vigilant Eyes of the God",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vigilant_Eyes_of_the_God"
+  },
+  "wiki-b0d475b396df38": {
+    "name": "Vigilant Order",
+    "archetype": "cult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vigilant_Order"
+  },
+  "wiki-2a537c5e1b23b9": {
+    "name": "Vilhon Mercenary Corps",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vilhon_Mercenary_Corps"
+  },
+  "wiki-8c00d9a35aca61": {
+    "name": "Vilirith",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vilirith"
+  },
+  "wiki-bbd4e57b65a46a": {
+    "name": "Villax",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Villax"
+  },
+  "wiki-374639f832f5f6": {
+    "name": "Vinson",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vinson"
+  },
+  "wiki-111e9533961658": {
+    "name": "Viper's Fangs",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Viper's_Fangs"
+  },
+  "wiki-b2a9f5d07a9c06": {
+    "name": "Vipers",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vipers"
+  },
+  "wiki-0d78db6773374c": {
+    "name": "Waelvor",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waelvor"
+  },
+  "wiki-589cbab17196a5": {
+    "name": "Wanderers Mamluk Society",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wanderers_Mamluk_Society"
+  },
+  "wiki-a340aa1a788ee6": {
+    "name": "Wands",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wands"
+  },
+  "wiki-017161dc4ae583": {
+    "name": "Warders",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Warders"
+  },
+  "wiki-62f6c7d40c5d94": {
+    "name": "Wardogs",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wardogs"
+  },
+  "wiki-a38307fed7c231": {
+    "name": "Warlock Knights",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Warlock_Knights"
+  },
+  "wiki-284eee7ce7f92d": {
+    "name": "Warswords",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Warswords"
+  },
+  "wiki-f18062b55710ac": {
+    "name": "Watchers over the Fallen",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Watchers_over_the_Fallen"
+  },
+  "wiki-5c2bf8c623e429": {
+    "name": "Wave Riders",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wave_Riders"
+  },
+  "wiki-0e6e9d89b58daf": {
+    "name": "Wavegallant",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wavegallant"
+  },
+  "wiki-d26aff047a0db9": {
+    "name": "Wavesilver",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wavesilver"
+  },
+  "wiki-ec47ddf96326e0": {
+    "name": "Wayward Wardens",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wayward_Wardens"
+  },
+  "wiki-2bb0876b69e99a": {
+    "name": "Weeping Friars",
+    "archetype": "faith",
+    "region": "Northwest Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Weeping_Friars"
+  },
+  "wiki-fb4934fbd8cea5": {
+    "name": "Welcomers",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Welcomers"
+  },
+  "wiki-cc3a045ccd4867": {
+    "name": "Westgate Archaeological Guild",
+    "region": "Westgate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Westgate_Archaeological_Guild"
+  },
+  "wiki-80cf8fd6ecf377": {
+    "name": "Wheelarit",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wheelarit"
+  },
+  "wiki-ab4bf1ce1e6ae6": {
+    "name": "Wheloon Natives",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wheloon_Natives"
+  },
+  "wiki-3779138fb3b7ef": {
+    "name": "Wheloon Watch",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wheloon_Watch"
+  },
+  "wiki-32601ebe9b8745": {
+    "name": "Whiskered Gang",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Whiskered_Gang"
+  },
+  "wiki-3c63f911bdcfd1": {
+    "name": "Whitburn",
+    "archetype": "noble",
+    "region": "Baldur's Gate",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Whitburn"
+  },
+  "wiki-7dae28d27ff4b3": {
+    "name": "White Dragon lodge",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/White_Dragon_lodge"
+  },
+  "wiki-4716c6bc52001b": {
+    "name": "White Raven",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/White_Raven"
+  },
+  "wiki-82f87b03f5796f": {
+    "name": "White Sails",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/White_Sails"
+  },
+  "wiki-ef6207534b3d12": {
+    "name": "Wilddwarf Brigade",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wilddwarf_Brigade"
+  },
+  "wiki-ec4306e0bf7499": {
+    "name": "Windriders Trading Coster",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Windriders_Trading_Coster"
+  },
+  "wiki-756d8301e9eeaa": {
+    "name": "Windstag",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Windstag"
+  },
+  "wiki-c4e85e6326ab0a": {
+    "name": "Wingstarl",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wingstarl"
+  },
+  "wiki-fde07385c1e56b": {
+    "name": "Wintersun",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wintersun"
+  },
+  "wiki-5452ffdaf2ce2f": {
+    "name": "Wolf lodge",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wolf_lodge"
+  },
+  "wiki-980e54afbc8f50": {
+    "name": "Wolf Pack",
+    "archetype": "mercenary",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wolf_Pack"
+  },
+  "wiki-4d136c42f0474c": {
+    "name": "Wolfwinter",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wolfwinter"
+  },
+  "wiki-badfc3edff8d77": {
+    "name": "Wraith of the Inner Sea",
+    "archetype": "mercenary",
+    "region": "Interior Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wraith_of_the_Inner_Sea"
+  },
+  "wiki-b998787ec3b2f3": {
+    "name": "Wrath of the Old",
+    "archetype": "faith",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wrath_of_the_Old"
+  },
+  "wiki-23d38c4d05f8ef": {
+    "name": "Wyrmhoard",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wyrmhoard"
+  },
+  "wiki-abbc9203caced0": {
+    "name": "Wyvern's Pipe",
+    "region": "Elversult",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wyvern's_Pipe"
+  },
+  "wiki-2b19b6c1aa20f0": {
+    "name": "Xornnag",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Xornnag"
+  },
+  "wiki-081db4a4f08661": {
+    "name": "Yarvandar",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yarvandar"
+  },
+  "wiki-1f7dcc242b00dd": {
+    "name": "Yeschant",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yeschant"
+  },
+  "wiki-9b592dc8cb1c7c": {
+    "name": "Yevven Riders",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yevven_Riders"
+  },
+  "wiki-8087008cd90b40": {
+    "name": "Yhliivast",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yhliivast"
+  },
+  "wiki-f9e054897c7837": {
+    "name": "Yridnae",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yridnae"
+  },
+  "wiki-f35c6cbca42554": {
+    "name": "Yrkhetep's Devoted",
+    "archetype": "military",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yrkhetep's_Devoted"
+  },
+  "wiki-4a5d959274a577": {
+    "name": "Ysnam chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ysnam_chaka"
+  },
+  "wiki-be146bc38aae9f": {
+    "name": "Zahara's Krakens",
+    "region": "West Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zahara's_Krakens"
+  },
+  "wiki-07abc6b80e340f": {
+    "name": "Zazefay Logging and Mining",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zazefay_Logging_and_Mining"
+  },
+  "wiki-f545e63846cafb": {
+    "name": "Zazesspur Thieves' Guild",
+    "archetype": "criminal",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zazesspur_Thieves'_Guild"
+  },
+  "wiki-a01f56a16fc10a": {
+    "name": "Zealots of the Written Word",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zealots_of_the_Written_Word"
+  },
+  "wiki-e7353d110a19eb": {
+    "name": "Zelpara chaka",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zelpara_chaka"
+  },
+  "wiki-0615a80fb58213": {
+    "name": "Zhanye",
+    "archetype": "trade",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zhanye"
+  },
+  "wiki-19a72491388705": {
+    "name": "Zoar",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zoar"
+  },
+  "wiki-398044f5d77544": {
+    "name": "Zorden",
+    "archetype": "noble",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zorden"
+  },
+  "wiki-276f1b6b4b3498": {
+    "name": "Zulpair",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zulpair"
+  },
+  "wiki-9a991e5affe9ed": {
+    "name": "Zun",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zun"
+  }
+}

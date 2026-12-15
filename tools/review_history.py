@@ -26,7 +26,7 @@ def date_hint(raw):
 def hints(wikitext):
  result={'founding_hint':'','ending_hint':'','review_hint':''}
  for label,field in [(r'founded|formation|formed|established|founding','founding_hint'),(r'disbanded|dissolved|destroyed|disbandment','ending_hint')]:
-  vals=re.findall(r'^\s*\|\s*(?:'+label+r')\s*=\s*([^\n]*)',wikitext,re.I|re.M)
+  vals=re.findall(r'^[ \t]*\|[ \t]*(?:'+label+r')[ \t]*=[ \t]*([^\r\n]*)',wikitext,re.I|re.M)
   dates={date_hint(v) for v in vals}
   if len(dates)==1 and None not in dates: result[field]=str(next(iter(dates)))
   elif any(v.strip() for v in vals):result['review_hint']+='Mehrdeutige Datumsangabe; '

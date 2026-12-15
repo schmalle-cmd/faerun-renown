@@ -103,6 +103,7 @@ export function yearStatus(f, year = 1492) {
   if (Number.isFinite(end) && end !== null && end < year) return "historical";
   if (year === 1492 && f.status1492 === "historical") return "historical";
   if (year === 1492 && f.status1492 === "active") return "active";
+  if (year === 1492 && !f.edited && (f.status1492??"unverified") === "unverified" && f.metadataInference?.nobleContinuity === true) return "active";
   return "unverified";
 }
 
@@ -147,6 +148,7 @@ export function normaliseFaction(f) {
   return {
     ...(profile?{profile}:{}),
     ...(f.historyEvidence ? {historyEvidence:f.historyEvidence} : {}),
+    ...(f.metadataInference ? {metadataInference:f.metadataInference} : {}),
     id,
     name,
     aliases: Array.isArray(f.aliases) ? f.aliases.filter(a => typeof a === "string").map(a => a.trim().slice(0,150)).filter(Boolean).slice(0,20) : [],

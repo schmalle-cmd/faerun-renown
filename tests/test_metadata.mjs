@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {applyInferredMetadata,historicalSummary} from '../src/history-catalog.mjs';
+import {normaliseFaction,yearStatus,mergeCatalog} from '../src/core.mjs';
+import {applyOverrides} from '../src/editor-data.mjs';
+const base={id:'wiki-x',name:'X',origin:'wiki-import',archetype:'general',status1492:'unverified'};
+const inf={'wiki-x':{name:'X',archetype:'noble',region:'Waterdeep',nobleContinuity:true,sourceUrl:'https://forgottenrealms.fandom.com/wiki/X'}};
+const [x]=mergeCatalog(applyInferredMetadata([base],inf),[],[]);
+assert.equal(x.status1492,'unverified');assert.equal(yearStatus(x,1492),'active');assert.equal(yearStatus(x,1500),'unverified');assert.equal(historicalSummary([x],1492,yearStatus).assumed,1);assert.equal(historicalSummary([x],1492,yearStatus).evidence,0);
+assert.equal(yearStatus(applyOverrides([x],{'wiki-x':{status1492:'unverified'}},normaliseFaction)[0],1492),'unverified');
+assert.equal(yearStatus(applyInferredMetadata([base],inf,{'wiki-x':{status1492:'historical'}})[0],1492),'unverified');
+assert.equal(yearStatus(applyInferredMetadata([{...base,endDR:1300}],inf)[0],1492),'historical');
+assert.equal(yearStatus(applyInferredMetadata([{...base,startDR:1500}],inf)[0],1492),'future');
+assert.equal(applyInferredMetadata([{...base,region:'Other'}],inf)[0].region,'Other');
+console.log('PASS: inferred metadata, labeled noble assumption, historical and local precedence');

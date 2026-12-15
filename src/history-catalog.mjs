@@ -11,7 +11,24 @@ export function applyHistoricalEvidence(records, curated={}, reviewed={}) {
   });
 }
 export function historicalSummary(factions,year,statusFn){
-  const counts={active:0,historical:0,future:0,unverified:0,evidence:0};
-  for(const f of factions){counts[statusFn(f,year)]++;if(f.historyEvidence)counts.evidence++;}
+  const counts={active:0,historical:0,future:0,unverified:0,evidence:0,assumed:0,inferred:0};
+  for(const f of factions){counts[statusFn(f,year)]++;if(f.historyEvidence)counts.evidence++;if(f.metadataInference&&!f.edited)counts.inferred++;if(assumedContinuity(f,year,statusFn))counts.assumed++;}
   return counts;
 }
+
+// Machine-derived metadata is not a historical source or a confirmed status.
+export function applyInferredMetadata(records, inferred={}, curated={}, reviewed={}) {
+  const types=new Set(['general','intrigue','military','magic','nature','faith','trade','criminal','noble','scholarly','mercenary','cult']);
+  return records.map(f=>{
+    if(Object.hasOwn(curated??{},f.id)||Object.hasOwn(reviewed??{},f.id)||f.origin==='custom')return f;
+    const e=Object.hasOwn(inferred??{},f.id)?inferred[f.id]:null;
+    if(!e||e.name!==f.name||!/^https:\/\/forgottenrealms\.fandom\.com\/wiki\//.test(e.sourceUrl??''))return f;
+    const patch={};
+    if((!f.region||f.region==='Unbekannt')&&typeof e.region==='string'&&e.region.trim())patch.region=e.region.trim().slice(0,100);
+    if((!f.archetype||f.archetype==='general')&&types.has(e.archetype))patch.archetype=e.archetype;
+    const nobleContinuity=e.nobleContinuity===true&&(patch.archetype??f.archetype)==='noble'&&(f.status1492??'unverified')==='unverified'&&f.endDR==null&&(f.startDR==null||f.startDR<=1492);
+    if(!Object.keys(patch).length&&!nobleContinuity)return f;
+    return {...f,...patch,metadataInference:{nobleContinuity,url:e.sourceUrl, note:nobleContinuity?'Kampagnenannahme: identifiziertes Adelshaus ohne erkannte Gegenhinweise; Fortbestand nicht historisch bestätigt.':'Region oder Typ aus Wiki-Kategorien abgeleitet; historischer Status unverändert.'}};
+  });
+}
+export function assumedContinuity(f,year,statusFn){return year===1492&&!f.edited&&f.metadataInference?.nobleContinuity===true&&statusFn(f,year)==='active';}

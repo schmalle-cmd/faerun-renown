@@ -197,3 +197,29 @@ Der echte importierte Katalog war beim Bau nicht verfügbar. Die Online-Abfragen
 - Basis: übermittelter CSV-Prüfbericht mit 2.532 eindeutigen IDs und 197 Einträgen mit Datumshinweisen. 33 zusätzliche quellenbezogene Einordnungen (12 aktiv, 21 historisch) und regionale/typbezogene Zuordnungen. Quellen sind öffentlich indexierte Wiki-Auszüge plus die lokal extrahierten Infobox-Datumsangaben; keine vollständige Primärquellenprüfung. Historische Dynastien beziehen sich auf die politische Organisation, nicht auf alle Nachfahren. Bei Abenteuern bedeutet aktiv: für einen Zeitpunkt in 1492 belegt, nicht zwingend am Jahresende.
 - Keine Änderung von `seed-factions.json`, `wiki-organizations.json`, `history-reviewed.json` oder Welteinstellungen. Die alten 22 ausgelieferten Belege bleiben erhalten. Lokale geprüfte Einträge und Welt-Overrides haben weiterhin Vorrang.
 - Keine automatische Freigabe der restlichen Hinweise, keine Löschung oder Zusammenführung von IDs. Insbesondere Wiedergründungen, Weiterleitungen und Auflösungen im selben Kampagnenjahr müssen einzeln geprüft werden.
+
+## v0.6.3: Metadatenprüfung und Adelsannahme (1492 DR)
+
+`tools/review_catalog_metadata.py` liest lokal Wiki-Kategorien, ausgewählte Infoboxfelder und Warnsignale im Artikel. Es speichert keine Artikelprosa. Jahreszahlen im Text sind lediglich Datumserwähnungen, keine Belege für Aktivität. Ein eigener Cache vermeidet erneute Abfragen. Bestehende Quellenbelege, explizite historische Einordnungen und lokale GM-Änderungen haben Vorrang. Unbekannte Region/Typ können über eindeutige Metadaten ergänzt werden. Adelshäuser werden nur bei ausdrücklich erkennbarer Familien-/Adelshaus-Klassifikation und erfolgreicher Artikelabfrage ohne erkannte Konflikte als fortbestehend angenommen. Räte, Gebäude und bloße Namensähnlichkeit reichen nicht. Die Annahme gilt nur für 1492 DR und erscheint als „Aktiv*“, getrennt von Quellenbelegen; bei Hinweisen auf Untergang, Entmachtung, Wiedergründung, Zukunft oder Weiterleitungen bleibt eine Prüfung nötig. Kein automatischer historischer Ausschluss oder ID-Wechsel.
+
+```sh
+python3 tools/review_catalog_metadata.py --online --limit 100 --previous-report history-review-full.csv --out catalog-metadata-01.csv
+python3 tools/review_catalog_metadata.py --online --previous-report history-review-full.csv --out catalog-metadata-full.csv
+python3 tools/review_catalog_metadata.py --previous-report history-review-full.csv --out catalog-metadata-publish.csv --write
+```
+
+Falls der frühere Bericht nicht lokal vorliegt, kann `--previous-report history-review-full.csv` weggelassen werden. Die letzte Anweisung erzeugt `data/history-inferred.json` ausschließlich aus dem Cache, ohne erneuten Internetzugriff. Erst nach Sichtung der Vorschau ausführen. Unvollständige Scans bleiben im Bericht sichtbar; ein Netzfehler überschreibt kein veröffentlichtes Overlay. Bei Wiederholungen neue Berichtsnamen verwenden. Seed/Wiki-Kataloge bleiben unverändert. Nur das Overlay veröffentlichen, nicht Cache, Berichte oder Backups. Soll nach einem bereits publizierten Release ein weiteres Overlay veröffentlicht werden, die Modulversion und den Tag vorher erhöhen.
+
+## v0.6.4 – Metadaten aus dem tatsächlichen Prüfbericht
+
+Der übermittelte `catalog-metadata-full.csv` (2.532 eindeutige Fraktions-IDs) liefert 1.069 eindeutige Typ- und 258 eindeutige Regionsvorschläge, verteilt auf 1.144 Fraktionen. `data/history-inferred.json` enthält diese Vorschläge samt Quell-URL. 7 der 405 im Bericht als Adelsfamilie erkannten, bislang ungeprüften Einträge erhalten zusätzlich die Fortbestandsannahme für 1492 DR: Ambershield, Dauntinghorn, Dracohorn, Greatgaunt, House Norjah, Malveen und Toroth. Ihre einzige Warnung war eine mehrdeutige Region. Kein neuer kanonischer Aktivitätsbeleg; bestehende 55 Quellenbelege und individuelle GM-Einstellungen haben Vorrang. Die verbleibenden 398 Adelshinweise erfordern eine erneute Prüfung, nicht die automatische Übernahme einer historischen Einstufung.
+
+Der Scanner ignoriert leere, auch kommentierte Infobox-Endfelder, berücksichtigt Feldnamen nicht als Untergangsbelege und erlaubt mehrere Regionskandidaten bei der Adelsannahme. Eindeutige ältere End-/Zukunftshinweise und Hinweise auf Wiedergründung bleiben Sperrgründe. Das alte mehrdeutige Datumsflag wird anhand neuer Abfragen erneut bewertet. Cache-Schema 2 mit separatem Dateinamen verhindert die Wiederverwendung alter Analyseergebnisse. Der gezielte Adelsscan ist nur eine Vorschau, damit ein Teilscan das vollständige Overlay nicht überschreibt:
+
+```sh
+python3 tools/review_catalog_metadata.py --online --noble-report catalog-metadata-full.csv --previous-report history-review-full.csv --out catalog-metadata-nobles-v2.csv
+```
+
+Die optionale `--previous-report`-Datei darf weggelassen werden, falls sie fehlt; alte Hinweise gehen dann aber nicht in den Vergleich ein. Die neue CSV enthält wieder den gesamten Katalog, aber neue Scandaten nur für die gewählte Teilmenge. Keine Freigabe mit `--write` beim gezielten Scan. Die neue Cache-Datei und die Berichte bleiben lokal. Kein erneuter Vollscan erforderlich, um das mitgelieferte Overlay zu installieren. Änderungen am Typ verändern die daraus abgeleiteten Standardprivilegien, nicht die gespeicherten Renown-Punkte. Lokale Profile und explizite historische Belege behalten Vorrang.
+
+Prüfung: 13 JavaScript-Testskripte, 5 Python-Unit-Tests und Overlay-Abgleich mit allen 2.532 IDs und Namen aus der lokal rekonstruierten Katalogbasis bestanden. Erwartete Statusverteilung: 91 aktiv (davon 7 angenommener Fortbestand), 25 historisch, 2.416 ungeprüft. Keine Prüfung der neuen Online-Abfragen oder des Live-Renderings.
