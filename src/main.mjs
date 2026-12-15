@@ -1,6 +1,6 @@
 import { partyDashboard } from "./dashboard.mjs";
 import { registerSheetIntegration } from "./sheet.mjs";
-import { rankFor, yearStatus, rewardsFor, mergeCatalog, updateRenown, normaliseFaction, VALID_ARCHETYPES, filterCatalog, catalogPage, ARCHETYPE_LABELS, ORIGIN_LABELS } from "./core.mjs";
+import { factionRules, rankFor, yearStatus, rewardsFor, mergeCatalog, updateRenown, normaliseFaction, VALID_ARCHETYPES, filterCatalog, catalogPage, ARCHETYPE_LABELS, ORIGIN_LABELS } from "./core.mjs";
 
 const ID = "faerun-renown";
 const ASSET = `modules/${ID}`;
@@ -31,6 +31,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       togglePartyScope: this._togglePartyScope,
       managePair: this._managePair,
       award: this._award,
+      chooseRule: this._chooseRule,
       addFaction: this._addFaction,
       exportData: this._exportData,
       openSource: this._openSource
@@ -63,7 +64,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     if (selected) this.selectedFactionId = selected.id;
     const ledger = readSetting("ledger");
     const points = selected && actor ? Math.max(0, Number(ledger[`${actor.id}::${selected.id}`] || 0)) : 0;
-    const ranks = rankFor(points);
+    const ranks = rankFor(points, selected);
     const matches = filterCatalog(factions,{query:this.search,status:this.filter,region:this.regionFilter,archetype:this.typeFilter,origin:this.originFilter,year});
     const paging = catalogPage(matches,this.page);
     this.page = paging.page;
@@ -104,7 +105,8 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       points,
       rank: ranks.title,
       rankStep: ranks.index,
-      nextThreshold: [3,10,25,50].find(t => points < t) || null,
+      nextThreshold: ranks.next,
+      ruleProfile: selected ? factionRules(selected, points) : null,
       benefits: selected ? rewardsFor(selected, points) : [],
       history: recent,
       query: this.search,
@@ -188,6 +190,18 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
   static async _selectFaction(_event, target) {
     this.selectedFactionId = target.dataset.id;
     await this.render();
+  }
+
+  static _chooseRule(_event, target) {
+    if (!game.user.isGM) return;
+    const faction = allFactions().find(f=>f.id===this.selectedFactionId);
+    if (!faction) return;
+    const points = readSetting("ledger")[`${this.selectedActorId}::${faction.id}`] || 0;
+    const rule = factionRules(faction, points).rules[Number(target.dataset.index)];
+    if (!rule) return;
+    const delta = this.element.querySelector('[data-role="delta"]');
+    const reason = this.element.querySelector('[data-role="reason"]');
+    if(delta && reason){delta.value=rule.delta;reason.value=rule.reason.slice(0,240);}
   }
 
   static async _award(_event, _target) {

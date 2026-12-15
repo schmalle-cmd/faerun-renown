@@ -1,0 +1,34 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {PROFILES,ARCHETYPE_ACTIONS} from '../src/profiles.mjs';
+import {rankFor,rewardsFor,factionRules,mergeCatalog,updateRenown} from '../src/core.mjs';
+import {partyDashboard} from '../src/dashboard.mjs';
+import {sheetRows} from '../src/sheet.mjs';
+const seed=JSON.parse(await readFile(new URL('../data/seed-factions.json',import.meta.url)));
+for(const [id,p] of Object.entries(PROFILES)){
+ const f=seed.find(f=>f.id===id);assert.ok(f,id);
+ assert.equal(p.actions.length,4);assert.equal(p.perks.length,4);
+ const thresholds=p.classic?[1,3,10,25,50]:[3,10,25,50];
+ thresholds.forEach((v,i)=>assert.equal(rankFor(v,f).title,p.ranks[i]));
+ assert.equal(rankFor(50,f).next,null);
+ assert.equal(rewardsFor(f,25).filter(x=>x.unlocked).length,3);
+ assert.equal(factionRules(f,0).rules.length,6);
+ assert.equal(factionRules(f,3).rules.at(-1).delta,1);
+ assert.match(factionRules(f,3).rules.at(-1).reason,/30 Tage/);
+}
+assert.equal(Object.keys(ARCHETYPE_ACTIONS).length,12);
+const f=seed.find(f=>f.id==='harpers');
+assert.equal(rankFor(0,f).next,1);assert.equal(rankFor(1,f).title,'Watcher');
+assert.equal(rankFor(2,f).next,3);assert.equal(rankFor(3,f).title,'Harpshadow');
+assert.equal(rankFor(1,f).next,3);assert.equal(rewardsFor(f,1).filter(x=>x.unlocked).length,0);
+const actors=[{id:'a',name:'A',type:'character',hasPlayerOwner:true}];
+const ledger={'a::harpers':25};
+assert.equal(partyDashboard(actors,[f],ledger).cards[0].factions[0].rank,'Wise Owl');
+assert.equal(sheetRows([f],ledger,'a')[0].rank,'Wise Owl');
+assert.equal(sheetRows([f],{'a::harpers':1},'a')[0].next,3);
+assert.equal(ledger['a::harpers'],25);
+assert.equal(updateRenown(ledger,'a','harpers',-5).after,20);
+const wiki=Array.from({length:2350},(_,i)=>({id:`wiki-test-${i}`,name:`Organization ${i}`,origin:'wiki-import'}));
+const merged=mergeCatalog(seed,wiki,[]);assert.equal(merged.length,2532);
+assert.equal(factionRules(merged.find(f=>f.id==='wiki-test-1'),0).individual,false);
+console.log(`PASS: ${Object.keys(PROFILES).length} individual profiles, rank boundaries, 12 fallbacks, downtime, cross-view consistency, simulated 2532-entry catalog`);

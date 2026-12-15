@@ -108,3 +108,15 @@ node tests/test_foundry_mock.mjs
 ## Releases erstellen
 
 Version in `module.json` aktualisieren (inklusive `download`-URL mit passendem Tag), committen und auf `main` pushen. Anschließend den passenden Tag `vX.Y.Z` pushen. GitHub Actions prüft das Modul und veröffentlicht `module.json` und `faerun-renown.zip` als Release-Assets. Der Tag muss exakt zur Version passen.
+
+## v0.3.0 – Faction Profiles & Renown Rules
+
+18 individuelle Fraktionsprofile (siehe `src/profiles.mjs`), 72 Homebrew-Privilegien, 12 Archetyp-Fallbacks. Die fünf klassischen Fraktionen verwenden die Rangnamen und Schwellen aus dem DMG 2014 (1/3/10/25/50), die übrigen Profile Homebrew-Rangtitel (3/10/25/50). Ein Rangtitel bedeutet nur, dass die Renown-Schwelle erreicht wurde, nicht tatsächliche Mitgliedschaft, militärischen Dienstgrad oder Beförderung. Vorteile werden wie bisher ab 3/10/25/50 kumulativ angezeigt und bedürfen der DM-Freigabe. Die konkreten Beispiele und Privilegien sind eigene Kampagnenregeln, keine offiziell veröffentlichten Belohnungen.
+
+Die Fraktionsverwaltung zeigt Vorschläge für +1, +2, +3 und +4 (DMG 2024) sowie -2 und -5 (Homebrew), und ab einem Renown-Punkt die Downtime-Option (10 × aktueller Renown in Tagen für +1; DM prüft die Voraussetzungen manuell). Ein Klick übernimmt Betrag und Begründung; erst „Anwenden“ schreibt Ledger und Historie. Kein automatischer Zeitablauf, keine wiederholte Vergabe für dieselbe Leistung, keine Active Effects. Die individuelle historische Prüfung und Profilbearbeitung im UI sowie das Tracking verbrauchter Gefallen folgen später.
+
+Quellen: Dungeon Master's Guide 2024, Renown (https://roll20.net/compendium/dnd5e/Rules:Renown?expansion=33359); Dungeon Master's Guide 2014, Examples of Faction Ranks (https://runerollers.com/apps/platform/library/tables/examples-of-faction-ranks-dmg).
+
+Das Update-Archiv enthält ausschließlich geänderte Dateien, weder `data/wiki-organizations.json` noch `data/seed-factions.json`. Es setzt den installierten Repository-Stand 0.2.2 voraus. Die 2350 lokal importierten Namen und die Foundry-Welteinstellungen bleiben unverändert. Vor Aktualisierung JSON-Sicherung über den Werkzeugkasten exportieren. Das Testen mit 2350 synthetischen Wiki-Einträgen ersetzt keine Prüfung des tatsächlich importierten Katalogs oder einen Live-Test in Foundry.
+
+Zusatztests: `node tests/test_profiles.mjs`.

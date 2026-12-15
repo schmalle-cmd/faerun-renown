@@ -1,12 +1,12 @@
-import { rankFor, THRESHOLDS } from './core.mjs';
+import { rankFor } from './core.mjs';
 
 // Read-only projection of the existing world ledger, not duplicate Actor data.
 export function sheetRows(factions, ledger, actorId) {
   return factions.flatMap(f => {
     const points = Math.max(0, Math.trunc(Number(ledger[`${actorId}::${f.id}`]) || 0));
     if (!points) return [];
-    const rank = rankFor(points);
-    const next = THRESHOLDS.find(n => n > points) ?? null;
+    const rank = rankFor(points, f);
+    const next = rank.next;
     return [{ name:f.name, points, rank:rank.title, next,
       progress: next === null ? 100 : Math.round(100 * (points-rank.threshold)/(next-rank.threshold)) }];
   }).sort((a,b) => b.points-a.points || a.name.localeCompare(b.name));

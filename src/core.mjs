@@ -1,3 +1,4 @@
+import { PROFILES, ARCHETYPE_ACTIONS } from "./profiles.mjs";
 /** Pure game logic. No Foundry globals here, so it can be tested with Node. */
 export const THRESHOLDS = [0, 3, 10, 25, 50];
 export const RANK_NAMES = ["Außenstehend", "Bekannt", "Bewährt", "Einflussreich", "Führungsrang"];
@@ -77,11 +78,14 @@ export const REWARDS = {
   ]
 };
 
-export function rankFor(value) {
+export function rankFor(value, faction) {
+  const profile = PROFILES[faction?.id];
+  const thresholds = profile?.classic ? [0,1,3,10,25,50] : THRESHOLDS;
+  const titles = profile ? [RANK_NAMES[0], ...profile.ranks] : RANK_NAMES;
   const n = Math.max(0, Math.trunc(Number(value) || 0));
-  let i = THRESHOLDS.length - 1;
-  while (i > 0 && n < THRESHOLDS[i]) i--;
-  return { index: i, threshold: THRESHOLDS[i], title: RANK_NAMES[i] };
+  let i = thresholds.length - 1;
+  while (i > 0 && n < thresholds[i]) i--;
+  return { index: i, threshold: thresholds[i], title: titles[i], next: thresholds[i+1] ?? null };
 }
 
 export function yearStatus(f, year = 1492) {
@@ -95,7 +99,7 @@ export function yearStatus(f, year = 1492) {
 }
 
 export function rewardsFor(faction, renown) {
-  const source = REWARDS[faction.archetype] || REWARDS.general;
+  const source = PROFILES[faction.id]?.perks || REWARDS[faction.archetype] || REWARDS.general;
   return [3, 10, 25, 50].map((threshold, i) => ({
     threshold,
     title: source[i][0],
@@ -104,6 +108,22 @@ export function rewardsFor(faction, renown) {
     unlocked: renown >= threshold,
     origin: "homebrew"
   }));
+}
+
+export function factionRules(faction, points=0) {
+  const profile = PROFILES[faction.id];
+  const actions = profile?.actions || ARCHETYPE_ACTIONS[faction.archetype] || ARCHETYPE_ACTIONS.general;
+  const rules = [
+    {delta:1, title:"Interessen fördern", reason:actions[0], origin:"DMG 2024"},
+    {delta:2, title:"Direkter Auftrag", reason:actions[1], origin:"DMG 2024"},
+    {delta:3, title:"Großer Erfolg", reason:actions[2], origin:"DMG 2024"},
+    {delta:4, title:"Außergewöhnlicher Erfolg", reason:actions[2]+" Außergewöhnliche Tragweite; statt +3 vergeben.", origin:"DMG 2024"},
+    {delta:-2, title:"Schwerer Vertrauensbruch", reason:actions[3], origin:"Homebrew"},
+    {delta:-5, title:"Massiver Verrat", reason:actions[3]+" Besonders schwere Folgen.", origin:"Homebrew"}
+  ];
+  const n = Math.max(0, Math.trunc(Number(points)||0));
+  if(n>=1) rules.push({delta:1,title:"Downtime",reason:`${10*n} Tage nachweisbare Mitarbeit und Kontaktpflege seit dem letzten Downtime-Gewinn.`,origin:"DMG 2024"});
+  return { individual: !!profile, classic: !!profile?.classic, rules };
 }
 
 export function normaliseFaction(f) {

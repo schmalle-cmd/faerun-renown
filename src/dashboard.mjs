@@ -1,4 +1,4 @@
-import { rankFor, rewardsFor, THRESHOLDS } from './core.mjs';
+import { rankFor, rewardsFor } from './core.mjs';
 
 // A read-only view over the same ledger as the manager and character sheets.
 export function partyDashboard(actors, factions, ledger, showAll = false) {
@@ -9,10 +9,10 @@ export function partyDashboard(actors, factions, ledger, showAll = false) {
     const points = Math.max(0, Math.trunc(Number(value) || 0));
     const faction = byId.get(factionId);
     if (extra !== undefined || !actorId || !faction || !Number.isFinite(points) || !points) continue;
-    const rank = rankFor(points);
+    const rank = rankFor(points, faction);
     const benefits = rewardsFor(faction, points).filter(r => r.unlocked);
     const row = { id: faction.id, name: faction.name, points, rank: rank.title,
-      next: THRESHOLDS.find(n => n > points) ?? null, benefits, benefitCount: benefits.length };
+      next: rank.next, benefits, benefitCount: benefits.length };
     if (!byActor.has(actorId)) byActor.set(actorId, []);
     byActor.get(actorId).push(row);
   }
