@@ -27,3 +27,10 @@ Quellen sind pro Eintrag in der Datenbank verlinkt. Neue Einträge enthalten Org
 
 ### v0.6.0
 22 Einordnungen mit URL und eigener Kurzbegründung, getrennt als Overlay. Keine Änderung der beiden Katalogdateien. Weitere Einträge bleiben ungeprüft, wenn kein Beleg vorliegt. Lokaler CSV-Prüfer mit optionalen API-Hinweisen und expliziter Freigabe. Vollständiger lokaler Wiki-Katalog nicht verfügbar; keine Behauptung einer abgeschlossenen historischen Prüfung.
+
+
+## v0.6.2 – Historical cleanup, batch 1
+
+- Basis: übermittelter CSV-Prüfbericht mit 2.532 eindeutigen IDs und 197 Einträgen mit Datumshinweisen. 33 zusätzliche quellenbezogene Einordnungen (12 aktiv, 21 historisch) und regionale/typbezogene Zuordnungen. Quellen sind öffentlich indexierte Wiki-Auszüge plus die lokal extrahierten Infobox-Datumsangaben; keine vollständige Primärquellenprüfung. Historische Dynastien beziehen sich auf die politische Organisation, nicht auf alle Nachfahren. Bei Abenteuern bedeutet aktiv: für einen Zeitpunkt in 1492 belegt, nicht zwingend am Jahresende.
+- Keine Änderung von `seed-factions.json`, `wiki-organizations.json`, `history-reviewed.json` oder Welteinstellungen. Die alten 22 ausgelieferten Belege bleiben erhalten. Lokale geprüfte Einträge und Welt-Overrides haben weiterhin Vorrang.
+- Keine automatische Freigabe der restlichen Hinweise, keine Löschung oder Zusammenführung von IDs. Insbesondere Wiedergründungen, Weiterleitungen und Auflösungen im selben Kampagnenjahr müssen einzeln geprüft werden.

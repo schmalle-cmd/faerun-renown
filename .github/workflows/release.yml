@@ -28,6 +28,7 @@ jobs:
           node tests/test_catalog.mjs
           node tests/test_foundry_mock.mjs
           node tests/test_history.mjs
+          node tests/test_cleanup_batch.mjs
           python3 tests/test_history_review.py
       - name: Package release
         shell: bash

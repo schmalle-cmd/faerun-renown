@@ -144,5 +144,296 @@
     "status1492": "active",
     "evidenceNote": "Im Verlauf von 1492 DR während der Absolute-Krise aufgelöst; für eine Kampagne vor diesem Ereignis aktiv. SL legt den genauen Zeitpunkt fest.",
     "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Council_of_Four"
+  },
+  "wiki-6a5db38cedd79a": {
+    "name": "Neverwinter Nine",
+    "status1492": "historical",
+    "region": "Neverwinter",
+    "archetype": "military",
+    "evidenceNote": "Die Leibwache der Alagondar kam bei der Katastrophe von 1451 DR um; die Organisation wird als aufgelöst geführt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Neverwinter_Nine",
+    "endDR": 1451
+  },
+  "wiki-6e0d54511ecdaf": {
+    "name": "Alagondar",
+    "status1492": "historical",
+    "region": "Neverwinter",
+    "archetype": "noble",
+    "evidenceNote": "Das Herrscherhaus verschwand bei der Zerstörung Neverwinters 1451 DR. Mögliche spätere Erbansprüche sind keine bestätigte Wiedergründung.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Alagondar",
+    "endDR": 1451
+  },
+  "wiki-7d97ed3581696d": {
+    "name": "Feathergale Knights",
+    "status1492": "historical",
+    "region": "Dessarin Valley",
+    "archetype": "cult",
+    "evidenceNote": "Teilorganisation des Luftkults; laut Organisationsartikel 1481 gegründet und 1491 aufgelöst.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Feathergale_Knights",
+    "startDR": 1481,
+    "endDR": 1491
+  },
+  "wiki-b2c07d9e56575b": {
+    "name": "Halaster's Heirs",
+    "status1492": "historical",
+    "region": "Undermountain",
+    "archetype": "magic",
+    "evidenceNote": "Die Zauberschule löste sich im Zuge der Spellplague 1385 DR auf. Nicht mit Halasters ursprünglichen sieben Schülern gleichsetzen.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Halaster%27s_Heirs",
+    "endDR": 1385
+  },
+  "wiki-e852ee9bb22ba7": {
+    "name": "Company of Eight",
+    "status1492": "historical",
+    "region": "Tethyr",
+    "archetype": "mercenary",
+    "evidenceNote": "Abenteurergruppe des Tethyrianischen Interregnums, nach dem Krieg 1369 DR aufgelöst.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Company_of_Eight",
+    "endDR": 1369
+  },
+  "wiki-a20b524953941a": {
+    "name": "Seiveril's Crusade",
+    "status1492": "historical",
+    "region": "Cormanthor",
+    "archetype": "military",
+    "evidenceNote": "Elfisches Expeditionsheer zur Rückeroberung Myth Drannors, im Jahr 1374 gegründet und aufgelöst.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Seiveril%27s_Crusade",
+    "startDR": 1374,
+    "endDR": 1374
+  },
+  "wiki-ade7ddf30083db": {
+    "name": "Army of the North",
+    "status1492": "historical",
+    "region": "Nördliches Faerûn",
+    "archetype": "military",
+    "evidenceNote": "Entstand als Entsatzheer Ende 1371 und erreichte 1372 seine volle Stärke; CSV und Wiki führen die Auflösung 1372. Gründungsjahr wegen abweichender Angaben offen.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Army_of_the_North",
+    "endDR": 1372
+  },
+  "wiki-7e1e28c8742bb3": {
+    "name": "Everhorde",
+    "status1492": "historical",
+    "region": "Nördliches Faerûn",
+    "archetype": "military",
+    "evidenceNote": "Das Orkheer wurde in der Schlacht von Firetears 612 DR vernichtet.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Phalorm",
+    "endDR": 612
+  },
+  "wiki-0b7ba65dffc5a4": {
+    "name": "Black Claw",
+    "status1492": "historical",
+    "region": "Sword Mountains",
+    "archetype": "military",
+    "evidenceNote": "Orkhorde aus Uruth Ukrypt; 1026 DR nach der Belagerung Waterdeeps besiegt und zerschlagen.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Uruth_Ukrypt",
+    "startDR": 1026,
+    "endDR": 1026
+  },
+  "wiki-879d6c02a27bad": {
+    "name": "Broken Bone",
+    "status1492": "historical",
+    "region": "Sword Mountains",
+    "archetype": "military",
+    "evidenceNote": "Das gegen Waterdeep aufgebotene Orkheer wurde 1024 DR besiegt; nicht mit gleichnamigen Clans verwechseln.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Uruth_Ukrypt",
+    "startDR": 1024,
+    "endDR": 1024
+  },
+  "wiki-9124b5efff7e30": {
+    "name": "Mallorhen Dynasty",
+    "status1492": "historical",
+    "region": "Tethyr",
+    "archetype": "noble",
+    "evidenceNote": "Herrscherdynastie von Tethyr; die Familie wurde 841 DR ausgelöscht.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Tethyr",
+    "startDR": 832,
+    "endDR": 841
+  },
+  "wiki-13e9890e33ac45": {
+    "name": "Strohm Dynasty",
+    "status1492": "historical",
+    "region": "Tethyr",
+    "archetype": "noble",
+    "evidenceNote": "Die Herrschaft der Strohm-Dynastie endete 832 DR mit dem Übergang des Throns an Tibor Mallorhen. Status bezieht sich auf die Dynastie, nicht alle Nachfahren.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Tethyr",
+    "endDR": 832
+  },
+  "wiki-ae7e2b6987c397": {
+    "name": "El Djenispool Dynasty",
+    "status1492": "historical",
+    "region": "Calimshan",
+    "archetype": "noble",
+    "evidenceNote": "Herrscherdynastie in Calimport; ihr Sturz im Jahr 1359 DR ist belegt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Calimport/Khanduq_Ward",
+    "endDR": 1359
+  },
+  "wiki-a2bd6fd0b281b8": {
+    "name": "Parhek Dynasty",
+    "status1492": "historical",
+    "region": "Amn",
+    "archetype": "noble",
+    "evidenceNote": "Die letzte regierende Dynastie Amns endete 1276 DR; spätere Thronanwärter änderten dies nicht.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/History_of_Amn",
+    "endDR": 1276
+  },
+  "wiki-1be2ff8105203b": {
+    "name": "Wavegold Dynasty",
+    "status1492": "historical",
+    "region": "Amn",
+    "archetype": "noble",
+    "evidenceNote": "Der letzte Wavegold-König fiel 1237 DR; danach begann die Parhek-Dynastie.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/History_of_Amn",
+    "endDR": 1237
+  },
+  "wiki-2635f97a192c99": {
+    "name": "Torlath Dynasty",
+    "status1492": "historical",
+    "region": "Amn",
+    "archetype": "noble",
+    "evidenceNote": "Mit der Ermordung des letzten Torlath-Königs Dornak endete die Dynastie 1095 DR.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Dornak_Torlath",
+    "endDR": 1095
+  },
+  "wiki-e6ebdbf08c2343": {
+    "name": "Soleilon Dynasty",
+    "status1492": "historical",
+    "region": "Westgate",
+    "archetype": "noble",
+    "evidenceNote": "Erste Herrscherdynastie Westgates, von -137 bis -27 DR.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Westgate",
+    "startDR": -137,
+    "endDR": -27
+  },
+  "wiki-025628cb4facbe": {
+    "name": "Crell Dynasty",
+    "status1492": "historical",
+    "region": "Narfell",
+    "archetype": "noble",
+    "evidenceNote": "Die Dynastie endete -633 DR mit dem Tod Belevans. Abweichende Angaben zum Beginn werden nicht übernommen.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Orcus",
+    "endDR": -633
+  },
+  "wiki-386483758a2d02": {
+    "name": "Cult of the Crushing Wave",
+    "status1492": "historical",
+    "region": "Dessarin Valley",
+    "archetype": "cult",
+    "evidenceNote": "Die Organisation der Elemental-Evil-Krise wird im Wiki mit Auflösung 1491 DR geführt (CSV-Infobox). Mögliche Restzellen oder abweichender Abenteuerverlauf bleiben DM-Entscheidung.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_the_Crushing_Wave",
+    "endDR": 1491
+  },
+  "wiki-b7a297e2e94080": {
+    "name": "Cult of the Howling Hatred",
+    "status1492": "historical",
+    "region": "Dessarin Valley",
+    "archetype": "cult",
+    "evidenceNote": "Die Organisation der Elemental-Evil-Krise wird im Wiki mit Auflösung 1491 DR geführt (CSV-Infobox). Mögliche Restzellen oder abweichender Abenteuerverlauf bleiben DM-Entscheidung.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_the_Howling_Hatred",
+    "endDR": 1491
+  },
+  "wiki-680bdb1fd31947": {
+    "name": "Cult of the Eternal Flame",
+    "status1492": "historical",
+    "region": "Dessarin Valley",
+    "archetype": "cult",
+    "evidenceNote": "Die Organisation der Elemental-Evil-Krise wird im Wiki mit Auflösung 1491 DR geführt (CSV-Infobox). Mögliche Restzellen oder abweichender Abenteuerverlauf bleiben DM-Entscheidung.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_the_Eternal_Flame",
+    "endDR": 1491
+  },
+  "wiki-2dcfcedd338fa3": {
+    "name": "Cassalanter",
+    "status1492": "active",
+    "region": "Waterdeep",
+    "archetype": "noble",
+    "evidenceNote": "Das Haus ist im Jahr 1492 an der Suche nach Neverembers Gold und den Ereignissen um den Founders’ Day beteiligt. Ausgang des Abenteuers ist kampagnenabhängig.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/1492_DR"
+  },
+  "wiki-af220d3eba95d0": {
+    "name": "Gralhund",
+    "status1492": "active",
+    "region": "Waterdeep",
+    "archetype": "noble",
+    "evidenceNote": "Das Haus ist 1492 bei der Suche nach dem Schatz Neverembers und dem Konflikt mit den Zhentarim belegt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Gralhund"
+  },
+  "faction-the-guild-baldurs-gate": {
+    "name": "The Guild (Baldur’s Gate)",
+    "status1492": "active",
+    "region": "Baldur’s Gate",
+    "archetype": "criminal",
+    "evidenceNote": "Die von Nine-Fingers Keene geleitete Unterweltorganisation ist für 1492 DR belegt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/The_Guild"
+  },
+  "faction-vanthampur": {
+    "name": "Vanthampur",
+    "status1492": "active",
+    "region": "Baldur’s Gate",
+    "archetype": "noble",
+    "evidenceNote": "Das Patriarhaus unter Thalamra Vanthampur ist während der Ereignisse von Descent into Avernus 1492 DR belegt. Späteres Schicksal kampagnenabhängig.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Thalamra_Vanthampur"
+  },
+  "faction-dead-three-cult": {
+    "name": "Dead Three cult",
+    "status1492": "active",
+    "region": "Baldur’s Gate",
+    "archetype": "cult",
+    "evidenceNote": "Kultisten von Bane, Bhaal und Myrkul sind während der Ereignisse 1492 DR in Baldur’s Gate belegt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Flaming_Fist"
+  },
+  "faction-hellriders": {
+    "name": "Hellriders",
+    "status1492": "active",
+    "region": "Elturgard",
+    "archetype": "military",
+    "evidenceNote": "Mitglieder sind während des Abstiegs Elturels 1492 DR belegt. Die Folgen des Ereignisses hängen vom Abenteuerverlauf ab.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Hellriders"
+  },
+  "wiki-d1a68be2537231": {
+    "name": "Order of the Companion",
+    "status1492": "active",
+    "region": "Elturgard",
+    "archetype": "military",
+    "evidenceNote": "Der Ritterorden Elturels ist zur Zeit des Abstiegs 1492 DR belegt. Sein späteres Schicksal bleibt kampagnenabhängig.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Companion"
+  },
+  "wiki-4f18c2ee74895e": {
+    "name": "Cult of the Absolute",
+    "status1492": "active",
+    "region": "Baldur’s Gate",
+    "archetype": "cult",
+    "evidenceNote": "Im Jahr 1492 DR während der Absolute-Krise in den Western Heartlands und an der Schwertküste aktiv; Ausgang von BG3 bleibt Kampagnenentscheidung.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Absolute_crisis"
+  },
+  "wiki-ec88c75b4f11e4": {
+    "name": "Doom Raiders",
+    "status1492": "active",
+    "region": "Waterdeep",
+    "archetype": "criminal",
+    "evidenceNote": "In Dragon Heist als Zhentarim-Gruppe in Waterdeep für 1492 DR aufgeführt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist"
+  },
+  "wiki-22decdf59a2d6f": {
+    "name": "Sea Maidens Faire",
+    "status1492": "active",
+    "region": "Waterdeep",
+    "archetype": "intrigue",
+    "evidenceNote": "Die Organisation tritt in Dragon Heist (1492 DR nach Wiki-Chronologie) in Waterdeep auf.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist"
+  },
+  "wiki-6a5df52776e645": {
+    "name": "Shard Shunners",
+    "status1492": "active",
+    "region": "Waterdeep",
+    "archetype": "criminal",
+    "evidenceNote": "In Dragon Heist für die Ereignisse von 1492 DR als lokale Gruppierung aufgeführt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist"
+  },
+  "faction-lords-of-waterdeep": {
+    "name": "Lords of Waterdeep",
+    "status1492": "active",
+    "region": "Waterdeep",
+    "archetype": "noble",
+    "evidenceNote": "Die Institution der Lords besteht während der Ereignisse von Dragon Heist (1492 DR nach Wiki-Chronologie).",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Laws_of_Waterdeep"
   }
 }

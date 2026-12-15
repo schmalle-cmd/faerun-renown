@@ -190,3 +190,10 @@ python3 tools/review_history.py apply history-review-full.csv --write
 Das schreibt ausschließlich die separate Overlay-Datei und sichert den alten Stand als `.bak`. Prüfberichte und Cache sind in `.gitignore` eingetragen. Beim nächsten Release `data/history-reviewed.json` committen und Manifest-Version/Tag gemeinsam erhöhen. Die Overlay-Datei ist Bestandteil des Moduls, nicht des Welt-Backups. Ein eigenes Weltprofil überlagert die mitgelieferte Einordnung. Beim erstmaligen Update ist die mitgelieferte lokale Overlay-Datei leer; nach manuellen Prüfungen nicht mit einer leeren Datei überschreiben.
 
 Der echte importierte Katalog war beim Bau nicht verfügbar. Die Online-Abfragen und Darstellung in Foundry wurden nicht live getestet. Die Quellenhinweise wurden anhand öffentlich indexierter Wiki-Angaben erstellt, keine vollständige Primärquellenprüfung aller Einträge.
+
+
+## v0.6.2 – Historical cleanup, batch 1
+
+- Basis: übermittelter CSV-Prüfbericht mit 2.532 eindeutigen IDs und 197 Einträgen mit Datumshinweisen. 33 zusätzliche quellenbezogene Einordnungen (12 aktiv, 21 historisch) und regionale/typbezogene Zuordnungen. Quellen sind öffentlich indexierte Wiki-Auszüge plus die lokal extrahierten Infobox-Datumsangaben; keine vollständige Primärquellenprüfung. Historische Dynastien beziehen sich auf die politische Organisation, nicht auf alle Nachfahren. Bei Abenteuern bedeutet aktiv: für einen Zeitpunkt in 1492 belegt, nicht zwingend am Jahresende.
+- Keine Änderung von `seed-factions.json`, `wiki-organizations.json`, `history-reviewed.json` oder Welteinstellungen. Die alten 22 ausgelieferten Belege bleiben erhalten. Lokale geprüfte Einträge und Welt-Overrides haben weiterhin Vorrang.
+- Keine automatische Freigabe der restlichen Hinweise, keine Löschung oder Zusammenführung von IDs. Insbesondere Wiedergründungen, Weiterleitungen und Auflösungen im selben Kampagnenjahr müssen einzeln geprüft werden.
