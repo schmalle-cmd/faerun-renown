@@ -8,6 +8,66 @@ const manual = reward('manual', 'Reisegefallen', 'Einmal pro Reise');
 const once = reward('once', 'Einmalbelohnung', 'Einmal pro Charakter');
 
 export const CONCRETE_PERKS = {
+  'church-mystra': [
+    permanent('Lesepult des Gewebes', 'Kostenlose Einsicht in das Verzeichnis arkaner Symbole während der Bibliothekszeiten.'),
+    adventure('Magische Untersuchung', 'Ein Identify für einen Gegenstand ohne Dienstgebühr. Alle erforderlichen Komponenten stellt der Charakter.'),
+    adventure('Schriftrollenpult', 'Eine verfügbare Zauberschriftrolle des 2. Grades zum regulären Preis reservieren. Abholung binnen sieben Tagen.'),
+    once('Studienstipendium', 'Bis 150 GP für belegte Abschreibkosten arkaner Texte. Keine automatische Übernahme von Zaubern.'),
+  ],
+  'church-lathander': [
+    permanent('Morgensegen', 'Kostenlose Teilnahme am Sonnenaufgangsritual im inneren Hof. Keine Regelwirkung.'),
+    adventure('Licht der Heilung', 'Ein Cure Wounds auf Grad 2 für eine Person ohne Dienstgebühr. Komponenten stellt der Charakter.'),
+    adventure('Haus der Hoffnung', 'Zwei Personen erhalten für zwei Nächte kostenlos Unterkunft und Frühstück zur Genesung. Keine zusätzliche Heilwirkung.'),
+    once('Neue Morgenröte', 'Bis 250 GP für Komponenten eines genehmigten Raise Dead. Restbetrag und Dienstgebühr trägt die Gruppe. Keine Erfolgsgarantie.'),
+  ],
+  'church-eilistraee': [
+    permanent('Lied der Zuflucht', 'Kostenloser Zugang zu den abendlichen Treffen mit ortskundigen Reisenden. Keine Mitgliedschaft.'),
+    adventure('Freier Pfad', 'Eine ortskundige Person begleitet bis zu fünf Reisende vier Stunden kostenlos zu einem vereinbarten Zufluchtsort.'),
+    adventure('Sicherer Kreis', 'Eine Nacht Unterkunft und eine Mahlzeit für bis zu sechs Schutzsuchende kostenlos. Kein garantierter Schutz vor Verfolgung.'),
+    once('Ruf der Freiheit', 'Bis 150 GP für belegte Überfahrtskosten einer genehmigten Evakuierung.'),
+  ],
+  'faction-church-of-tyr': [
+    permanent('Rechtslesesaal', 'Örtliche Verordnungen und Musterverträge kostenlos vor Ort einsehen.'),
+    adventure('Fürsprache', 'Eine kostenlose einstündige Beratung zur Vorbereitung einer Anhörung. Keine Immunität.'),
+    adventure('Schutz der Zeugen', 'Ein neutraler Raum mit einem Schreiber für zwei Stunden inklusive einer kostenlosen Protokollabschrift.'),
+    once('Gewicht der Waage', 'Ein Rechtsbeistand begleitet eine genehmigte Anhörung für höchstens einen Tag ohne Honorar. Gerichtsgebühren trägt der Charakter.'),
+  ],
+  'faction-church-of-helm': [
+    permanent('Wachkontakt', 'Kostenloser Zugang zur Liste geprüfter Wachleute. Reguläre Löhne gelten.'),
+    adventure('Schildwacht', 'Eine Stunde kostenlose Beratung vor Ort mit schriftlicher Checkliste für eine Unterkunft.'),
+    adventure('Sicherer Posten', 'Ein versiegeltes Gepäckstück bis 50 Pfund für drei Tage kostenlos unter Aufsicht hinterlegen.'),
+    once('Gemeinsame Wacht', 'Zwei Wachleute übernehmen für eine Nacht bis zu acht Stunden kostenlos die Aufsicht über ein genehmigtes Quartier.'),
+  ],
+  'faction-church-of-ilmater': [
+    permanent('Sprechstunde', 'Vorrang bei der Terminvergabe für ambulante Versorgung zum regulären Preis. Notfälle gehen vor.'),
+    adventure('Barmherzige Hand', 'Eine kostenlose Wundversorgung für bis zu drei Personen einschließlich Verbandsmaterial. Keine zusätzlichen Trefferpunkte.'),
+    adventure('Krankenbett', 'Ein Lesser Restoration für eine Person ohne Dienstgebühr. Komponenten stellt der Charakter.'),
+    once('Gemeinsame Hilfe', 'Bis 200 GP für belegte Pflegekosten einer genehmigten Hilfsaktion zugunsten Verletzter.'),
+  ],
+  'faction-church-of-tempus': [
+    permanent('Veteranenrunde', 'Kostenlose Teilnahme an den wöchentlichen Erfahrungsberichten der Veteranen.'),
+    adventure('Vor dem Einsatz', 'Zwei Stunden angeleitetes Gruppentraining für bis zu sechs Personen kostenlos. Eigene Ausrüstung, keine neuen Fertigkeiten.'),
+    adventure('Kriegsrat', 'Ein Veteran wertet eine Stunde lang kostenlos den Bericht einer gescheiterten Expedition aus und erstellt eine Liste offener Fragen.'),
+    once('Ruf der Banner', 'Bis 200 GP für belegte Transportkosten einer genehmigten Bergung von Verwundeten.'),
+  ],
+  'faction-church-of-waukeen': [
+    permanent('Marktkenntnis', 'Kostenlose Einsicht in die aktuellen Preislisten für örtliche Handelswaren.'),
+    adventure('Handelsfürsprache', 'Eine persönliche Vorstellung bei einem passenden Großhändler ohne Vermittlungsgebühr. Reguläre Warenpreise.'),
+    adventure('Sammelbestellung', '5 % Rabatt auf einen Einkauf nichtmagischer Handelswaren, höchstens 15 GP Ersparnis. Nicht mit anderen Rabatten kombinierbar.'),
+    once('Goldene Patronage', 'Bis 250 GP für belegte Standgebühren und Frachtkosten eines genehmigten Handelsprojekts.'),
+  ],
+  'faction-church-of-gond': [
+    permanent('Erfinderkabinett', 'Kostenloser Zugang zur Modellsammlung und zum Katalog kaufbarer Fachbücher. Kein Rezeptzugang durch Einsicht.'),
+    adventure('Werkbank', 'Vier Stunden beaufsichtigte Werkstattzeit ohne Platzgebühr. Eigene Werkzeuge, Materialien und Buchrezepte erforderlich.'),
+    adventure('Konstruktionsarchiv', 'Ein Fachkundiger prüft einen eigenen Bauplan zwei Stunden kostenlos auf fehlende Teile. Keine Verkürzung der Herstellungszeit.'),
+    once('Großes Werk', 'Ein verfügbares technisches Rezeptbuch bis 150 GP kostenlos. Fabricate/KCTG erfordert weiterhin Buchstudium, Ausbildung, Werkzeug und Material.'),
+  ],
+  'faction-church-of-oghma': [
+    permanent('Schreiberkontakt', 'Kostenloser Zugang zum Schlagwortregister und zu den öffentlichen Lesepulten.'),
+    adventure('Gelehrtenrat', 'Kostenlose Übersetzung von bis zu 500 Wörtern aus einer dem Schreiber bekannten Sprache. Keine Entschlüsselung.'),
+    adventure('Spezialarchiv', 'Ein Tag beaufsichtigte Einsicht in eine freigegebene Handschrift einschließlich fünf kostenloser Seiten Abschrift. Keine magischen Kopien.'),
+    once('Große Sammlung', 'Eine gebundene Abschrift eines freigegebenen nichtmagischen Sachbuchs bis 100 GP kostenlos. Keine Zauber oder Rezeptfreischaltung.'),
+  ],
   'adventurer-guild-waterdeep': [
     permanent('Gildenbrief', 'Kostenloser Zugang zum Auftragsbrett und zur Liste verfügbarer Träger. Regulärer Lohn.'),
     adventure('Ausrüstungskiste', 'Ein nichtmagisches Ausrüstungsstück bis 10 GP kostenlos leihen. Nach dem Einsatz zurückgeben, Verlust ersetzen.'),

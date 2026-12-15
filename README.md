@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — v0.8.1
+# Faerûn Renown · 1492 DR — v0.8.2
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -327,3 +327,32 @@ Mehrere SL sollten Buchungen abstimmen. Änderungen während des Dialogs führen
 - Sicherung exportieren und in der Testwelt zurückspielen. Betrag, Notiz, Zähler und Zuordnung prüfen.
 
 Automatische Prüfungen laufen unter Node 22 und Python 3 mit Foundry-Mocks. Live-Prüfung von v0.8.1 steht aus.
+
+## v0.8.2 – Kirchen und Glaubensgemeinschaften
+
+40 neue Homebrew-Leistungen ergänzen die bisherigen 52 konkreten Vorteile. Damit haben 23 der 67 Einzelprofile konkrete Belohnungen. Die folgenden zehn Kirchen behalten ihre Titel und IDs. Selûne und Tymora bleiben unverändert.
+
+| Kirche | 3 · Privileg | 10 · pro Abenteuer | 25 · pro Abenteuer | 50 · einmal pro Charakter |
+|---|---|---|---|---|
+| Mystra | Lesepult des Gewebes | Magische Untersuchung | Schriftrollenpult | Studienstipendium |
+| Lathander | Morgensegen | Licht der Heilung | Haus der Hoffnung | Neue Morgenröte |
+| Eilistraee | Lied der Zuflucht | Freier Pfad | Sicherer Kreis | Ruf der Freiheit |
+| Tyr | Rechtslesesaal | Fürsprache | Schutz der Zeugen | Gewicht der Waage |
+| Helm | Wachkontakt | Schildwacht | Sicherer Posten | Gemeinsame Wacht |
+| Ilmater | Sprechstunde | Barmherzige Hand | Krankenbett | Gemeinsame Hilfe |
+| Tempus | Veteranenrunde | Vor dem Einsatz | Kriegsrat | Ruf der Banner |
+| Waukeen | Marktkenntnis | Handelsfürsprache | Sammelbestellung | Goldene Patronage |
+| Gond | Erfinderkabinett | Werkbank | Konstruktionsarchiv | Großes Werk |
+| Oghma | Schreiberkontakt | Gelehrtenrat | Spezialarchiv | Große Sammlung |
+
+Sechs weitere Zuschüsse nutzen die Betragsprüfung aus v0.8.1. Die SL erfasst bei Mystra und Eilistraee bis 150 GP, bei Ilmater und Tempus bis 200 GP, bei Lathander und Waukeen bis 250 GP. Auch Teilbeträge verbrauchen die einmalige Leistung. Die übrigen Einmalbelohnungen werden als Dienst oder Buch protokolliert. Keine automatische Vergabe oder Zauberwirkung.
+
+Keine Migration. Bereits verbrauchte Gefallen bei 10 Renown bleiben verbraucht. Die bisher ungezählten Stufen 25 und 50 erhalten bei diesen Kirchen eigene Kontingente. Eigene Profile haben weiterhin Vorrang.
+
+Live-Test nach dem Update auf Foundry 14 mit D&D5e 6.1.2
+
+1. Einen vor dem Update verbrauchten Gefallen bei 10 Renown prüfen. Bei 25 einen zweiten Gefallen nutzen und beide mit dem Abenteuerwechsel zurücksetzen.
+2. Bei Waukeen 251 GP ablehnen lassen und 180 GP buchen. Nach Abenteuerwechsel und erneutem Aufstieg bleibt die Patronage verbraucht.
+3. Bei Gond das Buch ohne Betragsfeld einlösen. Inventar und Fabricate-Rezepte müssen unverändert bleiben. Spielerbogen, Verlauf und Backup kontrollieren.
+
+Offline-Tests mit Node 22 und Python 3 einschließlich Foundry-Mocks. Live-Prüfung steht aus.

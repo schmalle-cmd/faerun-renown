@@ -1,3 +1,4 @@
+import {fundingLimit} from '../src/redemption.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {mergeCatalog, rewardsFor} from '../src/core.mjs';
@@ -10,7 +11,7 @@ import {makeBackup, validateBackup, planRestore} from '../src/backup.mjs';
 const data = file => JSON.parse(readFileSync(new URL('../data/'+file+'.json', import.meta.url)));
 const catalog = mergeCatalog(data('seed-factions'), data('wiki-organizations'), []);
 const actor = {id:'a', name:'Ada', type:'character', hasPlayerOwner:true};
-assert.equal(Object.keys(CONCRETE_PERKS).length, 13);
+assert.equal(Object.keys(CONCRETE_PERKS).length, 23);
 for (const id of Object.keys(CONCRETE_PERKS)) {
   const faction = catalog.find(f => f.id === id);
   assert.ok(faction, id);
@@ -59,4 +60,33 @@ for (const invalid of [{amountGP:-1},{amountGP:0.001},{amountGP:'10'},{note:'x'.
   const copy = structuredClone(backup);
   Object.assign(copy.benefitUsage.history[0], invalid);
   assert.throws(()=>validateBackup(copy));
+}
+
+const churches = new Map([
+  ['church-mystra', 150],
+  ['church-lathander', 250],
+  ['church-eilistraee', 150],
+  ['faction-church-of-tyr', undefined],
+  ['faction-church-of-helm', undefined],
+  ['faction-church-of-ilmater', 200],
+  ['faction-church-of-tempus', 200],
+  ['faction-church-of-waukeen', 250],
+  ['faction-church-of-gond', undefined],
+  ['faction-church-of-oghma', undefined],
+]);
+for (const [id,cap] of churches) {
+  const church = catalog.find(f => f.id===id);
+  const rewards = rewardsFor(church,50);
+  assert.deepEqual(rewards.map(p=>p.usageMode),['permanent','adventure','adventure','once'],id);
+  assert.equal(fundingLimit(church,rewards[3]),cap);
+  assert.equal(fundingLimit({...church,profile:{}},rewards[3]),undefined);
+  if (cap) assert.ok(rewards[3].description.includes(cap+' GP'));
+  const book = { ...meta, factionId:id, factionName:church.name };
+  let state = changeUsage({},{...book,perk:rewards[1]});
+  assert.equal(decorateBenefit(rewards[1],state,'a',id).spent,true);
+  state = changeUsage(state,{...book,perk:rewards[3]});
+  const reset = resetAdventure(state,['a'],(_actor,_id,key)=>rewards.find(p=>p.id===key));
+  assert.equal(reset.count,1);
+  assert.equal(decorateBenefit(rewards[1],reset.state,'a',id).remaining,1);
+  assert.throws(()=>changeUsage(reset.state,{...book,perk:rewards[3]}),/verbraucht/);
 }

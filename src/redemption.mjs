@@ -3,6 +3,12 @@ import {rankFor} from './core.mjs';
 
 // Only unmodified campaign grants have a fixed funding ceiling.
 const grants = new Map([
+  ['church-mystra',150],
+  ['church-lathander',250],
+  ['church-eilistraee',150],
+  ['faction-church-of-ilmater',200],
+  ['faction-church-of-tempus',200],
+  ['faction-church-of-waukeen',250],
   ['adventurer-guild-waterdeep',250], ['order-gauntlet',200],
   ['watchful-order',250], ['faction-church-of-tymora',300], ['wiki-a1b5d2ca947463',250]
 ]);
