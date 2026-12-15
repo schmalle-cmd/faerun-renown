@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — v0.8.3
+# Faerûn Renown · 1492 DR — v0.8.4
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -398,5 +398,49 @@ Live-Prüfung in Foundry 14 mit D&D5e 6.1.2
 1. Einen vor dem Update verbrauchten Ofentermin prüfen. Der Abenteuerwechsel setzt ihn zurück. Beim Webstuhl bleibt der Buchungsvorrang ohne Zähler.
 2. Beim Schmied für 200 GP Barren höchstens 15 GP Rabatt ansetzen. Für das Gildentor 201 GP ablehnen lassen, 180 GP buchen und nach Rangverlust und Wiederaufstieg die Sperre prüfen.
 3. Bei den Apothekern die Feinwaage mit Rückgabedatum ausleihen und ein Buch einlösen. Spielerbogen, Inventar, Rezeptliste und Sicherung kontrollieren. Die Notiz gehört nur ins SL-Protokoll.
+
+Offline unter Node 22 und Python 3 mit Foundry-Mocks geprüft. Live-Test steht aus.
+
+## v0.8.4 – Adelshäuser und weitere Organisationen
+
+13 Adelshäuser und zehn weitere Organisationen erhalten 92 konkrete Homebrew-Vorteile. Alle 67 individuellen Profile haben damit vier Leistungen, insgesamt 268. Die übrigen Katalogeinträge nutzen weiterhin ihre bisherigen Rangpfade. Die Vorschläge begründen keine kanonischen Rechte, Ämter, Mitgliedschaften oder Adelstitel.
+
+Für die folgenden Profile gilt das Privileg ab 3 Renown ohne Zähler. Die Gefallen bei 10 und 25 haben getrennte Kontingente pro Abenteuer. Bei 50 gilt eine Nutzung pro Charakter. Alle Leistungen erfordern SL-Freigabe und Verfügbarkeit.
+
+| Haus oder Organisation | 3 | 10 | 25 | 50 |
+|---|---|---|---|---|
+| Adarbrent | Handelskalender | Kapitänsbrief | Frachtprüfung | Handelsreise (200 GP) |
+| Ammakyl | Erntetafel | Hofkontakt | Vorratskammer | Hilfslieferung (180 GP) |
+| Belabranta | Tierregister | Pflegerkontakt | Ruhebox | Tierrettung |
+| Cassalanter | Kontorzugang | Finanzgespräch | Kostenprüfung | Projektpatronage (250 GP) |
+| Gralhund | Gästepforte | Vertrauliche Vorstellung | Privater Salon | Vermittlungsrunde |
+| Phylund | Feldnotizen | Naturkundiger Kontakt | Feldlager | Feldexpedition (200 GP) |
+| Rosznar | Gesellschaftskalender | Geschäftsbrief | Etiketteprobe | Öffentliche Fürsprache |
+| Thann | Gasttafel | Gastgeberbrief | Verkostung | Festbankett (200 GP) |
+| Wands | Magierverzeichnis | Arkaner Kontakt | Kollegium | Gastforschung (250 GP) |
+| Hhune | Salonsitz | Gesandtenbrief | Runder Tisch | Diplomatische Mission (200 GP) |
+| Crownsilver | Hofkalender | Hofempfehlung | Gästequartier | Schirmherrschaft (250 GP) |
+| Truesilver | Protokollarchiv | Delegationskontakt | Sprachmittlung | Gesandtschaft |
+| House Baenre | Gastprotokoll | Mittelsmann | Verhandlungssaal | Hausgespräch |
+| Guild of Watermen | Fährtafel | Bootsplatz | Hafenquerung | Fährverband (150 GP) |
+| Fellowship of Innkeepers | Zimmerbörse | Reservierung | Wanderstube | Gästetreffen (180 GP) |
+| Master Mariners’ Guild | Fahrplan | Passagevermittlung | Seetruhe | Expeditionspassage (250 GP) |
+| Purple Dragons | Versorgungsliste | Nachschubabsprache | Raststation | Hilfskonvoi |
+| War Wizards | Arkane Meldestelle | Magische Untersuchung | Sachverständigengutachten | Fachkommission |
+| Griffon Cavalry | Flugwetter | Wetterauskunft | Eilpost | Suchflug |
+| Flaming Fist | Anlaufstelle | Einsatzabsprache | Sammelplatz | Rücktransport (200 GP) |
+| Candlekeep | Katalogzugang | Gelehrtenfrage | Lesekabinett | Forschungsdossier |
+| Xanathar Guild | Warenbörse | Geschäftskontakt | Schätzrunde | Handelsauktion |
+| Bregan D’aerthe | Sprachregister | Übersetzung | Vertragsgespräch | Reisedelegation |
+
+Für Zuschüsse prüft der Einlösedialog die Obergrenze. Nur tatsächlich belegte Kosten eintragen. Auch Teilbeträge verbrauchen die einmalige Patronage. Bei Dienstleistungen Umfang und Termin in der Notiz festhalten. Rückgaben und Termine verwaltet die SL manuell. Keine automatische Auszahlung, Inventaränderung oder Zauberwirkung.
+
+Keine Migration. Vorhandene Titel, Schwellen, IDs, Zähler und eigene Profile bleiben erhalten. Bei den 23 Profilen werden die bisher ungezählten Stufen 25 und 50 künftig erfasst. Frühere Leistungen werden nicht nachträglich gebucht.
+
+### Live-Prüfung in Foundry 14 mit D&D5e 6.1.2
+
+1. Einen vor dem Update verbrauchten Gefallen bei 10 prüfen. Bei Phylund das Feldlager separat verbrauchen und beim Abenteuerwechsel beide Kontingente kontrollieren.
+2. Bei Adarbrent 201 GP ablehnen lassen und 180 GP buchen. Nach Abenteuerwechsel, Abstieg und Wiederaufstieg bleibt die Handelsreise verbraucht.
+3. Bei Candlekeep das Forschungsdossier ohne Betragsfeld einlösen. Spielerbogen, Gruppenübersicht und Protokoll nach Neuladen und Backup-Import vergleichen.
 
 Offline unter Node 22 und Python 3 mit Foundry-Mocks geprüft. Live-Test steht aus.

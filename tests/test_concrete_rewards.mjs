@@ -1,3 +1,4 @@
+import {PROFILES} from '../src/profiles.mjs';
 import {fundingLimit} from '../src/redemption.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -34,7 +35,7 @@ const guilds = new Map([
   ['faction-guild-of-apothecaries-and-physicians', {mode:'adventure', cap:undefined}],
   ['faction-carpenters-roofers-and-plaisterers-guild', {mode:'adventure', cap:250}],
 ]);
-assert.equal(Object.keys(CONCRETE_PERKS).length, 23+guilds.size);
+assert.deepEqual(Object.keys(CONCRETE_PERKS).sort(),Object.keys(PROFILES).sort());
 for (const id of Object.keys(CONCRETE_PERKS)) {
   const faction = catalog.find(f => f.id === id);
   assert.ok(faction, id);
@@ -134,4 +135,48 @@ for (const [id,{mode,cap}] of guilds) {
   assert.equal(reset.count,mode==='adventure'?2:1);
   assert.equal(decorateBenefit(favor,reset.state,'a',id).remaining,1);
   assert.equal(decorateBenefit(rewardsFor(guild,50)[3],reset.state,'a',id).spent,true);
+}
+
+const patronage = new Map([
+  ['wiki-ddb5fcdf59d84e',200],
+  ['wiki-eb320d86852090',180],
+  ['wiki-efc7d2b8ec23c5',undefined],
+  ['wiki-2dcfcedd338fa3',250],
+  ['wiki-af220d3eba95d0',undefined],
+  ['wiki-a7da751ee6352a',200],
+  ['wiki-d4b9503b3a8c70',undefined],
+  ['wiki-461d33b990106c',200],
+  ['wiki-a340aa1a788ee6',250],
+  ['faction-hhune',200],
+  ['faction-crownsilver',250],
+  ['faction-truesilver',undefined],
+  ['faction-house-baenre',undefined],
+  ['faction-guild-of-watermen',150],
+  ['faction-fellowship-of-innkeepers',180],
+  ['faction-master-mariners-guild',250],
+  ['purple-dragons',undefined],
+  ['war-wizards',undefined],
+  ['faction-griffon-cavalry',undefined],
+  ['flaming-fist',200],
+  ['candlekeep',undefined],
+  ['xanathar-guild',undefined],
+  ['bregan-daerthe',undefined],
+]);
+assert.equal(patronage.size,23);
+for (const [id,cap] of patronage) {
+  const org = catalog.find(f=>f.id===id);
+  const perks = rewardsFor(org,50);
+  assert.deepEqual(perks.map(p=>p.usageMode),['permanent','adventure','adventure','once'],id);
+  assert.equal(fundingLimit(org,perks[3]),cap);
+  assert.equal(fundingLimit({...org,profile:{}},perks[3]),undefined);
+  if (cap) assert.ok(perks[3].description.includes(cap+' GP'));
+  const entry = {...meta,factionId:id,factionName:org.name};
+  let state = changeUsage({},{...entry,perk:perks[1]});
+  assert.equal(decorateBenefit(perks[2],state,'a',id).remaining,1);
+  for (const perk of perks.slice(2)) state=changeUsage(state,{...entry,perk});
+  const reset=resetAdventure(state,['a'],(_actor,_id,key)=>perks.find(p=>p.id===key));
+  assert.equal(reset.count,2);
+  assert.equal(decorateBenefit(perks[3],reset.state,'a',id).spent,true);
+  assert.equal(decorateBenefit(perks[3],reset.state,'b',id).remaining,1);
+  assert.throws(()=>changeUsage(reset.state,{...entry,perk:perks[3]}),/verbraucht/);
 }

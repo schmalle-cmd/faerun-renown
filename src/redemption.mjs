@@ -3,6 +3,18 @@ import {rankFor} from './core.mjs';
 
 // Only unmodified campaign grants have a fixed funding ceiling.
 const grants = new Map([
+  ['wiki-ddb5fcdf59d84e',200],
+  ['wiki-eb320d86852090',180],
+  ['wiki-2dcfcedd338fa3',250],
+  ['wiki-a7da751ee6352a',200],
+  ['wiki-461d33b990106c',200],
+  ['wiki-a340aa1a788ee6',250],
+  ['faction-hhune',200],
+  ['faction-crownsilver',250],
+  ['faction-guild-of-watermen',150],
+  ['faction-fellowship-of-innkeepers',180],
+  ['faction-master-mariners-guild',250],
+  ['flaming-fist',200],
   ['faction-guild-of-glassblowers-glaziers-and-spectacle-makers',180],
   ['faction-surveyors-map-and-chart-makers-guild',150],
   ['faction-guild-of-stonecutters-masons-potters-and-tile-makers',200],
