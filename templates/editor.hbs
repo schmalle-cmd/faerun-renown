@@ -24,10 +24,10 @@
   </section>
   <section class="frn-editor-section">
     <div class="frn-editor-heading"><h3>Rangvorteile</h3><button type="button" class="frn-secondary" data-action="addRow" data-kind="perks"><i class="fa-solid fa-plus"></i> Vorteil</button></div>
-    <p>Mehrere Vorteile pro Rang möglich. Jeder Vorteil benötigt eine vorhandene positive Rangschwelle. Vorteile werden kumulativ freigeschaltet.</p>
+    <p>Mehrere Vorteile pro Rang möglich. Jeder Vorteil benötigt eine vorhandene positive Rangschwelle. Vorteile werden kumulativ freigeschaltet. Einmalig = 1 Nutzung, ohne Zähler = kein Verbrauch. Pro Abenteuer oder manueller Reset = einstellbares Kontingent.</p>
     {{#each draft.profile.perks}}<div class="frn-editor-row frn-editor-perk" data-row="perks">
-      <label>Renown<input type="number" min="1" max="10000" step="1" data-cell="threshold" value="{{threshold}}"></label><label>Vorteil<input data-cell="title" value="{{title}}" maxlength="120"></label><label>Typ<input data-cell="type" value="{{type}}" maxlength="60"></label>
-      <button type="button" class="frn-secondary" data-action="removeRow" data-kind="perks" data-index="{{@index}}" aria-label="Vorteil entfernen"><i class="fa-solid fa-trash"></i></button><label class="frn-editor-wide">Beschreibung<textarea data-cell="description" rows="2" maxlength="2000">{{description}}</textarea></label>
+      <input type="hidden" data-cell="id" value="{{id}}"><label>Renown<input type="number" min="1" max="10000" step="1" data-cell="threshold" value="{{threshold}}"></label><label>Vorteil<input data-cell="title" value="{{title}}" maxlength="120"></label><label>Typ<input data-cell="type" value="{{type}}" maxlength="60"></label>
+      <button type="button" class="frn-secondary" data-action="removeRow" data-kind="perks" data-index="{{@index}}" aria-label="Vorteil entfernen"><i class="fa-solid fa-trash"></i></button><label class="frn-editor-wide">Beschreibung<textarea data-cell="description" rows="2" maxlength="2000">{{description}}</textarea></label><label>Verbrauch<select data-cell="usageMode">{{#each usageOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label><label>Nutzungen pro Zeitraum<input type="number" min="1" max="100" step="1" data-cell="usageLimit" value="{{usageLimit}}"></label>
     </div>{{else}}<p>Keine Vorteile definiert.</p>{{/each}}
   </section>
   <section class="frn-editor-section">

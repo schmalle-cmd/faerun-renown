@@ -137,3 +137,13 @@
 .frn-editor label.frn-editor-check {flex-direction:row;align-items:center;}
 .frn-editor-check input {width:auto;}
 .frn-editor-footer {justify-content:flex-end;position:sticky;bottom:0;padding:8px;background:var(--frn-panel,#253136);border:1px solid var(--frn-border,#777);border-radius:6px;}
+
+/* Benefit usage tracking */
+.frn-window .frn-usage-toolbar, .frn-window .frn-usage-controls {display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0;}
+.frn-window .frn-usage-toolbar {justify-content:space-between;}
+.frn-window .frn-usage-toolbar button,.frn-window .frn-usage-controls button {width:auto;flex:0 1 auto;min-height:26px;padding:3px 8px;}
+.frn-window .frn-usage-status {font-size:0.82rem;font-weight:600;}
+.frn-window .frn-spent {color:#b66b59;}
+.frn-window .frn-benefit-spent {border-left:3px solid #b66b59;}
+.frn-window .frn-usage-history {margin:10px 0;padding:8px;border:1px solid var(--color-border-light-2,#777);border-radius:5px;}
+.frn-window .frn-usage-history p {margin:6px 0;}

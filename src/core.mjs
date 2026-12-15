@@ -1,3 +1,4 @@
+import { usagePolicy } from "./usage.mjs";
 import { validateProfile } from "./editor-data.mjs";
 import { PROFILES, ARCHETYPE_ACTIONS } from "./profiles.mjs";
 /** Pure game logic. No Foundry globals here, so it can be tested with Node. */
@@ -109,13 +110,14 @@ export function rewardsFor(faction, renown) {
   if (faction.profile) return faction.profile.perks.map(p=>({...p,unlocked:renown>=p.threshold,origin:"homebrew"}));
   const source = PROFILES[faction.id]?.perks || REWARDS[faction.archetype] || REWARDS.general;
   return [3, 10, 25, 50].map((threshold, i) => ({
+    id: `builtin-${threshold}`,
     threshold,
     title: source[i][0],
     description: source[i][1].replaceAll("{name}", faction.name),
     type: source[i][2],
     unlocked: renown >= threshold,
     origin: "homebrew"
-  }));
+  })).map(p=>({...p,...usagePolicy(p)}));
 }
 
 export function factionRules(faction, points=0) {

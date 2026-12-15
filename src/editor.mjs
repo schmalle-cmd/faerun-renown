@@ -1,9 +1,10 @@
+import { USAGE_MODES } from "./usage.mjs";
 import { rankLadder, rewardsFor, factionRules, VALID_ARCHETYPES, ARCHETYPE_LABELS } from './core.mjs';
 import { validateProfile, validateMetadata } from './editor-data.mjs';
 const {ApplicationV2,HandlebarsApplicationMixin}=foundry.applications.api;
 const clone=v=>JSON.parse(JSON.stringify(v));
 export function editorDraft(f) {
-  const profile=f.profile ?? {ranks:rankLadder(f),perks:rewardsFor(f,0).map(({threshold,title,description,type})=>({threshold,title,description,type})),rules:factionRules(f,0).rules,downtime:true};
+  const profile=f.profile ?? {ranks:rankLadder(f),perks:rewardsFor(f,0).map(({unlocked,origin,...perk})=>perk),rules:factionRules(f,0).rules,downtime:true};
   return {...clone(f),aliasesText:(f.aliases??[]).join('\n'),profile:clone(profile)};
 }
 export class FactionEditor extends HandlebarsApplicationMixin(ApplicationV2) {
@@ -13,19 +14,19 @@ export class FactionEditor extends HandlebarsApplicationMixin(ApplicationV2) {
     super(options);this.faction=faction;this.draft=editorDraft(faction);this.getOverride=getOverride;this.saveOverride=save;this.resetOverride=reset;this.baseline=JSON.stringify(getOverride());
   }
   async _prepareContext(options){
-    return {...await super._prepareContext(options),draft:this.draft,hasOverride:!!this.getOverride(),archetypes:VALID_ARCHETYPES.map(value=>({value,label:ARCHETYPE_LABELS[value],selected:this.draft.archetype===value})),statuses:[['active','Aktiv (Setzung)'],['unverified','Ungeprüft'],['historical','Historisch']].map(([value,label])=>({value,label,selected:this.draft.status1492===value}))};
+    return {...await super._prepareContext(options),draft:{...this.draft,profile:{...this.draft.profile,perks:this.draft.profile.perks.map(p=>({...p,usageOptions:Object.entries(USAGE_MODES).map(([value,label])=>({value,label,selected:p.usageMode===value}))}))}},hasOverride:!!this.getOverride(),archetypes:VALID_ARCHETYPES.map(value=>({value,label:ARCHETYPE_LABELS[value],selected:this.draft.archetype===value})),statuses:[['active','Aktiv (Setzung)'],['unverified','Ungeprüft'],['historical','Historisch']].map(([value,label])=>({value,label,selected:this.draft.status1492===value}))};
   }
   capture(){
     const root=this.element;
     for(const key of ['name','region','archetype','status1492','startDR','endDR','sourceUrl','aliasesText','note'])this.draft[key]=root.querySelector(`[data-field="${key}"]`).value;
     this.draft.profile.downtime=root.querySelector('[data-field="downtime"]').checked;
-    const fields={ranks:['threshold','title'],perks:['threshold','title','type','description'],rules:['delta','title','reason']};
+    const fields={ranks:['threshold','title'],perks:['id','threshold','title','type','description','usageMode','usageLimit'],rules:['delta','title','reason']};
     for(const [kind,keys] of Object.entries(fields))this.draft.profile[kind]=Array.from(root.querySelectorAll(`[data-row="${kind}"]`),row=>Object.fromEntries(keys.map(key=>[key,row.querySelector(`[data-cell="${key}"]`).value])));
   }
   static async _addRow(_event,target){
     if(!game.user.isGM)return;
     this.capture();const kind=target.dataset.kind;
-    const templates={ranks:{threshold:'',title:''},perks:{threshold:'',title:'',type:'Privileg',description:''},rules:{delta:1,title:'',reason:''}};
+    const templates={ranks:{threshold:'',title:''},perks:{id:'custom-'+(globalThis.crypto?.randomUUID?.()??Math.random().toString(36).slice(2)),threshold:'',title:'',type:'Privileg',description:'',usageMode:'permanent',usageLimit:1},rules:{delta:1,title:'',reason:''}};
     if(!Object.hasOwn(templates,kind))return;
     if(this.draft.profile[kind].length>=(kind==='ranks'?30:50))return ui.notifications.warn('Maximale Anzahl erreicht.');
     this.draft.profile[kind].push(templates[kind]);await this.render();

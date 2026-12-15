@@ -1,3 +1,4 @@
+import { usagePolicy, USAGE_MODES } from "./usage.mjs";
 // World-specific overrides are deliberately separate from bundled and imported catalogs.
 const string = (v, max, label, required=true) => {
   const s=String(v??'').trim();
@@ -17,7 +18,16 @@ export function validateProfile(p) {
   if (!p || typeof p!=='object') throw new Error('Profil fehlt.');
   const ranks=rows(p.ranks,30,'Ränge',1).map((r,i)=>({threshold:integer(r.threshold,0,10000,`Rang ${i+1}`),title:string(r.title,120,`Rangname ${i+1}`)})).sort((a,b)=>a.threshold-b.threshold);
   if(ranks[0].threshold!==0 || new Set(ranks.map(r=>r.threshold)).size!==ranks.length) throw new Error('Ränge benötigen genau eine Schwelle 0 und eindeutige Schwellenwerte.');
-  const perks=rows(p.perks,50,'Vorteile').map((r,i)=>({threshold:integer(r.threshold,1,10000,`Vorteil ${i+1}`),title:string(r.title,120,`Vorteilname ${i+1}`),description:string(r.description,2000,`Beschreibung ${i+1}`),type:string(r.type,60,`Vorteiltyp ${i+1}`)})).sort((a,b)=>a.threshold-b.threshold);
+  const perks=rows(p.perks,50,'Vorteile').map((r,i)=>{
+    const id=r.id==null?`legacy-${i}`:string(r.id,100,`Vorteil-ID ${i+1}`);
+    if(!/^[a-zA-Z0-9_-]+$/.test(id))throw new Error('Ungültige Vorteil-ID.');
+    const base={id,threshold:integer(r.threshold,1,10000,`Vorteil ${i+1}`),title:string(r.title,120,`Vorteilname ${i+1}`),description:string(r.description,2000,`Beschreibung ${i+1}`),type:string(r.type,60,`Vorteiltyp ${i+1}`)};
+    if(r.usageMode!=null&&!Object.hasOwn(USAGE_MODES,r.usageMode))throw new Error('Ungültiger Verbrauchstyp.');
+    const policy=usagePolicy({...base,usageMode:r.usageMode,usageLimit:r.usageLimit});
+    if(['adventure','manual'].includes(policy.usageMode)&&r.usageLimit!=null)policy.usageLimit=integer(r.usageLimit,1,100,`Nutzungen Vorteil ${i+1}`);
+    return {...base,...policy};
+  }).sort((a,b)=>a.threshold-b.threshold);
+  if(new Set(perks.map(p=>p.id)).size!==perks.length)throw new Error('Vorteil-IDs müssen eindeutig sein.');
   if(perks.some(p=>!ranks.some(r=>r.threshold===p.threshold))) throw new Error('Jeder Vorteil muss einer vorhandenen positiven Rangschwelle entsprechen.');
   const rules=rows(p.rules,50,'Vergaberegeln').map((r,i)=>({delta:integer(r.delta,-20,20,`Regel ${i+1}`),title:string(r.title,120,`Regelname ${i+1}`),reason:string(r.reason,240,`Begründung ${i+1}`),origin:'Homebrew'}));
   if(rules.some(r=>!r.delta)) throw new Error('Eine Vergaberegel darf nicht 0 Renown vergeben.');

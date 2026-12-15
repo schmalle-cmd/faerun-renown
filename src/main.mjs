@@ -1,3 +1,4 @@
+import { decorateBenefit, changeUsage, resetAdventure } from "./usage.mjs";
 import { FactionEditor } from "./editor.mjs";
 import { applyOverrides } from "./editor-data.mjs";
 import { partyDashboard } from "./dashboard.mjs";
@@ -33,6 +34,8 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       showManager: this._showManager,
       togglePartyScope: this._togglePartyScope,
       managePair: this._managePair,
+      changeBenefitUsage: this._changeBenefitUsage,
+      resetAdventureUses: this._resetAdventureUses,
       award: this._award,
       chooseRule: this._chooseRule,
       addFaction: this._addFaction,
@@ -67,6 +70,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     const selected = factions.find(f => f.id === this.selectedFactionId) || factions[0];
     if (selected) this.selectedFactionId = selected.id;
     const ledger = readSetting("ledger");
+    const usage = readSetting("benefitUsage");
     const points = selected && actor ? Math.max(0, Number(ledger[`${actor.id}::${selected.id}`] || 0)) : 0;
     const ranks = rankFor(points, selected);
     const matches = filterCatalog(factions,{query:this.search,status:this.filter,region:this.regionFilter,archetype:this.typeFilter,origin:this.originFilter,year});
@@ -83,7 +87,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       ...base, year, isGM: game.user.isGM,
       dashboardView: this.view === "dashboard",
       showAllCharacters: this.showAllCharacters,
-      party: this.view === "dashboard" ? partyDashboard(actors, factions, ledger, this.showAllCharacters) : null,
+      party: this.view === "dashboard" ? partyDashboard(actors, factions, ledger, this.showAllCharacters, usage) : null,
       selectedFaction: selected ? {
         ...selected,
         originLabel: ORIGIN_LABELS[selected.origin],
@@ -111,7 +115,8 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       rankStep: ranks.index,
       nextThreshold: ranks.next,
       ruleProfile: selected ? factionRules(selected, points) : null,
-      benefits: selected ? rewardsFor(selected, points) : [],
+      benefits: selected ? rewardsFor(selected, points).map(p=>decorateBenefit(p,usage,actor?.id,selected.id)) : [],
+      usageHistory: (usage?.history??[]).slice(-20).reverse().map(e=>({...e,when:new Date(e.when).toLocaleString("de-DE"),actionLabel:({use:"Verbraucht",restore:"Korrigiert",reset:"Abenteuer-Reset"})[e.action]})),
       history: recent,
       query: this.search,
       onlyActive: this.filter === "active",
@@ -177,6 +182,43 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     this.page = 0;
     this.view = "manager";
     await this.render();
+  }
+
+  static async _changeBenefitUsage(_event,target) {
+    if(!game.user.isGM || this.usageBusy)return;
+    this.usageBusy=true;
+    try {
+      const {actorId,factionId,perkId,usageAction:action}=target.dataset;
+      const actor=characters().find(a=>a.id===actorId), faction=allFactions().find(f=>f.id===factionId);
+      if(!actor||!faction)throw new Error('Charakter oder Fraktion nicht gefunden.');
+      const points=readSetting('ledger')[`${actorId}::${factionId}`]||0;
+      const perk=rewardsFor(faction,points).find(p=>p.id===perkId);
+      const next=changeUsage(readSetting('benefitUsage'),{actorId,factionId,perk,action,when:new Date().toISOString(),gm:game.user.name,actorName:actor.name,factionName:faction.name});
+      await writeSetting('benefitUsage',next);
+      ui.notifications.info(action==='use'?'Nutzung vermerkt.':'Eine Nutzung zurückgenommen.');
+      await this.render();
+    } catch(e){ui.notifications.error(`Renown: ${e.message}`);} finally{this.usageBusy=false;}
+  }
+
+  static async _resetAdventureUses(_event,target) {
+    if(!game.user.isGM||this.usageBusy)return;
+    this.usageBusy=true;
+    try {
+      const actorId=target.dataset.actorId;
+      const roster=characters().filter(a=>actorId?a.id===actorId:(this.showAllCharacters||a.hasPlayerOwner));
+      if(!roster.length)return ui.notifications.warn('Keine Charaktere ausgewählt.');
+      const ok=await foundry.applications.api.DialogV2.confirm({window:{title:'Neues Abenteuer'},content:`<p>Abenteuer-Kontingente für ${roster.length} Charakter(e) zurücksetzen? Einmalige und manuell verwaltete Vorteile bleiben unverändert.</p>`,rejectClose:false});
+      if(!ok)return;
+      const factions=new Map(allFactions().map(f=>[f.id,f]));
+      const names=new Map(roster.map(a=>[a.id,a.name]));
+      const result=resetAdventure(readSetting('benefitUsage'),roster.map(a=>a.id),(a,f,p)=>{
+        const faction=factions.get(f);if(!faction)return null;
+        const perk=rewardsFor(faction,0).find(x=>x.id===p);return perk?{...perk,actorName:names.get(a),factionName:faction.name}:null;
+      },{when:new Date().toISOString(),gm:game.user.name});
+      if(result.count)await writeSetting('benefitUsage',result.state);
+      ui.notifications.info(`${result.count} Abenteuer-Kontingente zurückgesetzt.`);
+      await this.render();
+    }catch(e){ui.notifications.error(`Renown: ${e.message}`);}finally{this.usageBusy=false;}
   }
 
   static async _changePage(_event,target) {
@@ -273,7 +315,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
   static _exportData() {
     if (!game.user.isGM) return;
     const payload = {
-      schemaVersion:2, campaignYear: readSetting("campaignYear"),
+      schemaVersion:3, benefitUsage:readSetting("benefitUsage"), campaignYear: readSetting("campaignYear"),
       exported:new Date().toISOString(),
       customFactions:readSetting("customFactions"),
       factionOverrides:readSetting("factionOverrides"),
@@ -300,6 +342,7 @@ Hooks.once("init", () => {
   game.settings.register(ID,"customFactions", {scope:"world",config:false,type:Array,default:[],onChange:()=>{(app?.rendered && app.render());refreshSheets();}});
   game.settings.register(ID,"factionOverrides", {scope:"world",config:false,type:Object,default:{},onChange:()=>{(app?.rendered && app.render());refreshSheets();}});
   game.settings.register(ID,"ledger", {scope:"world",config:false,type:Object,default:{},onChange:()=>{(app?.rendered && app.render());refreshSheets();}});
+  game.settings.register(ID,"benefitUsage", {scope:"world",config:false,type:Object,default:{uses:{},history:[]},onChange:()=>(app?.rendered && app.render())});
   game.settings.register(ID,"history", {scope:"world",config:false,type:Array,default:[],onChange:()=>(app?.rendered && app.render())});
 });
 
