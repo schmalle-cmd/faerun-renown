@@ -31,8 +31,10 @@ jobs:
           node tests/test_cleanup_batch.mjs
           node tests/test_metadata.mjs
           node tests/test_geography.mjs
+          node tests/test_institution_continuity.mjs
           python3 tests/test_history_review.py
           python3 tests/test_catalog_metadata.py
+          python3 tests/test_institution_continuity.py
       - name: Package release
         shell: bash
         run: |

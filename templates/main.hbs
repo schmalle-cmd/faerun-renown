@@ -82,7 +82,7 @@
   <div class="frn-three-col">
     <aside class="frn-panel frn-factions">
       <div class="frn-panel-head"><h2>Fraktionen</h2><span class="frn-count">{{resultCount}} Treffer</span></div>
-      <p class="frn-muted">{{year}} DR: {{historicalSummary.active}} aktiv · {{historicalSummary.historical}} historisch · {{historicalSummary.future}} zukünftig · {{historicalSummary.unverified}} ungeprüft. {{historicalSummary.evidence}} mit Quellenbeleg. {{historicalSummary.assumed}} aktiv per Adelsannahme (*); {{historicalSummary.inferred}} mit abgeleiteten Metadaten.</p>
+      <p class="frn-muted">{{year}} DR: {{historicalSummary.active}} aktiv · {{historicalSummary.historical}} historisch · {{historicalSummary.future}} zukünftig · {{historicalSummary.unverified}} ungeprüft. {{historicalSummary.evidence}} mit Quellenbeleg. {{historicalSummary.assumed}} aktiv per Fortbestandsannahme (*); {{historicalSummary.inferred}} mit abgeleiteten Metadaten.</p>
       <input data-role="search" type="search" value="{{query}}" placeholder="Name, Region, Typ …" aria-label="Fraktionen suchen" />
       <select data-role="filter" aria-label="Filter für das Jahr {{year}} DR">
         {{#each statusOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}

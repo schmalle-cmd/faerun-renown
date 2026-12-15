@@ -10,3 +10,6 @@ catalog-metadata-*.csv
 data/history-inferred.json.bak
 
 catalog-metadata-cache-v2.json
+
+institution-review-cache.json
+catalog-institutions-*.csv

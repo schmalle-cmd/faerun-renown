@@ -47,3 +47,16 @@ Separate, nachvollziehbare Metadaten-Inferenz und Adels-Fortbestandsannahme für
 ## v0.6.6 – Geographic Hierarchy
 
 Initial geography graph (281 nodes), 2,284 faction-specific category hint records from the supplied CSV reports. Derived region labels and ancestor filters, no rewrite of raw region fields or historical overlays. Multiple parents permitted; conflicting candidates remain visible without silently assigning a new location. Local edits and custom factions are not refined automatically. See README for examples, references and limitations.
+
+## 0.6.7 – Institutioneller Fortbestand
+
+- Separate, nicht als Kanonbeleg deklarierte Annahmen für Church of Auril, Church of Bane und Tarmalune Trade House.
+- 575 Kandidaten für die gezielte erneute Prüfung im Offline-Lauf ermittelt; keine automatische Freigabe aus bloßer Typzuordnung.
+- Aktiv* und historische Statistik umfassen Adels- und institutionelle Annahmen; keine Änderung der bisherigen IDs oder Welt-Daten.
+- Alle 15 JS-Testskripte und 9 Python-Unit-Tests bestanden. Live-Test und Wiki-Abfrage noch offen.
+
+## 0.6.8 – Institutionelle Katalogbereinigung
+
+- 53 zusätzliche Institutionen in `data/history-institutions.json`, insgesamt 56.
+- 522 Kandidaten bleiben zur Einzelprüfung offen; keine automatischen historischen Ausschlüsse.
+- Vollständige 0.6.7-Funktionalität im kumulativen Patch enthalten. Die importierte Datei `data/wiki-organizations.json` bleibt unangetastet.

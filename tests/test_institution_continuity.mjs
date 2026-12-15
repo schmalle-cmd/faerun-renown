@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {applyInstitutionContinuity,applyInferredMetadata,applyHistoricalEvidence,historicalSummary} from '../src/history-catalog.mjs';
+import {yearStatus,mergeCatalog,normaliseFaction,filterCatalog} from '../src/core.mjs';
+import {applyOverrides} from '../src/editor-data.mjs';
+const b={id:'wiki-x',name:'X',status1492:'unverified',origin:'wiki-import',archetype:'general'};
+const inf={'wiki-x':{name:'X',kind:'church',sourceUrl:'https://forgottenrealms.fandom.com/wiki/X',basis:'Test identity'}};
+const a=applyInstitutionContinuity([b],inf)[0];assert.equal(a.archetype,'faith');assert.equal(a.status1492,'unverified');assert.equal(yearStatus(a,1492),'active');assert.equal(yearStatus(a,1493),'unverified');assert.equal(historicalSummary([a],1492,yearStatus).assumed,1);
+assert.equal(filterCatalog([a],{status:'active',year:1492}).length,1);
+for(const x of [{...b,origin:'custom'},{...b,archetype:'noble'},{...b,endDR:1400},{...b,startDR:1500},{...b,status1492:'historical'},{...b,name:'Other'}])assert.deepEqual(applyInstitutionContinuity([x],inf)[0],x);
+assert.deepEqual(applyInstitutionContinuity([b],inf,{'wiki-x':{}})[0],b);
+assert.deepEqual(applyInstitutionContinuity([b],inf,{}, {'wiki-x':{}})[0],b);
+assert.equal(yearStatus(applyOverrides([a],{'wiki-x':{status1492:'unverified'}},normaliseFaction)[0],1492),'unverified');
+const load=async file=>JSON.parse(await readFile(new URL('../data/'+file,import.meta.url)));
+const [seed,wiki,metadata,curated,reviewed,institutions]=await Promise.all(['seed-factions.json','wiki-organizations.json','history-inferred.json','history-evidence.json','history-reviewed.json','history-institutions.json'].map(load));
+const old=applyInferredMetadata([...seed,...wiki],metadata,curated,reviewed), now=applyInstitutionContinuity(old,institutions,curated,reviewed);
+assert.deepEqual(old.map(x=>x.id),now.map(x=>x.id));
+const before=mergeCatalog(applyHistoricalEvidence(old,curated,reviewed),[],[]),after=mergeCatalog(applyHistoricalEvidence(now,curated,reviewed),[],[]);
+for(const f of after)if(!Object.hasOwn(institutions,f.id))assert.deepEqual(f,before.find(x=>x.id===f.id));
+console.log('PASS institutional continuity', before.length, historicalSummary(before,1492,yearStatus), historicalSummary(after,1492,yearStatus));
+assert.equal(Object.keys(institutions).length,56);
+assert.equal(Object.values(institutions).filter(x=>x.kind==='church').length,43);
+assert.equal(Object.values(institutions).filter(x=>x.kind==='guild').length,3);
+assert.equal(Object.values(institutions).filter(x=>x.kind==='merchant').length,10);
+assert.ok(!Object.values(institutions).some(x=>['Church of Mystryl','Church of Ibrandul','Church of Eshowdow'].includes(x.name)));
+for(const f of now.filter(f=>Object.hasOwn(institutions,f.id))){assert.equal(f.metadataInference?.institutionContinuity,institutions[f.id].kind);assert.equal(yearStatus(f,1492),'active');}

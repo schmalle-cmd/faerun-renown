@@ -1,0 +1,338 @@
+{
+  "faction-church-of-auril": {
+    "name": "Church of Auril",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Auril",
+    "basis": "Als eigenständige Kirche beschrieben; im bisherigen Bericht nur unklare Datums- und Regionsangaben."
+  },
+  "faction-church-of-bane": {
+    "name": "Church of Bane",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Bane",
+    "basis": "Kirchliche Organisation; nach Banes Rückkehr 1372 ist ihre Zentrale in Mulmaster für 1479 belegt (siehe Wiki-Artikel Bane)."
+  },
+  "wiki-104dafe78c6f45": {
+    "name": "Tarmalune Trade House",
+    "kind": "merchant",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tarmalune_Trade_House",
+    "basis": "Handelskonsortium mit Bezug zu Neverwinter; letzter Datumshinweis 1479 DR. Keine Endhinweise im Prüfbericht."
+  },
+  "faction-church-of-azuth": {
+    "name": "Church of Azuth",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Azuth",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-beshaba": {
+    "name": "Church of Beshaba",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Beshaba",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-bhaal": {
+    "name": "Church of Bhaal",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Bhaal",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-chauntea": {
+    "name": "Church of Chauntea",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Chauntea",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-helm": {
+    "name": "Church of Helm",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Helm",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-ilmater": {
+    "name": "Church of Ilmater",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Ilmater",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-lliira": {
+    "name": "Church of Lliira",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Lliira",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-loviatar": {
+    "name": "Church of Loviatar",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Loviatar",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-milil": {
+    "name": "Church of Milil",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Milil",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-sune": {
+    "name": "Church of Sune",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Sune",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-talona": {
+    "name": "Church of Talona",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Talona",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-talos": {
+    "name": "Church of Talos",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Talos",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-tempus": {
+    "name": "Church of Tempus",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Tempus",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-tymora": {
+    "name": "Church of Tymora",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Tymora",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-tyr": {
+    "name": "Church of Tyr",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Tyr",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-umberlee": {
+    "name": "Church of Umberlee",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Umberlee",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-waukeen": {
+    "name": "Church of Waukeen",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Waukeen",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "faction-church-of-lolth": {
+    "name": "Church of Lolth",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Lolth",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-2bf712fce610dc": {
+    "name": "Blue Star Trading Company",
+    "kind": "merchant",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blue_Star_Trading_Company",
+    "basis": "Institutioneller Handelsname und Wiki-Kategorie Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-2ff43c70ed5811": {
+    "name": "Church of Akadi",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Akadi",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-496b4a2fb08272": {
+    "name": "Church of Bahgtru",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Bahgtru",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-b8c605ec98935a": {
+    "name": "Church of Deep Duerra",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Deep_Duerra",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-1c297dc2ffd951": {
+    "name": "Church of Dugmaren Brightmantle",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Dugmaren_Brightmantle",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-6f765e4be748c0": {
+    "name": "Church of Finder Wyvernspur",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Finder_Wyvernspur",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-38b79a835f5692": {
+    "name": "Church of Garagos",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Garagos",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-3c76cacc402856": {
+    "name": "Church of Haela Brightaxe",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Haela_Brightaxe",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-ceeedf71322586": {
+    "name": "Church of Hoar",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Hoar",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-230535ec0f7ffe": {
+    "name": "Church of Ilneval",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Ilneval",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-bd71258e6c8e0a": {
+    "name": "Church of Labelas Enoreth",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Labelas_Enoreth",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-96f706ec2ae018": {
+    "name": "Church of Lurue",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Lurue",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-cfd0f3adf30fa4": {
+    "name": "Church of Nobanion",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Nobanion",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-d3ebe822b0c5b3": {
+    "name": "Church of Savras",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Savras",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-e878ff30465381": {
+    "name": "Church of Sebek",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Sebek",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-4fcc7f3d982282": {
+    "name": "Church of Sharess",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Sharess",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-89506e090719a7": {
+    "name": "Church of Shaundakul",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Shaundakul",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-313b8aed8a94cb": {
+    "name": "Church of Shiallia",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Shiallia",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-418d28ed4800a0": {
+    "name": "Church of Siamorphe",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Siamorphe",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-789a3bb62521c4": {
+    "name": "Church of Sseth",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Sseth",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-a96ad4e02c75df": {
+    "name": "Church of the Red Knight",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_the_Red_Knight",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-6f2e89b09572e2": {
+    "name": "Church of Ubtao",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Ubtao",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-f695045446ba15": {
+    "name": "Church of Valkur",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Valkur",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-86b0eddb35966a": {
+    "name": "Church of Velsharoon",
+    "kind": "church",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Velsharoon",
+    "basis": "Kirchenname und Wiki-Kategorie Kirche/Religionsorganisation; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-35087df70e7b36": {
+    "name": "Goldeye Trading Company",
+    "kind": "merchant",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Goldeye_Trading_Company",
+    "basis": "Institutioneller Handelsname und Wiki-Kategorie Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-562af01ee1bbf3": {
+    "name": "Guild of Foreign Trade",
+    "kind": "guild",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guild_of_Foreign_Trade",
+    "basis": "Gildenname und Wiki-Kategorien Guilds und Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-f01e612c5531f3": {
+    "name": "Highmoon Trading Coster",
+    "kind": "merchant",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Highmoon_Trading_Coster",
+    "basis": "Institutioneller Handelsname und Wiki-Kategorie Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-81ff60a322a8a2": {
+    "name": "Merchants Guild (Arrabar)",
+    "kind": "guild",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Merchants_Guild_(Arrabar)",
+    "basis": "Gildenname und Wiki-Kategorien Guilds und Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-cdc4d298b068cd": {
+    "name": "Merchants' Guild",
+    "kind": "guild",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Merchants'_Guild",
+    "basis": "Gildenname und Wiki-Kategorien Guilds und Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-a46a0241c9013a": {
+    "name": "Seven Suns Trading Coster",
+    "kind": "merchant",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seven_Suns_Trading_Coster",
+    "basis": "Institutioneller Handelsname und Wiki-Kategorie Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-e2bf49226a2494": {
+    "name": "Shield Trading Company",
+    "kind": "merchant",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shield_Trading_Company",
+    "basis": "Institutioneller Handelsname und Wiki-Kategorie Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-4d358a7c21f970": {
+    "name": "South Sea Trading Company",
+    "kind": "merchant",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/South_Sea_Trading_Company",
+    "basis": "Institutioneller Handelsname und Wiki-Kategorie Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-c82e03e466bd10": {
+    "name": "Thousandheads Trading Coster",
+    "kind": "merchant",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thousandheads_Trading_Coster",
+    "basis": "Institutioneller Handelsname und Wiki-Kategorie Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-912b89d17df60d": {
+    "name": "Trueshield Trading Priakos",
+    "kind": "merchant",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Trueshield_Trading_Priakos",
+    "basis": "Institutioneller Handelsname und Wiki-Kategorie Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  },
+  "wiki-ec4306e0bf7499": {
+    "name": "Windriders Trading Coster",
+    "kind": "merchant",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Windriders_Trading_Coster",
+    "basis": "Institutioneller Handelsname und Wiki-Kategorie Merchant organizations; im Institutionsscan keine blockierenden Warnhinweise."
+  }
+}

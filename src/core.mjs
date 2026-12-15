@@ -104,7 +104,7 @@ export function yearStatus(f, year = 1492) {
   if (Number.isFinite(end) && end !== null && end < year) return "historical";
   if (year === 1492 && f.status1492 === "historical") return "historical";
   if (year === 1492 && f.status1492 === "active") return "active";
-  if (year === 1492 && !f.edited && (f.status1492??"unverified") === "unverified" && f.metadataInference?.nobleContinuity === true) return "active";
+  if (year === 1492 && !f.edited && (f.status1492??"unverified") === "unverified" && (f.metadataInference?.nobleContinuity === true || Boolean(f.metadataInference?.institutionContinuity))) return "active";
   return "unverified";
 }
 

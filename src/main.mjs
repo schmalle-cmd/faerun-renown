@@ -1,5 +1,5 @@
 import {createGeography, geographySummary} from "./geography.mjs";
-import {applyHistoricalEvidence,historicalSummary,applyInferredMetadata,assumedContinuity} from "./history-catalog.mjs";
+import {applyHistoricalEvidence,historicalSummary,applyInferredMetadata,assumedContinuity,applyInstitutionContinuity} from "./history-catalog.mjs";
 import { QuestApp } from "./quest-app.mjs";
 import { BackupApp } from "./backup-app.mjs";
 import { BACKUP_KEYS, makeBackup } from "./backup.mjs";
@@ -18,9 +18,10 @@ let wikiFactions = [];
 let historicalEvidence = {};
 let reviewedEvidence = {};
 let inferredMetadata = {};
+let institutionContinuity = {};
 let geography = createGeography();
 let geographyHints = {};
-const enriched = records => applyHistoricalEvidence(applyInferredMetadata(records,inferredMetadata,historicalEvidence,reviewedEvidence),historicalEvidence,reviewedEvidence);
+const enriched = records => applyHistoricalEvidence(applyInstitutionContinuity(applyInferredMetadata(records,inferredMetadata,historicalEvidence,reviewedEvidence),institutionContinuity,historicalEvidence,reviewedEvidence),historicalEvidence,reviewedEvidence);
 const baseCatalog = () => mergeCatalog(enriched(builtInFactions),enriched(wikiFactions),[]);
 let app;
 let editor;
@@ -121,7 +122,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
         originLabel: ORIGIN_LABELS[selected.origin],
         typeLabel: ARCHETYPE_LABELS[selected.archetype],
         isActive: yearStatus(selected, year) === "active",
-        statusLabel: assumedContinuity(selected,year,yearStatus)?"Aktiv (Adel: Annahme)":({active:"Aktiv (1492 / Setzung)", unverified:"Für Kampagnenjahr ungeprüft", historical:"Historisch", future:"Noch nicht gegründet"})[yearStatus(selected, year)]
+        statusLabel: assumedContinuity(selected,year,yearStatus)?"Aktiv (Fortbestandsannahme)":({active:"Aktiv (1492 / Setzung)", unverified:"Für Kampagnenjahr ungeprüft", historical:"Historisch", future:"Noch nicht gegründet"})[yearStatus(selected, year)]
       } : null,
       factions: paging.items.map(f => ({
         ...f, selected: f.id === selected?.id,
@@ -477,7 +478,7 @@ Hooks.once("ready", async () => {
     if (!seedResp.ok || !wikiResp.ok) throw new Error("Katalog-Datei konnte nicht geladen werden.");
     builtInFactions = await seedResp.json();
     wikiFactions = await wikiResp.json();
-    for (const [file,set] of [["history-evidence.json",v=>historicalEvidence=v],["history-reviewed.json",v=>reviewedEvidence=v],["history-inferred.json",v=>inferredMetadata=v],["geography.json",v=>geography=createGeography(v)],["geography-hints.json",v=>geographyHints=v]]) {
+    for (const [file,set] of [["history-evidence.json",v=>historicalEvidence=v],["history-reviewed.json",v=>reviewedEvidence=v],["history-inferred.json",v=>inferredMetadata=v],["history-institutions.json",v=>institutionContinuity=v],["geography.json",v=>geography=createGeography(v)],["geography-hints.json",v=>geographyHints=v]]) {
       try {const response=await fetch(`${ASSET}/data/${file}`);if(response.ok)set(await response.json());}
       catch(error){console.warn(`Faerûn Renown: ${file} nicht geladen`,error);}
     }

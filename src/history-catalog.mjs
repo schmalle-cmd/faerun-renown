@@ -31,4 +31,18 @@ export function applyInferredMetadata(records, inferred={}, curated={}, reviewed
     return {...f,...patch,metadataInference:{nobleContinuity,url:e.sourceUrl, note:nobleContinuity?'Kampagnenannahme: identifiziertes Adelshaus ohne erkannte Gegenhinweise; Fortbestand nicht historisch bestätigt.':'Region oder Typ aus Wiki-Kategorien abgeleitet; historischer Status unverändert.'}};
   });
 }
-export function assumedContinuity(f,year,statusFn){return year===1492&&!f.edited&&f.metadataInference?.nobleContinuity===true&&statusFn(f,year)==='active';}
+export function assumedContinuity(f,year,statusFn){return year===1492&&!f.edited&&(f.metadataInference?.nobleContinuity===true||Boolean(f.metadataInference?.institutionContinuity))&&statusFn(f,year)==='active';}
+
+// Separate overlay: cannot be erased by rebuilding the older metadata overlay.
+export function applyInstitutionContinuity(records, institutions={}, curated={}, reviewed={}) {
+  const types={church:'faith', guild:'trade', merchant:'trade'};
+  const labels={church:'Kirche',guild:'Handwerks-/Handelsgilde',merchant:'Handelsorganisation'};
+  return records.map(f=>{
+    if(Object.hasOwn(curated??{},f.id)||Object.hasOwn(reviewed??{},f.id)||f.origin==='custom'||f.edited||f.historyEvidence||f.metadataInference?.nobleContinuity) return f;
+    const e=Object.hasOwn(institutions??{},f.id)?institutions[f.id]:null;
+    if(!e||e.name!==f.name||!Object.hasOwn(types,e.kind)||!/^https:\/\/forgottenrealms\.fandom\.com\/wiki\//.test(e.sourceUrl??'')||typeof e.basis!=='string'||!e.basis.trim())return f;
+    if((f.status1492??'unverified')!=='unverified'||f.endDR!=null||(f.startDR!=null&&f.startDR>1492))return f;
+    if(f.archetype&&f.archetype!=='general'&&f.archetype!==types[e.kind])return f;
+    return {...f,archetype:types[e.kind],metadataInference:{...f.metadataInference,institutionContinuity:e.kind,url:e.sourceUrl,note:`Kampagnenannahme: ${labels[e.kind]} ohne bestätigten Untergang. ${e.basis.slice(0,350)} Kein historischer Nachweis für 1492 DR.`}};
+  });
+}
