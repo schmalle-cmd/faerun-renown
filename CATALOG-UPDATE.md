@@ -1,0 +1,26 @@
+# Faerûn Renown v0.2.1 – Faction Database
+
+Erster Katalog-Ausbau (Version 0.2.1, weil der Tag v0.2.0 bereits in der Release-Historie verwendet wurde).
+
+- 182 kuratierte Einträge: 23 unveränderte IDs aus dem Starterkatalog und 159 neue Einträge.
+- 63 als aktiv für die Kampagne gesetzt; 118 ungeprüft; 1 historisch. Keine vollständige historische Prüfung.
+- Neue Filter nach Region, Typ, Herkunft und zeitlichem Status, kombinierbar mit der Suche. 100 Treffer pro Seite, alle Seiten erreichbar.
+- Originale englische Bezeichnungen der bisherigen übersetzten Fraktionen sind als Suchalias hinterlegt.
+- Bestehende World-Settings, Rangschwellen, GM-Dashboard und Character Sheet Integration bleiben unverändert. Neu vergebene Renown-Werte verwenden die bestehenden Schlüssel.
+- Alle Rangprivilegien sind nach wie vor Homebrew-Vorschläge, nicht offizielle Fraktionsregeln. Die Typzuordnung dient der Kampagnenverwaltung und ist teilweise vorläufig.
+
+## Update
+
+ZIP im Wurzelverzeichnis des bestehenden Git-Repositories entpacken; die enthaltenen Dateien ersetzen die entsprechenden Dateien aus v0.1.3. Das Archiv enthält **keine** leere `data/wiki-organizations.json`, damit bereits lokal importierte Daten nicht überschrieben werden.
+
+## Optionaler Import weiterer Wiki-Titel
+
+`python3 tools/import_forgotten_realms_wiki.py --out data/wiki-organizations.json`
+
+Dieser lokale Import ist optional. Er ruft öffentlich zugängliche Kategorien über die MediaWiki-API ab. Neue Einträge sind ungeprüft, Typ allgemein, Region unbekannt; es wird kein Artikeltext übernommen. Der Import überspringt bereits bekannte Titel (einschließlich Suchaliasen) und behält vorherige Datensätze/IDs. Abweichende Schreibweisen und semantische Dubletten können trotzdem verbleiben. Bei einem Fehler wird die bisherige Datei nicht überschrieben. API-Verfügbarkeit nicht live getestet. Ein großer Wiki-Import ist kein vollständig kuratierter Katalog für 1492 DR.
+
+## Tests
+
+`node tests/test_core.mjs`, `node tests/test_sheet.mjs`, `node tests/test_catalog.mjs`, `node tests/test_foundry_mock.mjs`.
+
+Quellen sind pro Eintrag in der Datenbank verlinkt. Neue Einträge enthalten Organisationsnamen, Quelllinks und eigene kurze Statusvermerke, keine Wiki-Artikeltexte oder Bilder. Die 1492-Einstufung der Waterdeep-Gilden basiert auf der Gildenliste in Dragon Heist. Die Einstufung der Durthan beruht auf dem Wiki-Eintrag, laut dem die Organisation 1479 DR nicht mehr bestand. Andere neue Organisationen sind ausdrücklich ungeprüft.

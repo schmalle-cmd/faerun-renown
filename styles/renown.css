@@ -108,3 +108,9 @@
 .frn-window .frn-party-benefit > div {flex:1;min-width:0;}
 .frn-window .frn-party-benefit small {display:block;color:#e1c88e;font-size:10px;margin:3px 0;}
 .frn-window .frn-party-benefit p {color:#ced7d6;font-size:11px;line-height:1.45;margin:3px 0 0;}
+
+.frn-window .frn-catalog-filters {display:grid;grid-template-columns:1fr;gap:4px;flex-shrink:0;}
+.frn-window .frn-catalog-filters label {display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center;gap:4px;font-size:11px;}
+.frn-window .frn-catalog-filters select {width:100%;min-width:0;}
+.frn-window .frn-pagination {display:flex;align-items:center;justify-content:space-between;gap:6px;flex-shrink:0;font-size:11px;}
+.frn-window .frn-pagination button {width:32px;min-width:32px;}

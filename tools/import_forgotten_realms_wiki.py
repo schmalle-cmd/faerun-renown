@@ -12,6 +12,7 @@ import json
 from pathlib import Path
 import sys
 import time
+import unicodedata
 from urllib.parse import urlencode, quote
 from urllib.request import Request, urlopen
 
@@ -85,10 +86,33 @@ def gather_titles(root: str, depth_limit: int, category_limit: int, interval: fl
     return pages, categories_seen
 
 
+def name_key(title: str) -> str:
+    title = unicodedata.normalize('NFKD', title.casefold())
+    return ''.join(c for c in title if c.isalnum())
+
+
+def merge_import(pages, curated, previous):
+    """Keep every previous ID, even if a later curated entry is similar.
+    Only skip new duplicate titles; never delete existing ledger references."""
+    known = {name_key(n) for f in [*curated, *previous]
+             for n in [f.get('name', ''), *f.get('aliases', [])] if n}
+    records = list(previous)
+    skipped = 0
+    for title in sorted(pages, key=str.casefold):
+        key = name_key(title)
+        if key in known:
+            skipped += 1
+            continue
+        records.append(make_record(title))
+        known.add(key)
+    return records, skipped
+
+
 def main():
     p = argparse.ArgumentParser(description='Faerûn Wiki-Kategorietitel importieren (kein kanonischer 1492-Abgleich)')
     p.add_argument('--out', default='data/wiki-organizations.json')
     p.add_argument('--root', default=ROOT)
+    p.add_argument('--seed', default='data/seed-factions.json', help='Kuratierter Katalog für den Dublettenabgleich')
     p.add_argument('--max-depth', type=int, default=8)
     p.add_argument('--max-categories', type=int, default=500)
     p.add_argument('--delay', type=float, default=0.8)
@@ -105,14 +129,22 @@ def main():
             p.error(f'Wiki-Abfrage fehlgeschlagen: {exc}. Prüfe Internet/Website; es wird nichts überschrieben.')
     if not pages:
         p.error('Keine Einträge gefunden; die bestehende Datei bleibt erhalten.')
-    records = [make_record(x) for x in sorted(pages, key=str.casefold)]
     target = Path(args.out)
+    try:
+        curated = json.loads(Path(args.seed).read_text(encoding='utf-8'))
+        previous = json.loads(target.read_text(encoding='utf-8')) if target.exists() else []
+        if not isinstance(curated, list) or not isinstance(previous, list):
+            raise ValueError('Katalog muss eine JSON-Liste sein')
+        records, skipped = merge_import(pages, curated, previous)
+    except Exception as exc:
+        p.error(f'Dublettenabgleich fehlgeschlagen: {exc}; bestehende Datei bleibt erhalten.')
+    print(f'{skipped} bereits bekannte Titel übersprungen; {len(records)-len(previous)} neue Einträge.')
     target.parent.mkdir(parents=True, exist_ok=True)
     temp = target.with_suffix('.json.tmp')
     temp.write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     temp.replace(target)
     print(f'{len(records)} Organisationsnamen aus {len(categories)} Kategorien in {target} geschrieben.')
-    print('Alle Einträge sind UNGEPRÜFT für 1492 DR. Keine Artikeltexte oder Bilder importiert.')
+    print('Neue Einträge sind UNGEPRÜFT für 1492 DR. Keine Artikeltexte oder Bilder importiert.')
 
 if __name__ == '__main__':
     main()

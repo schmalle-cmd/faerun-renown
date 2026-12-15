@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — Prototyp 0.1.0
+# Faerûn Renown · 1492 DR — Prototyp 0.2.1
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -27,11 +27,11 @@ Nach Installation in der Testwelt aktivieren. Zugriff auf das Foundry-Setup ist 
 
 5. In der Oberfläche eine Fraktion und einen Charakter wählen, Renown ändern (z. B. `+2` mit Begründung). Der Stand und ein Änderungsprotokoll werden als World-Settings gespeichert.
 
-**Keine externe API oder Konten benötigt.** Der kleine Startkatalog enthält 23 Beispielorganisationen und Kampagneneinträge. Weitere lassen sich im UI hinzufügen.
+**Keine externe API oder Konten benötigt.** Der erweiterte Startkatalog enthält 182 Organisationen und Kampagneneinträge. Siehe CATALOG-UPDATE.md für Details. Weitere lassen sich im UI hinzufügen.
 
 ## Ganzen Wiki-Katalog importieren
 
-Die Kategorie [Organizations in Faerûn](https://forgottenrealms.fandom.com/wiki/Category:Organizations_in_Faer%C3%BBn) enthält zahlreiche Organisationsseiten und Unterkategorien. Die aktuelle ZIP **enthält noch keinen vollständigen Abruf** – die automatisch importierte Datendatei `data/wiki-organizations.json` startet leer.
+Die Kategorie [Organizations in Faerûn](https://forgottenrealms.fandom.com/wiki/Category:Organizations_in_Faer%C3%BBn) enthält zahlreiche Organisationsseiten und Unterkategorien. Das Modul **enthält noch keinen vollständigen Wiki-Abruf**. Die Datei `data/wiki-organizations.json` kann optional lokal erweitert werden.
 
 Das mitgelieferte Skript lädt auf **deinem eigenen Rechner mit Internetzugang** öffentlich zugängliche **Seitentitel und Links**, auch rekursiv aus Unterkategorien. Es kopiert bewusst **keine Wiki-Artikeltexte oder Bilder** und behauptet nicht, alle diese Gruppen seien 1492 DR aktiv.
 
@@ -84,10 +84,10 @@ python3 tools/import_forgotten_realms_wiki.py --titles-file /tmp/frn-titles.txt 
 
 ## Nächste Ausbaustufen
 
-- **0.2:** Kompletter Wiki-Titelimport und Datenreinigung, Statusprüfungen für 1492 DR, regionenspezifische Filter, Dublettenabgleich.
+- **0.2:** 182 kuratierte Einträge, kombinierte Filter, Pagination und optionaler Wiki-Titelimport; weitere Datenreinigung und Statusprüfungen für 1492 DR ausstehend.
 - **0.3:** Individuell editierbare Fraktionsränge und Belohnungen, mehrere Belohnungen pro Stufe, Voraussetzungen, Rang-vs.-Renown-Trennung.
 - **0.4:** Mehrfachvergabe an eine Gruppe, zurücknehmbare Einträge, Suche in Historie, Import/Restore.
-- **0.5:** Optional Actor-Sheet-Panel, Quest-Integrationen, Berechtigungsmodell für Spieler.
+- **0.5:** Quest-Integrationen, Berechtigungsmodell für Spieler. Actor-Sheet-Panel und Party Dashboard wurden bereits in 0.1.2/0.1.3 ergänzt.
 - **1.0:** Dokumentierte Fraktionsdaten und geprüfte Foundry-Kompatibilität für Veröffentlichung.
 
 ## Quellen und Lizenzvorbehalt

@@ -52,6 +52,12 @@
       <select data-role="filter" aria-label="Filter für das Jahr {{year}} DR">
         {{#each statusOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
       </select>
+      <div class="frn-catalog-filters">
+        <label>Region<select data-role="region-filter">{{#each regionOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <label>Typ<select data-role="type-filter">{{#each typeOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <label>Herkunft<select data-role="origin-filter">{{#each originOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+        <button type="button" class="frn-secondary" data-action="clearFilters">Filter zurücksetzen</button>
+      </div>
       <div class="frn-faction-list">
       {{#each factions}}
         <button type="button" class="frn-faction-button {{#if selected}}active{{/if}}" data-action="selectFaction" data-id="{{id}}">
@@ -63,16 +69,20 @@
         <div class="frn-empty">Keine passenden Fraktionen.</div>
       {{/each}}
       </div>
-      {{#if limited}}<p class="frn-hint">Nur die ersten 140 Treffer angezeigt. Mit der Suche weiter eingrenzen.</p>{{/if}}
+      <div class="frn-pagination">
+        <button type="button" class="frn-secondary" data-action="changePage" data-step="-1" {{#unless hasPrevious}}disabled{{/unless}} aria-label="Vorherige Seite"><i class="fa-solid fa-chevron-left"></i></button>
+        <span>Seite {{pageNumber}} / {{pageCount}}</span>
+        <button type="button" class="frn-secondary" data-action="changePage" data-step="1" {{#unless hasNext}}disabled{{/unless}} aria-label="Nächste Seite"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
     </aside>
     <main class="frn-panel frn-detail">
       {{#if selectedFaction}}
       <div class="frn-detail-head">
-        <div><div class="frn-kicker">{{selectedFaction.region}} · {{selectedFaction.archetype}}</div>
+        <div><div class="frn-kicker">{{selectedFaction.region}} · {{selectedFaction.typeLabel}}</div>
           <h2>{{selectedFaction.name}}</h2>
-          <span class="frn-chip">{{selectedFaction.statusLabel}}</span>
+          <span class="frn-chip">{{selectedFaction.statusLabel}}</span> <span class="frn-chip">{{selectedFaction.originLabel}}</span>
         </div>
-        {{#if selectedFaction.sourceUrl}}<button type="button" class="frn-secondary frn-small" data-action="openSource" data-url="{{selectedFaction.sourceUrl}}"><i class="fa-solid fa-arrow-up-right-from-square"></i> Wiki</button>{{/if}}
+        {{#if selectedFaction.sourceUrl}}<button type="button" class="frn-secondary frn-small" data-action="openSource" data-url="{{selectedFaction.sourceUrl}}"><i class="fa-solid fa-arrow-up-right-from-square"></i> Quelle</button>{{/if}}
       </div>
       <p class="frn-description">{{selectedFaction.note}}</p>
       <div class="frn-notice"><i class="fa-solid fa-circle-info"></i> Die Privilegien sind <strong>Homebrew-Vorschläge</strong>, keine offiziell belegten Fraktionsregeln. Freigaben liegen beim DM.</div>

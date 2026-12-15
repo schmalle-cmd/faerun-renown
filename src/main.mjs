@@ -1,6 +1,6 @@
 import { partyDashboard } from "./dashboard.mjs";
 import { registerSheetIntegration } from "./sheet.mjs";
-import { rankFor, yearStatus, rewardsFor, mergeCatalog, updateRenown, normaliseFaction, VALID_ARCHETYPES } from "./core.mjs";
+import { rankFor, yearStatus, rewardsFor, mergeCatalog, updateRenown, normaliseFaction, VALID_ARCHETYPES, filterCatalog, catalogPage, ARCHETYPE_LABELS, ORIGIN_LABELS } from "./core.mjs";
 
 const ID = "faerun-renown";
 const ASSET = `modules/${ID}`;
@@ -24,6 +24,8 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     position: { width: 1060, height: 710 },
     actions: {
       selectFaction: this._selectFaction,
+      changePage: this._changePage,
+      clearFilters: this._clearFilters,
       showDashboard: this._showDashboard,
       showManager: this._showManager,
       togglePartyScope: this._togglePartyScope,
@@ -44,6 +46,10 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     this.selectedActorId = "";
     this.search = "";
     this.filter = "any";
+    this.regionFilter = "any";
+    this.typeFilter = "any";
+    this.originFilter = "any";
+    this.page = 0;
   }
 
   async _prepareContext(options) {
@@ -58,13 +64,10 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     const ledger = readSetting("ledger");
     const points = selected && actor ? Math.max(0, Number(ledger[`${actor.id}::${selected.id}`] || 0)) : 0;
     const ranks = rankFor(points);
-    const match = this.search.trim().toLocaleLowerCase("de");
-    const matches = factions.filter(f => {
-      const status = yearStatus(f, year);
-      if (this.filter !== "any" && status !== this.filter) return false;
-      if (!match) return true;
-      return `${f.name} ${f.region} ${f.archetype}`.toLocaleLowerCase("de").includes(match);
-    });
+    const matches = filterCatalog(factions,{query:this.search,status:this.filter,region:this.regionFilter,archetype:this.typeFilter,origin:this.originFilter,year});
+    const paging = catalogPage(matches,this.page);
+    this.page = paging.page;
+    const optionsFor = (values,current,labels={}) => [{value:"any",label:"Alle",selected:current==="any"},...values.map(value=>({value,label:labels[value] || value,selected:value===current}))];
     const recent = readSetting("history")
       .filter(e => e.actorId === actor?.id && e.factionId === selected?.id)
       .slice(-12).reverse().map(e => ({
@@ -78,16 +81,21 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       party: this.view === "dashboard" ? partyDashboard(actors, factions, ledger, this.showAllCharacters) : null,
       selectedFaction: selected ? {
         ...selected,
+        originLabel: ORIGIN_LABELS[selected.origin],
+        typeLabel: ARCHETYPE_LABELS[selected.archetype],
         isActive: yearStatus(selected, year) === "active",
         statusLabel: ({active:"Aktiv (Setzung)", unverified:"Für 1492 ungeprüft", historical:"Historisch", future:"Noch nicht gegründet"})[yearStatus(selected, year)]
       } : null,
-      factions: matches.slice(0, 140).map(f => ({
+      factions: paging.items.map(f => ({
         ...f, selected: f.id === selected?.id,
         status: yearStatus(f, year),
         statusLabel: ({active:"1492", unverified:"?", historical:"Historisch", future:"Zukunft"})[yearStatus(f, year)]
       })),
       resultCount: matches.length,
-      limited: matches.length > 140,
+      pageNumber: paging.page+1, pageCount:paging.count, hasPrevious:paging.hasPrevious, hasNext:paging.hasNext,
+      regionOptions:optionsFor([...new Set(factions.map(f=>f.region))].sort((a,b)=>a.localeCompare(b,"de")),this.regionFilter),
+      typeOptions:optionsFor(VALID_ARCHETYPES,this.typeFilter,ARCHETYPE_LABELS),
+      originOptions:optionsFor(Object.keys(ORIGIN_LABELS),this.originFilter,ORIGIN_LABELS),
       catalogCount: factions.length,
       importedCount: wikiFactions.length,
       actors: actors.map(a => ({ id:a.id, name:a.name, selected:a.id===actor?.id })),
@@ -117,14 +125,23 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     const root = this.element;
     root.querySelector('[data-role="search"]')?.addEventListener("input", event => {
       this.search = event.target.value;
-      // Small debounce prevents a full 140-row re-render for every keystroke.
+      this.page = 0;
+      // Small debounce prevents a full 100-row re-render for every keystroke.
       clearTimeout(this._searchTimer);
       this._searchTimer = setTimeout(() => this.render(), 180);
     });
     root.querySelector('[data-role="filter"]')?.addEventListener("change", event => {
       this.filter = event.target.value;
+      this.page = 0;
       this.render();
     });
+    for (const [role,key] of [["region-filter","regionFilter"],["type-filter","typeFilter"],["origin-filter","originFilter"]]) {
+      root.querySelector(`[data-role="${role}"]`)?.addEventListener("change", event => {
+        this[key] = event.target.value;
+        this.page = 0;
+        this.render();
+      });
+    }
     root.querySelector('[data-role="actor"]')?.addEventListener("change", event => {
       this.selectedActorId = event.target.value;
       this.render();
@@ -150,8 +167,21 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     this.selectedActorId = target.dataset.actorId;
     this.selectedFactionId = target.dataset.factionId;
     this.search = "";
-    this.filter = "any";
+    this.filter = this.regionFilter = this.typeFilter = this.originFilter = "any";
+    this.page = 0;
     this.view = "manager";
+    await this.render();
+  }
+
+  static async _changePage(_event,target) {
+    this.page += Number(target.dataset.step) || 0;
+    await this.render();
+  }
+
+  static async _clearFilters() {
+    this.search = "";
+    this.filter = this.regionFilter = this.typeFilter = this.originFilter = "any";
+    this.page = 0;
     await this.render();
   }
 
@@ -198,7 +228,8 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     await writeSetting("customFactions", [...custom, faction]);
     this.selectedFactionId = id;
     this.search = "";
-    this.filter = "any";
+    this.filter = this.regionFilter = this.typeFilter = this.originFilter = "any";
+    this.page = 0;
     ui.notifications.info(`Fraktion „${name}“ angelegt.`);
     await this.render();
   }

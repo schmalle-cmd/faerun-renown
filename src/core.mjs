@@ -115,6 +115,7 @@ export function normaliseFaction(f) {
   return {
     id,
     name,
+    aliases: Array.isArray(f.aliases) ? f.aliases.filter(a => typeof a === "string").map(a => a.trim().slice(0,150)).filter(Boolean).slice(0,20) : [],
     archetype: VALID_ARCHETYPES.includes(f.archetype) ? f.archetype : "general",
     region: String(f.region || "Unbekannt").slice(0, 100),
     status1492: ["active", "historical", "unverified"].includes(f.status1492) ? f.status1492 : "unverified",
@@ -145,4 +146,25 @@ export function updateRenown(ledger, actorId, factionId, delta) {
   const after = Math.max(0, Math.min(10000, before + delta));
   if (after === before) throw new Error("Dieser Wert würde sich nicht ändern.");
   return { next: {...ledger, [key]: after}, before, after, appliedDelta: after - before };
+}
+
+// Search and pagination are pure so the expanded catalog can be tested independently.
+export const ARCHETYPE_LABELS = {general:"Allgemein", intrigue:"Geheimnetzwerk", military:"Militär", magic:"Magie", nature:"Natur", faith:"Religion", trade:"Handel / Handwerk", criminal:"Kriminalität", noble:"Adel / Politik", scholarly:"Wissen / Forschung", mercenary:"Söldner", cult:"Kult"};
+export const ORIGIN_LABELS = {curated:"Kuratierter Katalog", "wiki-import":"Wiki-Import", custom:"Eigene Fraktion"};
+const searchKey = value => String(value ?? "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[’‘]/g,"'");
+export function filterCatalog(factions, {query="", status="any", region="any", archetype="any", origin="any", year=1492}={}) {
+  const terms = searchKey(query).trim().split(/\s+/).filter(Boolean);
+  return factions.filter(f => {
+    if (status !== "any" && yearStatus(f,year)!==status) return false;
+    if (region !== "any" && f.region!==region) return false;
+    if (archetype !== "any" && f.archetype!==archetype) return false;
+    if (origin !== "any" && f.origin!==origin) return false;
+    const hay = searchKey([f.name,...(f.aliases || []),f.region,f.archetype,ARCHETYPE_LABELS[f.archetype],f.note].join(" "));
+    return terms.every(term => hay.includes(term));
+  });
+}
+export function catalogPage(matches, requested=0, size=100) {
+  const count = Math.max(1,Math.ceil(matches.length/size));
+  const page = Math.min(count-1,Math.max(0,Math.trunc(Number(requested)||0)));
+  return {page,count,items:matches.slice(page*size,(page+1)*size),hasPrevious:page>0,hasNext:page+1<count};
 }

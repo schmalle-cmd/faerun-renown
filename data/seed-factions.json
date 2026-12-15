@@ -9,7 +9,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Harpers",
     "note": "Netzwerk von Agenten und Helfern. Status für 1492 DR als Kampagnensetzung.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Harpers"
+    ]
   },
   {
     "id": "lords-alliance",
@@ -21,7 +24,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lords'_Alliance",
     "note": "Bündnis bedeutender Städte und Herrschaften.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Lords' Alliance"
+    ]
   },
   {
     "id": "emerald-enclave",
@@ -33,7 +39,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Emerald_Enclave",
     "note": "Netzwerk zum Schutz des natürlichen Gleichgewichts.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Emerald Enclave"
+    ]
   },
   {
     "id": "order-gauntlet",
@@ -45,7 +54,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Gauntlet",
     "note": "Religiös geprägter Kampf gegen übernatürliches Böses.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Order of the Gauntlet"
+    ]
   },
   {
     "id": "zhentarim",
@@ -57,7 +69,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zhentarim",
     "note": "Handel, Einfluss und Schattennetzwerke; Beziehungen abhängig von der lokalen Zelle.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Zhentarim"
+    ]
   },
   {
     "id": "cult-dragon",
@@ -69,7 +84,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cult_of_the_Dragon",
     "note": "Drachenbezogene Kulte und verborgene Zellen.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Cult of the Dragon"
+    ]
   },
   {
     "id": "red-wizards",
@@ -81,7 +99,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Red_Wizards_of_Thay",
     "note": "Magierorganisation mit politischem Einfluss und konkurrierenden Interessen.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Red Wizards of Thay"
+    ]
   },
   {
     "id": "flaming-fist",
@@ -93,7 +114,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flaming_Fist",
     "note": "Militärische und sicherheitspolitische Organisation.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Flaming Fist"
+    ]
   },
   {
     "id": "purple-dragons",
@@ -105,7 +129,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Purple_Dragons",
     "note": "Militär Cormyrs.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Purple Dragons"
+    ]
   },
   {
     "id": "war-wizards",
@@ -117,7 +144,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/War_Wizards",
     "note": "Arkane Spezialisten im Dienst Cormyrs.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "War Wizards"
+    ]
   },
   {
     "id": "xanathar-guild",
@@ -129,7 +159,12 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Xanathar's_Guild",
     "note": "Kriminelles Netzwerk unter Waterdeep.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Xanathar's Guild",
+      "Xanathar's Thieves' Guild",
+      "Xanathar Guild"
+    ]
   },
   {
     "id": "bregan-daerthe",
@@ -141,7 +176,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bregan_D'aerthe",
     "note": "Söldner- und Einflussnetzwerk der Drow.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Bregan D'aerthe"
+    ]
   },
   {
     "id": "arcane-brotherhood",
@@ -153,7 +191,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Arcane_Brotherhood",
     "note": "Magierorganisation mit wechselnden inneren Machtverhältnissen.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Arcane Brotherhood"
+    ]
   },
   {
     "id": "watchful-order",
@@ -165,7 +206,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Watchful_Order_of_Magists_and_Protectors",
     "note": "Gilde und Aufsichtsorganisation für arkane Praktizierende.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Watchful Order of Magists and Protectors"
+    ]
   },
   {
     "id": "church-mystra",
@@ -177,7 +221,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Mystra",
     "note": "Glaubensgemeinschaft um die Göttin der Magie.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Church of Mystra"
+    ]
   },
   {
     "id": "church-lathander",
@@ -189,7 +236,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Lathander",
     "note": "Glaubensgemeinschaft des Morgenfürsten.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Church of Lathander"
+    ]
   },
   {
     "id": "church-selune",
@@ -201,7 +251,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Sel%C3%BBne",
     "note": "Glaubensgemeinschaft der Mondgöttin.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Church of Selûne"
+    ]
   },
   {
     "id": "church-eilistraee",
@@ -213,7 +266,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Church_of_Eilistraee",
     "note": "Religiöse Gemeinschaft um Eilistraee.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Church of Eilistraee"
+    ]
   },
   {
     "id": "candlekeep",
@@ -225,7 +281,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Candlekeep",
     "note": "Gelehrteninstitution und Wissensarchiv; institutionelle Zugehörigkeit ist kampagnenabhängig.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Candlekeep"
+    ]
   },
   {
     "id": "knights-shield",
@@ -237,7 +296,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_of_the_Shield",
     "note": "Aktivität und lokale Ausprägung im Jahr 1492 DR noch zu prüfen.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Knights of the Shield"
+    ]
   },
   {
     "id": "order-aster",
@@ -249,7 +311,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Order_of_the_Aster",
     "note": "Historische Kontinuität im Jahr 1492 DR nicht geprüft.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Order of the Aster"
+    ]
   },
   {
     "id": "shadow-thieves",
@@ -261,7 +326,10 @@
     "endDR": null,
     "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shadow_Thieves",
     "note": "Aktivität und Struktur für 1492 DR noch zu prüfen.",
-    "origin": "curated"
+    "origin": "curated",
+    "aliases": [
+      "Shadow Thieves"
+    ]
   },
   {
     "id": "adventurer-guild-waterdeep",
@@ -273,6 +341,1917 @@
     "endDR": null,
     "sourceUrl": "",
     "note": "Kampagnenfraktion des Spielleiters; nicht offizieller Kanon.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-bakers-guild",
+    "name": "Bakers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-carpenters-roofers-and-plaisterers-guild",
+    "name": "Carpenters', Roofers', and Plaisterers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-cellarers-plumbers-guild",
+    "name": "Cellarers' & Plumbers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-coopers-guild",
+    "name": "Coopers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-council-of-farmer-grocers",
+    "name": "Council of Farmer-Grocers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-council-of-musicians-instrument-makers-and-choristers",
+    "name": "Council of Musicians, Instrument-makers, and Choristers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-dungsweepers-guild",
+    "name": "Dungsweepers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-fellowship-of-bowyers-and-fletchers",
+    "name": "Fellowship of Bowyers and Fletchers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-fellowship-of-carters-and-coachmen",
+    "name": "Fellowship of Carters and Coachmen",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-fellowship-of-innkeepers",
+    "name": "Fellowship of Innkeepers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-fellowship-of-salters-packers-and-joiners",
+    "name": "Fellowship of Salters, Packers, and Joiners",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-fishmongers-fellowship",
+    "name": "Fishmongers' Fellowship",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-guild-of-apothecaries-and-physicians",
+    "name": "Guild of Apothecaries and Physicians",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-guild-of-butchers",
+    "name": "Guild of Butchers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-guild-of-chandlers-and-lamplighters",
+    "name": "Guild of Chandlers and Lamplighters",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-guild-of-fine-carvers",
+    "name": "Guild of Fine Carvers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-guild-of-glassblowers-glaziers-and-spectacle-makers",
+    "name": "Guild of Glassblowers, Glaziers, and Spectacle-makers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-guild-of-stonecutters-masons-potters-and-tile-makers",
+    "name": "Guild of Stonecutters, Masons, Potters, and Tile-makers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-guild-of-trusted-pewterers-and-casters",
+    "name": "Guild of Trusted Pewterers and Casters",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-guild-of-watermen",
+    "name": "Guild of Watermen",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-jesters-guild",
+    "name": "Jesters' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-jewelers-guild",
+    "name": "Jewelers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-launderers-guild",
+    "name": "Launderers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-league-of-basket-makers-and-wickerworkers",
+    "name": "League of Basket-makers and Wickerworkers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-league-of-skinners-and-tanners",
+    "name": "League of Skinners and Tanners",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-loyal-order-of-street-laborers",
+    "name": "Loyal Order of Street Laborers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-master-mariners-guild",
+    "name": "Master Mariners' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-most-careful-order-of-skilled-smiths-and-metalforgers",
+    "name": "Most Careful Order of Skilled Smiths and Metalforgers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-most-diligent-league-of-sail-makers-and-cordwainers",
+    "name": "Most Diligent League of Sail-Makers and Cordwainers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-most-excellent-order-of-weavers-and-dyers",
+    "name": "Most Excellent Order of Weavers and Dyers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-order-of-cobblers-and-corvisers",
+    "name": "Order of Cobblers and Corvisers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-order-of-master-shipwrights",
+    "name": "Order of Master Shipwrights",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-order-of-master-taylors-glovers-and-mercers",
+    "name": "Order of Master Taylors, Glovers, and Mercers",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-saddlers-and-harness-makers-guild",
+    "name": "Saddlers' and Harness-makers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-scrivners-scribes-and-clerks-guild",
+    "name": "Scrivners', Scribes', and Clerks' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-solemn-order-of-recognized-furriers-and-woolmen",
+    "name": "Solemn Order of Recognized Furriers and Woolmen",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-splendid-order-of-armorers-locksmiths-and-finesmiths",
+    "name": "Splendid Order of Armorers, Locksmiths, and Finesmiths",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-stablemasters-and-farriers-guild",
+    "name": "Stablemasters' and Farriers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-stationers-guild",
+    "name": "Stationers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-surveyors-map-and-chart-makers-guild",
+    "name": "Surveyors', Map-, and Chart-makers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-vintners-distillers-and-brewers-guild",
+    "name": "Vintners', Distillers', and Brewers' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-wagon-makers-and-coach-builders-guild",
+    "name": "Wagon-makers' and Coach Builders' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-wheelwrights-guild",
+    "name": "Wheelwrights' Guild",
+    "archetype": "trade",
+    "region": "Waterdeep",
+    "status1492": "active",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "In Dragon Heist aufgeführte Waterdeep-Gilde; für die Kampagne 1492 DR als aktiv eingeordnet.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-city-guard-waterdeep",
+    "name": "City Guard (Waterdeep)",
+    "archetype": "military",
+    "region": "Waterdeep",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-city-watch-waterdeep",
+    "name": "City Watch (Waterdeep)",
+    "archetype": "military",
+    "region": "Waterdeep",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-griffon-cavalry",
+    "name": "Griffon Cavalry",
+    "archetype": "military",
+    "region": "Waterdeep",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-lords-of-waterdeep",
+    "name": "Lords of Waterdeep",
+    "archetype": "noble",
+    "region": "Waterdeep",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep%3A_Dragon_Heist",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-the-guild-baldurs-gate",
+    "name": "The Guild (Baldur’s Gate)",
+    "archetype": "criminal",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-goreguts-gang",
+    "name": "Goreguts Gang",
+    "archetype": "criminal",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-knucklebones-gang",
+    "name": "Knucklebones Gang",
+    "archetype": "criminal",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-gray-wavers",
+    "name": "Gray Wavers",
+    "archetype": "criminal",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-right-pashas",
+    "name": "Right Pashas",
+    "archetype": "criminal",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-bloomridge-dandies",
+    "name": "Bloomridge Dandies",
+    "archetype": "criminal",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-council-of-four",
+    "name": "Council of Four",
+    "archetype": "noble",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-parliament-of-peers",
+    "name": "Parliament of Peers",
+    "archetype": "noble",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-vanthampur",
+    "name": "Vanthampur",
+    "archetype": "noble",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-hhune",
+    "name": "Hhune",
+    "archetype": "noble",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-eomane",
+    "name": "Eomane",
+    "archetype": "noble",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-rillyn",
+    "name": "Rillyn",
+    "archetype": "noble",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-honorable-order-of-moneylenders",
+    "name": "Honorable Order of Moneylenders",
+    "archetype": "trade",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-harbourhands",
+    "name": "Harbourhands",
+    "archetype": "trade",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-gravemakers",
+    "name": "Gravemakers",
+    "archetype": "trade",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-puffer-fishers",
+    "name": "Puffer Fishers",
+    "archetype": "trade",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-sewerkeepers",
+    "name": "Sewerkeepers",
+    "archetype": "trade",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-baldur-s-mouth",
+    "name": "Baldur's Mouth",
+    "archetype": "trade",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-the-watch-baldurs-gate",
+    "name": "The Watch (Baldur’s Gate)",
+    "archetype": "military",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-dead-three-cult",
+    "name": "Dead Three cult",
+    "archetype": "cult",
+    "region": "Baldur’s Gate",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-hellriders",
+    "name": "Hellriders",
+    "archetype": "military",
+    "region": "Elturgard",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baldur's_Gate%3A_Descent_into_Avernus",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-ytepka",
+    "name": "Ytepka",
+    "archetype": "intrigue",
+    "region": "Chult",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tomb_of_Annihilation",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated",
+    "aliases": [
+      "Ytepka Society"
+    ]
+  },
+  {
+    "id": "faction-company-of-the-yellow-banner",
+    "name": "Company of the Yellow Banner",
+    "archetype": "mercenary",
+    "region": "Chult",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tomb_of_Annihilation",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-batiri",
+    "name": "Batiri",
+    "archetype": "general",
+    "region": "Chult",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tomb_of_Annihilation",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-society-of-stalwart-adventurers",
+    "name": "Society of Stalwart Adventurers",
+    "archetype": "scholarly",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tomb_of_Annihilation",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-baenre",
+    "name": "House Baenre",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-barrison-del-armgo",
+    "name": "House Barrison Del'Armgo",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-faen-tlabbar",
+    "name": "House Faen Tlabbar",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-fey-branche",
+    "name": "House Fey-Branche",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-hunzrin",
+    "name": "House Hunzrin",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-mizzrym",
+    "name": "House Mizzrym",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-melarn",
+    "name": "House Melarn",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-xorlarrin",
+    "name": "House Xorlarrin",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-vandree",
+    "name": "House Vandree",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-symryvvin",
+    "name": "House Symryvvin",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-oblodra",
+    "name": "House Oblodra",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-house-devir",
+    "name": "House DeVir",
+    "archetype": "noble",
+    "region": "Menzoberranzan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-society-of-brilliance",
+    "name": "Society of Brilliance",
+    "archetype": "scholarly",
+    "region": "Underdark",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-miners-guild-of-blingdenstone",
+    "name": "Miners' Guild of Blingdenstone",
+    "archetype": "trade",
+    "region": "Blingdenstone",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-stoneheart-enclave",
+    "name": "Stoneheart Enclave",
+    "archetype": "magic",
+    "region": "Blingdenstone",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-stone-guard",
+    "name": "Stone Guard",
+    "archetype": "military",
+    "region": "Gracklstugh",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-gray-ghosts",
+    "name": "Gray Ghosts",
+    "archetype": "criminal",
+    "region": "Gracklstugh",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-keepers-of-the-flame",
+    "name": "Keepers of the Flame",
+    "archetype": "magic",
+    "region": "Gracklstugh",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-council-of-savants",
+    "name": "Council of Savants",
+    "archetype": "magic",
+    "region": "Gracklstugh",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Out_of_the_Abyss",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-knights-in-silver",
+    "name": "Knights in Silver",
+    "archetype": "military",
+    "region": "Silverymoon",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Knights_in_Silver",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-spellguard",
+    "name": "Spellguard",
+    "archetype": "magic",
+    "region": "Silverymoon",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Spellguard",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-high-captains-of-luskan",
+    "name": "High Captains of Luskan",
+    "archetype": "noble",
+    "region": "Luskan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/High_Captains_of_Luskan",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-order-of-the-many-starred-cloak",
+    "name": "Order of the Many-Starred Cloak",
+    "archetype": "magic",
+    "region": "Neverwinter",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Neverwinter_Nights",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-neverwinter-militia",
+    "name": "Neverwinter Militia",
+    "archetype": "military",
+    "region": "Neverwinter",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Neverwinter_Nights",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-adventurer-s-guild-neverwinter",
+    "name": "Adventurer's Guild (Neverwinter)",
+    "archetype": "general",
+    "region": "Neverwinter",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Category%3AOrganizations_in_Faer%C3%BBn",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-elk-tribe",
+    "name": "Elk tribe",
+    "archetype": "nature",
+    "region": "Nördliches Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Neverwinter_Nights",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-black-lion-tribe",
+    "name": "Black Lion tribe",
+    "archetype": "nature",
+    "region": "Nördliches Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Neverwinter_Nights",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-red-tiger-tribe",
+    "name": "Red Tiger Tribe",
+    "archetype": "nature",
+    "region": "Nördliches Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Neverwinter_Nights",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-imperial-navy-of-cormyr",
+    "name": "Imperial Navy of Cormyr",
+    "archetype": "military",
+    "region": "Cormyr",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-crownsilver",
+    "name": "Crownsilver",
+    "archetype": "noble",
+    "region": "Cormyr",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-huntsilver",
+    "name": "Huntsilver",
+    "archetype": "noble",
+    "region": "Cormyr",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-truesilver",
+    "name": "Truesilver",
+    "archetype": "noble",
+    "region": "Cormyr",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-wyvernspur",
+    "name": "Wyvernspur",
+    "archetype": "noble",
+    "region": "Cormyr",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-rowanmantle",
+    "name": "Rowanmantle",
+    "archetype": "noble",
+    "region": "Cormyr",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-cormaeril",
+    "name": "Cormaeril",
+    "archetype": "noble",
+    "region": "Cormyr",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-red-plumes",
+    "name": "Red Plumes",
+    "archetype": "military",
+    "region": "Mondsee",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-zhentilar",
+    "name": "Zhentilar",
+    "archetype": "military",
+    "region": "Mondsee",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-navy-of-mulmaster",
+    "name": "Navy of Mulmaster",
+    "archetype": "military",
+    "region": "Mondsee",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-council-of-sembia",
+    "name": "Council of Sembia",
+    "archetype": "noble",
+    "region": "Sembia",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-council-of-five-amn",
+    "name": "Council of Five (Amn)",
+    "archetype": "noble",
+    "region": "Amn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Category%3AOrganizations_in_Amn",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-council-of-six-amn",
+    "name": "Council of Six (Amn)",
+    "archetype": "noble",
+    "region": "Amn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Category%3AOrganizations_in_Amn",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-wychlaran",
+    "name": "Wychlaran",
+    "archetype": "magic",
+    "region": "Rashemen",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wychlaran",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-durthan",
+    "name": "Durthan",
+    "archetype": "magic",
+    "region": "Rashemen",
+    "status1492": "historical",
+    "startDR": null,
+    "endDR": 1479,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Durthan",
+    "note": "Laut Wiki 1479 DR aufgelöst.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-masters-of-the-yuirwood",
+    "name": "Masters of the Yuirwood",
+    "archetype": "nature",
+    "region": "Aglarond",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Category%3AOrganizations_in_Aglarond",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-royal-council-of-aglarond",
+    "name": "Royal Council of Aglarond",
+    "archetype": "noble",
+    "region": "Aglarond",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Category%3AOrganizations_in_East_Faer%C3%BBn",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-shadowmasters-of-telflamm",
+    "name": "Shadowmasters of Telflamm",
+    "archetype": "criminal",
+    "region": "Thesk",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://www.realmshelps.net/faerun/organizations/unaorgs.shtml",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-nine-golden-swords",
+    "name": "Nine Golden Swords",
+    "archetype": "criminal",
+    "region": "Thesk",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://www.realmshelps.net/faerun/organizations/unaorgs.shtml",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-brothers-six",
+    "name": "Brothers Six",
+    "archetype": "criminal",
+    "region": "Calimshan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Category%3AOrganizations_in_Calimshan",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-nighteyes",
+    "name": "Nighteyes",
+    "archetype": "criminal",
+    "region": "Calimshan",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Category%3AOrganizations_in_Calimshan",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-auril",
+    "name": "Church of Auril",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-azuth",
+    "name": "Church of Azuth",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-bane",
+    "name": "Church of Bane",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-beshaba",
+    "name": "Church of Beshaba",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-bhaal",
+    "name": "Church of Bhaal",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-chauntea",
+    "name": "Church of Chauntea",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-clangeddin",
+    "name": "Church of Clangeddin",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-corellon-larethian",
+    "name": "Church of Corellon Larethian",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-cyric",
+    "name": "Church of Cyric",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-deneir",
+    "name": "Church of Deneir",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-eldath",
+    "name": "Church of Eldath",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-gond",
+    "name": "Church of Gond",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-helm",
+    "name": "Church of Helm",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-ilmater",
+    "name": "Church of Ilmater",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-leira",
+    "name": "Church of Leira",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-lliira",
+    "name": "Church of Lliira",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-loviatar",
+    "name": "Church of Loviatar",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-malar",
+    "name": "Church of Malar",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-mask",
+    "name": "Church of Mask",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-mielikki",
+    "name": "Church of Mielikki",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-milil",
+    "name": "Church of Milil",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-myrkul",
+    "name": "Church of Myrkul",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-oghma",
+    "name": "Church of Oghma",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-shar",
+    "name": "Church of Shar",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-silvanus",
+    "name": "Church of Silvanus",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-sune",
+    "name": "Church of Sune",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-talona",
+    "name": "Church of Talona",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-talos",
+    "name": "Church of Talos",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-tempus",
+    "name": "Church of Tempus",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-torm",
+    "name": "Church of Torm",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-tymora",
+    "name": "Church of Tymora",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-tyr",
+    "name": "Church of Tyr",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-umberlee",
+    "name": "Church of Umberlee",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-waukeen",
+    "name": "Church of Waukeen",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms_Adventures",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-lolth",
+    "name": "Church of Lolth",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms%3A_Adventures_in_Faer%C3%BBn",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-sehanine-moonbow",
+    "name": "Church of Sehanine Moonbow",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms%3A_Adventures_in_Faer%C3%BBn",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-tiamat",
+    "name": "Church of Tiamat",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms%3A_Adventures_in_Faer%C3%BBn",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
+    "origin": "curated"
+  },
+  {
+    "id": "faction-church-of-vhaeraun",
+    "name": "Church of Vhaeraun",
+    "archetype": "faith",
+    "region": "Faerûn",
+    "status1492": "unverified",
+    "startDR": null,
+    "endDR": null,
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Forgotten_Realms%3A_Adventures_in_Faer%C3%BBn",
+    "note": "Organisation in der verlinkten Quelle belegt; Fortbestand im Kampagnenjahr 1492 DR nicht einzeln geprüft.",
     "origin": "curated"
   }
 ]
