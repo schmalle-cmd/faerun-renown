@@ -1,5 +1,5 @@
 import { decorateBenefit } from "./usage.mjs";
-import { rankFor, rewardsFor } from './core.mjs';
+import { rankFor, rewardsFor, rankOrigin } from './core.mjs';
 
 // A read-only view over the same ledger as the manager and character sheets.
 export function partyDashboard(actors, factions, ledger, showAll = false, usage = {}) {
@@ -13,7 +13,7 @@ export function partyDashboard(actors, factions, ledger, showAll = false, usage 
     const rank = rankFor(points, faction);
     const benefits = rewardsFor(faction, points).filter(r => r.unlocked).map(r=>decorateBenefit(r,usage,actorId,factionId));
     const row = { id: faction.id, name: faction.name, points, rank: rank.title,
-      next: rank.next, benefits, benefitCount: benefits.length };
+      next: rank.next, nextTitle:rank.nextTitle, rankOrigin:rankOrigin(faction), benefits, benefitCount: benefits.length };
     if (!byActor.has(actorId)) byActor.set(actorId, []);
     byActor.get(actorId).push(row);
   }

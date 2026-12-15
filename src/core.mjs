@@ -1,3 +1,4 @@
+import { ARCHETYPE_RANKS } from "./expanded-profiles.mjs";
 import { matchesRegion } from "./geography.mjs";
 import { usagePolicy } from "./usage.mjs";
 import { validateProfile } from "./editor-data.mjs";
@@ -81,11 +82,20 @@ export const REWARDS = {
   ]
 };
 
+// Use named house titles only for classified houses, not every political body.
+function fallbackRankTitles(faction) {
+  if (faction?.archetype === "noble" && (faction.metadataInference?.nobleContinuity === true || /^House\s/i.test(faction.name??""))) {
+    const name=String(faction.name??"").replace(/^House\s+/i, "").trim();
+    if (name && name.length<=85) return [`Gast des Hauses ${name}`,`Freund des Hauses ${name}`,`Vertrauter des Hauses ${name}`,`Ehrenverbündeter des Hauses ${name}`];
+  }
+  return ARCHETYPE_RANKS[faction?.archetype] ?? ARCHETYPE_RANKS.general;
+}
+
 export function rankLadder(faction) {
   if (faction?.profile) return faction.profile.ranks;
   const profile = PROFILES[faction?.id];
   const thresholds = profile?.classic ? [0,1,3,10,25,50] : THRESHOLDS;
-  const titles = profile ? [RANK_NAMES[0], ...profile.ranks] : RANK_NAMES;
+  const titles = [RANK_NAMES[0], ...(profile?.ranks ?? fallbackRankTitles(faction))];
   return thresholds.map((threshold,i)=>({threshold,title:titles[i]}));
 }
 
@@ -94,7 +104,14 @@ export function rankFor(value, faction) {
   const n=Math.max(0,Math.trunc(Number(value)||0));
   let i=ranks.length-1;
   while(i>0 && n<ranks[i].threshold)i--;
-  return {index:i,...ranks[i],next:ranks[i+1]?.threshold??null};
+  return {index:i,...ranks[i],next:ranks[i+1]?.threshold??null,nextTitle:ranks[i+1]?.title??null};
+}
+
+export function rankOrigin(faction) {
+  if (faction?.profile) return "Eigenes Profil";
+  if (PROFILES[faction?.id]?.classic) return "Klassische Rangtitel";
+  if (PROFILES[faction?.id]) return "Individuell · Homebrew";
+  return "Typabhängig · Homebrew";
 }
 
 export function yearStatus(f, year = 1492) {

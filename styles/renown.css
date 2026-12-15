@@ -186,3 +186,14 @@
 .frn-window .frn-quest-detail .frn-quest-check{flex-direction:row;align-items:center;gap:8px;font-size:13px}
 .frn-window .frn-quest-check input{width:auto;min-height:0}
 .frn-window .frn-quest-row{padding:6px;border-bottom:1px solid var(--frn-border)}
+
+/* Rank titles: readable on both the GM dashboard and native character sheets. */
+.frn-window .frn-rank-title, .frn-sheet-rank { display:block; font-weight:700; overflow-wrap:anywhere; }
+.frn-window .frn-rank-title { color:#e4c98f; font-size:14px; margin:3px 0; }
+.frn-window .frn-rank-next { display:block; overflow-wrap:anywhere; }
+.frn-sheet-rank { font-size:13px; }
+.frn-sheet-info small { overflow-wrap:anywhere; }
+.frn-window .frn-rank-row { display:grid; grid-template-columns: minmax(75px, auto) minmax(0,1fr) auto; gap:8px; align-items:center; padding:6px; border-bottom:1px solid #aa956a33; }
+.frn-window .frn-rank-row strong { overflow-wrap:anywhere; }
+.frn-window .frn-rank-current { border:1px solid #b58a4d; border-radius:4px; background:#b58a4d22; }
+.frn-window .frn-rank-row small { color:#e4c98f; }

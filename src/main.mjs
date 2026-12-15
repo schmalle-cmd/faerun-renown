@@ -9,7 +9,7 @@ import { FactionEditor } from "./editor.mjs";
 import { applyOverrides } from "./editor-data.mjs";
 import { partyDashboard } from "./dashboard.mjs";
 import { registerSheetIntegration } from "./sheet.mjs";
-import { factionRules, rankFor, yearStatus, rewardsFor, mergeCatalog, updateRenown, normaliseFaction, VALID_ARCHETYPES, filterCatalog, catalogPage, ARCHETYPE_LABELS, ORIGIN_LABELS } from "./core.mjs";
+import { factionRules, rankFor, rankLadder, rankOrigin, yearStatus, rewardsFor, mergeCatalog, updateRenown, normaliseFaction, VALID_ARCHETYPES, filterCatalog, catalogPage, ARCHETYPE_LABELS, ORIGIN_LABELS } from "./core.mjs";
 
 const ID = "faerun-renown";
 const ASSET = `modules/${ID}`;
@@ -142,6 +142,9 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       points,
       rank: ranks.title,
       rankStep: ranks.index,
+      nextRankTitle: ranks.nextTitle,
+      rankOrigin: selected ? rankOrigin(selected) : "",
+      rankLadder: selected ? rankLadder(selected).map((r,i)=>({...r,current:!!actor&&i===ranks.index,reached:!!actor&&i<=ranks.index})) : [],
       nextThreshold: ranks.next,
       ruleProfile: selected ? factionRules(selected, points) : null,
       benefits: selected ? rewardsFor(selected, points).map(p=>decorateBenefit(p,usage,actor?.id,selected.id)) : [],

@@ -1,4 +1,4 @@
-import { rankFor } from './core.mjs';
+import { rankFor, rankOrigin } from './core.mjs';
 
 // Read-only projection of the existing world ledger, not duplicate Actor data.
 export function sheetRows(factions, ledger, actorId) {
@@ -7,7 +7,7 @@ export function sheetRows(factions, ledger, actorId) {
     if (!points) return [];
     const rank = rankFor(points, f);
     const next = rank.next;
-    return [{ name:f.name, points, rank:rank.title, next,
+    return [{ name:f.name, points, rank:rank.title, next, nextTitle:rank.nextTitle, rankOrigin:rankOrigin(f),
       progress: next === null ? 100 : Math.round(100 * (points-rank.threshold)/(next-rank.threshold)) }];
   }).sort((a,b) => b.points-a.points || a.name.localeCompare(b.name));
 }
@@ -42,7 +42,8 @@ export function registerSheetIntegration({ getFactions, getLedger, showPlayers }
     for (const row of rows) {
       const line = create('div','frn-sheet-row');
       const body = create('div','frn-sheet-info');
-      body.append(create('strong','',row.name), create('small','',`${row.rank} · ${row.next === null ? 'Höchster Rang' : 'Nächster Rang: '+row.next}`));
+      body.append(create('strong','',row.name), create('span','frn-sheet-rank',row.rank), create('small','',row.next === null ? 'Höchster Rang erreicht' : `Nächster: ${row.nextTitle} (${row.next} Renown)`));
+      body.append(create('small','frn-rank-origin',row.rankOrigin));
       const bar = create('div','frn-sheet-track');
       const fill = create('div','frn-sheet-fill'); fill.style.width = `${row.progress}%`; bar.append(fill); body.append(bar);
       line.append(body, create('span','frn-sheet-score',String(row.points))); panel.append(line);

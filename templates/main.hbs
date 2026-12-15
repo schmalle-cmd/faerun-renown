@@ -15,7 +15,7 @@
   {{#if dashboardView}}
   <section class="frn-panel frn-dashboard">
     <div class="frn-dashboard-head">
-      <div><h2>Gruppenübersicht</h2><p class="frn-muted">Freigeschaltete Rangvorteile und verbleibende Nutzungen.</p></div>
+      <div><h2>Gruppenübersicht</h2><p class="frn-muted">Aktuelle Rangtitel, nächste Rangstufen, freigeschaltete Vorteile und verbleibende Nutzungen.</p></div>
       <button type="button" class="frn-secondary" data-action="togglePartyScope" aria-pressed="{{showAllCharacters}}"><i class="fa-solid fa-filter"></i> {{#if showAllCharacters}}Nur Spielercharaktere{{else}}Alle Charaktere anzeigen{{/if}}</button>
     </div>
     <div class="frn-dashboard-stats">
@@ -32,7 +32,7 @@
         {{#each factions}}
         <section class="frn-party-faction">
           <div class="frn-party-faction-head">
-            <div><h3>{{name}}</h3><small>{{rank}}{{#if next}} · Nächster Rang: {{next}}{{/if}}</small></div>
+            <div><h3>{{name}}</h3><strong class="frn-rank-title">{{rank}}</strong><small class="frn-rank-next">{{#if next}}Nächster: {{nextTitle}} ({{next}} Renown){{else}}Höchster Rang erreicht{{/if}}</small><small class="frn-rank-next">{{rankOrigin}}</small></div>
             <div class="frn-points">{{points}}<small>Renown</small></div>
             <button type="button" class="frn-secondary" data-action="managePair" data-actor-id="{{../id}}" data-faction-id="{{id}}" title="Renown für diesen Charakter verwalten" aria-label="Renown für {{../name}} bei {{name}} verwalten"><i class="fa-solid fa-pen"></i></button>
           </div>
@@ -138,7 +138,7 @@
         </select>
       </div>
       <div class="frn-renown-card">
-        <div><span class="frn-muted">Aktueller Rang</span><strong>{{rank}}</strong>{{#if nextThreshold}}<small>Nächste Schwelle: {{nextThreshold}}</small>{{else}}<small>Höchste Schwelle erreicht</small>{{/if}}</div>
+        <div><span class="frn-muted">Aktueller Rang</span><strong>{{rank}}</strong>{{#if nextThreshold}}<small>Nächster Rang: {{nextRankTitle}} ({{nextThreshold}} Renown)</small>{{else}}<small>Höchste Schwelle erreicht</small>{{/if}}</div>
         <div class="frn-points">{{points}}<small>Renown</small></div>
       </div>
       <div class="frn-award">
@@ -147,6 +147,13 @@
         <button type="button" data-action="award"><i class="fa-solid fa-plus-minus"></i> Anwenden</button>
       </div>
       {{else}}<div class="frn-empty">Lege zuerst einen Charakter-Actor in Foundry an.</div>{{/unless}}
+      <details class="frn-rule-panel frn-rank-ladder" open>
+        <summary><strong>Rangtitel und Schwellen</strong> · {{rankOrigin}}</summary>
+        <p>Renown-Titel beschreiben Beziehungen zur Fraktion; sie verleihen keine automatische Mitgliedschaft, Adelstitel, Weihe oder Befehlsgewalt.</p>
+        {{#each rankLadder}}
+          <div class="frn-rank-row {{#if current}}frn-rank-current{{/if}}"><span>{{threshold}} Renown</span><strong>{{title}}</strong>{{#if current}}<small>Aktuell</small>{{else}}{{#if reached}}<small>Erreicht</small>{{/if}}{{/if}}</div>
+        {{/each}}
+      </details>
       <details class="frn-rule-panel" open>
         <summary><strong>Renown-Vergaberegeln</strong> · {{#if ruleProfile.individual}}Individuelles Profil{{else}}Archetyp-Vorschlag (ungeprüft){{/if}}</summary>
         <p>Wähle einen Vorschlag, prüfe den Anlass und bestätige oben mit „Anwenden“. Für dasselbe Ereignis nur eine passende Stufe vergeben. Beispiele und Verlustwerte sind Homebrew; DMG-2024-Grundwerte sind gekennzeichnet.</p>

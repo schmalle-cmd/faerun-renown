@@ -1,3 +1,4 @@
+import { EXPANDED_PROFILES } from "./expanded-profiles.mjs";
 // Original campaign rules, not official perks. Canonical five rank ladders:
 // DMG 2014, Examples of Faction Ranks; DMG 2024 permits custom thresholds.
 // https://runerollers.com/apps/platform/library/tables/examples-of-faction-ranks-dmg
@@ -5,6 +6,7 @@
 // Four reward levels remain 3/10/25/50, including for the five classic factions.
 const p = (ranks, actions, perks, classic=false) => ({ranks, actions, perks, classic});
 export const PROFILES = {
+ ...EXPANDED_PROFILES,
  harpers: p(['Watcher','Harpshadow','Brightcandle','Wise Owl','High Harper'],[
  'Glaubwürdige Informationen über Machtmissbrauch an einen Harfner übergeben.',
  'Einen gefährdeten Informanten retten oder eine Tyrannei im Auftrag der Harfner vereiteln.',

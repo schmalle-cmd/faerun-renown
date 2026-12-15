@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — Prototyp 0.3.1
+# Faerûn Renown · 1492 DR — Prototyp 0.7.0
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -251,3 +251,14 @@ Alle 15 JS-Testskripte und neun Python-Unit-Tests erfolgreich, einschließlich d
 ## v0.6.8: Institutionelle Katalogbereinigung
 
 Auswertung des vollständigen Institutionsberichts mit 575 Kandidaten: 53 zusätzliche Fortbestandsannahmen (41 Kirchen, 3 Gilden, 9 Handelsorganisationen). Drei vorgeschlagene Kirchen (Mystryl, Ibrandul, Eshowdow) bleiben wegen historischer Identitätsfragen ungeprüft. Alle 56 institutionellen Annahmen einschließlich der drei aus v0.6.7 sind getrennt von historischen Belegen gespeichert. Auf rekonstruierter Katalogbasis: 455 aktive Fraktionen (371 Annahmen), 25 historische, 2052 ungeprüfte. Keine Änderung der Welt-Daten oder Katalog-IDs. Keine erneute Online-Abfrage erforderlich. Der kumulative Patch kann direkt auf v0.6.6 installiert werden.
+
+
+## v0.7.0 – Rangtitel und individuelle Fraktionsprofile
+
+Alle zwölf Fraktionstypen besitzen nun eigene Homebrew-Rangtitel bei 0/3/10/25/50 Renown. Identifizierte Adelshäuser können ihren Namen in den generierten Titeln tragen; politische Gremien erhalten neutrale Titel. Bei nicht typisierten Organisationen greift das allgemeine Profil. Die 18 bisherigen Einzelprofile einschließlich der fünf klassischen Rangreihen (0/1/3/10/25/50) bleiben unverändert. 27 neue Einzelprofile ergänzen Kirchen (12), Handwerkergilden (8), Adelshäuser (4) und militärisch/arkane Fraktionen (3). Damit gibt es insgesamt 45 Einzelprofile. Die neu entworfenen Titel, Vergabebeispiele und Privilegien sind Kampagnen-Homebrew, keine historischen Amtsbezeichnungen oder offiziellen D&D-Regeln.
+
+Dashboard und Character Sheet (im bisherigen Biografie-Bereich) zeigen den aktuellen Titel deutlich an, darunter den nächsten Titel und seine Renown-Schwelle oder das Erreichen der höchsten Stufe. Die Fraktionsverwaltung zeigt die vollständige Rangreihe und markiert die aktuelle Stufe. Auch eigene Profile funktionieren unverändert und haben Vorrang. Ränge bedeuten Ruf und Beziehungen, keine automatische Mitgliedschaft, Weihe, Erhebung in den Adel oder Befehlsgewalt. Vorteile sind Anfragen oder Zugänge nach DM-Entscheidung; kein automatischer Item-Grant, Rabatt, Zauber oder Crafting-Recipe-Unlock.
+
+Die Schwellen, Fraktions-IDs, Renown-Werte, Historien und bestehenden Vorteils-IDs bleiben unverändert. Neu entworfene Privilegien können sich gegenüber dem bisherigen generischen Profil unterscheiden; einige neue Gefallen sind einmal pro Abenteuer nutzbar. Bereits begrenzte Vorteile behalten ihre bisherige Nutzungsregel. Es findet keine Migration oder Rücksetzung der Verbrauchszähler statt. Der vorhandene Editor kann Titel, Schwellen, Privilegien und Regeln individuell ändern; eine bereits gespeicherte Welt-Überschreibung wird nicht durch neue Standardprofile ersetzt. Kein erneuter Scan nötig. Der Patch enthält keine Katalogdateien.
+
+Getestet: 16 JavaScript-Testskripte, neun Python-Unit-Tests, Rangpfad/Editorvalidierung und Dashboard-/Sheet-Projektion über alle 2.532 Einträge der rekonstruierten Katalogbasis; Mock-Kontext der Fraktionsverwaltung. Kein Live-Rendering in Foundry und keine vollständige Prüfung der generierten Titel gegen kanonische Rangbezeichnungen.
