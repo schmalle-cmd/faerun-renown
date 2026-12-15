@@ -1,3 +1,4 @@
+import {rewardBrowser} from './reward-browser.mjs';
 import {confirmRedemption} from './redemption.mjs';
 import { publishPromotions } from "./rank-notifications.mjs";
 import {createGeography, geographySummary} from "./geography.mjs";
@@ -59,6 +60,11 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       changePage: this._changePage,
       clearFilters: this._clearFilters,
       showDashboard: this._showDashboard,
+      showRewards: this._showRewards,
+      toggleRewardScope: this._toggleRewardScope,
+      rewardPage: this._rewardPage,
+      clearRewards: this._clearRewards,
+      searchRewards: this._searchRewards,
       showManager: this._showManager,
       showGroup: this._showGroup,
       searchGroup: this._searchGroup,
@@ -85,6 +91,8 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     super(options);
     this.view = "dashboard";
     this.showAllCharacters = false;
+    this.rewardFilters = {};
+    this.rewardShowAll = false;
     this.selectedFactionId = "harpers";
     this.selectedActorId = "";
     this.search = "";
@@ -99,8 +107,20 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
   async _prepareContext(options) {
     const base = await super._prepareContext(options);
     const year = readSetting("campaignYear");
-    const factions = allFactions();
     const actors = characters();
+    if (this.view==='rewards' && game.user.isGM) {
+      // Reuse the enriched catalog for paging and filtering only. Redemptions
+      // always resolve against current settings in _changeBenefitUsage.
+      const key=JSON.stringify([readSetting('customFactions'),readSetting('factionOverrides')]);
+      if (this.rewardCache?.key!==key) this.rewardCache={key,factions:allFactions()};
+      const {factions}=this.rewardCache;
+      const browser=rewardBrowser(actors,factions,readSetting('ledger'),readSetting('benefitUsage'),this.rewardFilters,this.rewardShowAll);
+      this.rewardFilters.page=browser.page;
+      return {...base,year,catalogCount:factions.length,importedCount:wikiFactions.length,
+        rewardsView:true,dashboardView:false,groupView:false,managerView:false,browser};
+    }
+    this.rewardCache=null;
+    const factions=allFactions();
     const actor = actors.find(a => a.id === this.selectedActorId) || actors[0];
     if (actor) this.selectedActorId = actor.id;
     const selected = factions.find(f => f.id === this.selectedFactionId) || factions[0];
@@ -120,7 +140,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
         when: new Date(e.when).toLocaleString("de-DE")
       }));
     return {
-      ...base, year, isGM: game.user.isGM,
+      ...base, year, isGM: game.user.isGM, rewardsView:false,
       historicalSummary: historicalSummary(factions,year,yearStatus),
       geographySummary: geographySummary(factions),
       dashboardView: this.view === "dashboard",
@@ -178,6 +198,26 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
   _onRender(context, options) {
     super._onRender(context, options);
     const root = this.element;
+    if (this.view==='rewards') {
+      const search=root.querySelector('[data-role="reward-query"]');
+      const list=root.querySelector('.frn-rlist');
+      list.scrollTop=this.rewardFilters.scroll??0;
+      list.addEventListener('scroll',()=>{this.rewardFilters.scroll=list.scrollTop;},{passive:true});
+      search.addEventListener('keydown',event=>{
+        if(event.key==='Enter'&&!event.isComposing) {
+          event.preventDefault();
+          RenownApp._searchRewards.call(this);
+        }
+      });
+      for(const select of root.querySelectorAll('[data-reward-filter]')) {
+        select.addEventListener('change',()=>{
+          const key=select.dataset.rewardFilter;
+          this.rewardFilters={...this.rewardFilters,[key]:select.value,query:search.value,page:0,scroll:0};
+          this.render();
+        });
+      }
+      return;
+    }
     if (this.view === "group") {
       const g=this.group;
       for(const [role,key] of [["group-query","query"],["group-delta","delta"],["group-reason","reason"]]) {
@@ -290,6 +330,32 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     }finally{this.awardBusy=false;if(this.rendered&&this.view==='group')this._refreshGroupPreview();}
   }
 
+  static async _showRewards(_event,target) {
+    if (!game.user.isGM) return;
+    const scope=target?.dataset?.scope;
+    if (scope) this.rewardFilters={catalog:scope==='catalog',query:this.rewardFilters.query};
+    this.view='rewards';
+    await this.render();
+  }
+
+  static async _rewardPage(_event,target) {
+    this.rewardFilters.scroll=0;
+    this.rewardFilters.page+=Number(target.dataset.step);
+    await this.render();
+  }
+
+  static async _clearRewards() {
+    this.rewardFilters={catalog:this.rewardFilters.catalog};
+    await this.render();
+  }
+
+  static async _searchRewards() {
+    this.rewardFilters.query=this.element.querySelector('[data-role="reward-query"]').value;
+    this.rewardFilters.scroll=0;
+    this.rewardFilters.page=0;
+    await this.render();
+  }
+
   static async _showDashboard() {
     this.view = "dashboard";
     await this.render();
@@ -302,6 +368,12 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
 
   static async _togglePartyScope() {
     this.showAllCharacters = !this.showAllCharacters;
+    await this.render();
+  }
+
+  static async _toggleRewardScope() {
+    this.rewardShowAll=!this.rewardShowAll;
+    this.rewardFilters={query:this.rewardFilters.query};
     await this.render();
   }
 

@@ -200,3 +200,34 @@
 .frn-rank-chat { border-left:3px solid #b58a4d; padding:4px 8px; overflow-wrap:anywhere; }
 .frn-rank-chat h3 { margin:0 0 6px; }
 .frn-rank-chat ul { margin:4px 0; padding-left:18px; }
+
+/* Reward browser */
+.frn-window .frn-navigation {flex-wrap:wrap}
+.frn-window .frn-rewards {flex:1;min-height:0;display:flex;flex-direction:column;gap:9px;container-type:inline-size}
+.frn-rewards .frn-rbar {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.frn-rewards .frn-rbar button,.frn-rewards .frn-rrow button {width:auto;min-height:28px;padding:4px 10px}
+.frn-rewards .frn-rbar h2,.frn-rewards .frn-rcount span:first-child {margin-right:auto}
+.frn-rewards .frn-rbar input {flex:1;min-width:140px}
+.frn-rfilters {display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}
+.frn-rfilters label {min-width:0;font-size:12px;color:var(--frn-muted)}
+.frn-rfilters select {display:block;margin-top:3px}
+.frn-rewards p {margin:3px 0;line-height:1.45}
+.frn-rewards .frn-rcount {font-size:12px;color:var(--frn-muted)}
+.frn-rewards .frn-rcount strong {color:var(--frn-text)}
+.frn-rlist {overflow:auto;min-height:150px;flex:1;scrollbar-gutter:stable}
+.frn-rrow {display:grid;grid-template-columns:23% 1fr 145px;gap:16px;background:var(--frn-panel);border-left:3px solid var(--frn-border);padding:13px;margin:0 4px 8px 0;border-radius:5px;overflow-wrap:anywhere}
+.frn-rrow small,.frn-rrow div:first-child p,.frn-rrow div:last-child p {color:var(--frn-muted);font-size:12px}
+.frn-rrow div:last-child {display:flex;flex-direction:column;align-items:start;gap:4px}
+.frn-rrow[data-state="available"] {border-color:#76cfac}
+.frn-rrow[data-state="available"] div:last-child strong {color:#9be7c7}
+.frn-rrow[data-state="spent"] div:last-child strong {color:#ffc49c}
+.frn-window .frn-rrow h3 {color:#f5d89d;font-size:15px;margin-bottom:3px}
+.frn-rewards :focus-visible,.frn-sheet-panel summary:focus-visible {outline:2px solid currentColor;outline-offset:-2px}
+@container (max-width:680px) {
+  .frn-rrow {grid-template-columns:1fr;gap:8px}
+  .frn-rrow div:last-child {flex-direction:row;align-items:center;flex-wrap:wrap}
+}
+.frn-sheet-panel summary {cursor:pointer}
+.frn-sheet-perk {border-inline-start:2px solid #aa956a;padding:3px 8px;margin:7px 0;overflow-wrap:anywhere}
+.frn-sheet-perk p {margin:3px 0;line-height:1.4}
+.frn-sheet-perk .frn-balance {font-weight:600;font-size:12px}

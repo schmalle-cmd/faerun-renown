@@ -8,12 +8,18 @@ export function sheetRows(factions, ledger, actorId, usage = {}) {
     if (!points) return [];
     const rank = rankFor(points, f);
     const next = rank.next;
-    const benefits = rewardsFor(f, points).filter(p => p.unlocked)
+    const perks = rewardsFor(f, points);
+    const upcoming = perks.find(p=>!p.unlocked);
+    const preview = upcoming ? {
+      missing:upcoming.threshold-points,
+      titles:perks.filter(p=>p.threshold===upcoming.threshold).map(p=>p.title).join(', ')
+    } : null;
+    const benefits = perks.filter(p => p.unlocked)
       .map(perk => {
         const {title,description,tracked,usageLabel} = decorateBenefit(perk,usage,actorId,f.id);
         return tracked ? {title,description,usageLabel} : {title,description};
       });
-    return [{ benefits, name:f.name, points, rank:rank.title, next, nextTitle:rank.nextTitle, rankOrigin:rankOrigin(f),
+    return [{ id:f.id, preview, benefits, name:f.name, points, rank:rank.title, next, nextTitle:rank.nextTitle, rankOrigin:rankOrigin(f),
       progress: next === null ? 100 : Math.round(100 * (points-rank.threshold)/(next-rank.threshold)) }];
   }).sort((a,b) => b.points-a.points || a.name.localeCompare(b.name));
 }
@@ -35,6 +41,7 @@ export function registerSheetIntegration({ getFactions, getLedger, getUsage, sho
     const target = root.querySelector('section[data-tab="biography"], div[data-tab="biography"], [data-application-part="biography"], section[data-tab="bio"], div[data-tab="bio"]')
       ?? root.querySelector('.window-content');
     if (!target) return;
+    const expanded = new Set(Array.from(old?.querySelectorAll('details[open]')??[],node=>node.dataset.factionId));
     const panel = document.createElement('details');
     panel.className = 'frn-sheet-panel';
     panel.open = old?.open ?? true;
@@ -42,7 +49,7 @@ export function registerSheetIntegration({ getFactions, getLedger, getUsage, sho
       const el = document.createElement(tag); if (cls) el.className = cls;
       if (text !== undefined) el.textContent = text; return el;
     };
-    const header = create('summary','frn-sheet-heading','Faction Renown');
+    const header = create('summary','frn-sheet-heading','Fraktionsruf und Belohnungen');
     panel.append(header);
     if (!rows.length) panel.append(create('p','frn-sheet-empty','Noch kein Renown erworben.'));
     for (const row of rows) {
@@ -50,13 +57,18 @@ export function registerSheetIntegration({ getFactions, getLedger, getUsage, sho
       const body = create('div','frn-sheet-info');
       body.append(create('strong','',row.name), create('span','frn-sheet-rank',row.rank), create('small','',row.next === null ? 'Höchster Rang erreicht' : `Nächster: ${row.nextTitle} (${row.next} Renown)`));
       body.append(create('small','frn-rank-origin',row.rankOrigin));
+      if (row.preview) body.append(create('small','',`Noch ${row.preview.missing} Renown bis „${row.preview.titles}“`));
       if (row.benefits.length) {
         const list = create('details');
+        list.dataset.factionId = row.id;
+        list.open = expanded.has(row.id);
         list.append(create('summary', '', `Freigeschaltete Vorteile (${row.benefits.length}) · Einlösung über die SL`));
         for (const perk of row.benefits) {
-          list.append(create('strong', '', perk.title));
-          if (perk.usageLabel) list.append(create('div', '', perk.usageLabel));
-          list.append(create('p', '', perk.description));
+          const item = create('div','frn-sheet-perk');
+          item.append(create('strong', '', perk.title));
+          if (perk.usageLabel) item.append(create('div', 'frn-balance', perk.usageLabel));
+          item.append(create('p', '', perk.description));
+          list.append(item);
         }
         body.append(list);
       }

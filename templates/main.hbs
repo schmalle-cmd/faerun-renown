@@ -7,12 +7,66 @@
   </header>
   <nav class="frn-navigation" aria-label="Faerûn Renown Ansichten">
     <button type="button" class="{{#unless dashboardView}}frn-secondary{{/unless}}" data-action="showDashboard" aria-pressed="{{dashboardView}}"><i class="fa-solid fa-users"></i> Gruppenübersicht</button>
+    <button type="button" class="{{#unless rewardsView}}frn-secondary{{/unless}}" data-action="showRewards" aria-pressed="{{#if rewardsView}}true{{else}}false{{/if}}"><i class="fa-solid fa-gift"></i> Belohnungen</button>
     <button type="button" class="{{#unless managerView}}frn-secondary{{/unless}}" data-action="showManager" aria-pressed="{{managerView}}"><i class="fa-solid fa-shield-halved"></i> Fraktionsverwaltung</button>
     <button type="button" class="{{#unless groupView}}frn-secondary{{/unless}}" data-action="showGroup" aria-pressed="{{groupView}}"><i class="fa-solid fa-people-group"></i> Gruppenvergabe</button>
     <button type="button" class="frn-secondary" data-action="openQuests"><i class="fa-solid fa-scroll"></i> Aufträge</button>
     <button type="button" class="frn-secondary" data-action="openBackup"><i class="fa-solid fa-floppy-disk"></i> Sicherung</button>
   </nav>
-  {{#if dashboardView}}
+  {{#if rewardsView}}
+  {{#with browser}}
+  <section class="frn-panel frn-rewards" aria-label="Belohnungen">
+    <div class="frn-rbar">
+      <h2>Belohnungen</h2>
+      <button type="button" data-action="showRewards" data-scope="party" aria-pressed="{{#if catalog}}false{{else}}true{{/if}}" class="{{#if catalog}}frn-secondary{{/if}}">Gruppe</button>
+      <button type="button" data-action="showRewards" data-scope="catalog" aria-pressed="{{catalog}}" class="{{#unless catalog}}frn-secondary{{/unless}}">Katalog</button>
+      {{#unless catalog}}<button type="button" class="frn-secondary" data-action="toggleRewardScope">{{#if showAll}}Nur Spielercharaktere{{else}}Alle Charaktere anzeigen{{/if}}</button>{{/unless}}
+    </div>
+    <p class="frn-muted">{{#if catalog}}Vorschau aller individuellen und eigenen Profile ohne Verbrauchsdaten. Zum Einlösen in die Gruppe wechseln.{{else}}Fraktionen mit positivem Renown · {{#if showAll}}Alle Charaktere{{else}}Spielercharaktere{{/if}} · Gesperrte Vorteile zeigen den fehlenden Ruf.{{/if}}</p>
+    <div class="frn-rbar">
+      <input type="search" data-role="reward-query" aria-label="Belohnungen durchsuchen" value="{{query}}" placeholder="Name, Fraktion, Leistung oder Stichwort">
+      <button type="button" data-action="searchRewards">Suchen</button>
+      <button type="button" class="frn-secondary" data-action="clearRewards">Filter löschen</button>
+    </div>
+    <div class="frn-rfilters">
+      {{#unless catalog}}<label>Charakter<select data-reward-filter="actorId"><option value="">Alle</option>{{#each actors}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>{{/unless}}
+      <label>Fraktion<select data-reward-filter="factionId"><option value="">Alle</option>{{#each factions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label>Vorteilsart<select data-reward-filter="type"><option value="">Alle</option>{{#each types}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      <label>Nutzung<select data-reward-filter="mode"><option value="">Alle</option>{{#each modes}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+      {{#unless catalog}}<label>Status<select data-reward-filter="status"><option value="">Alle</option>{{#each statuses}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>{{/unless}}
+    </div>
+    <div class="frn-rbar frn-rcount">
+      <span role="status"><strong>{{total}} Treffer</strong>{{#unless catalog}} · Vor Statusfilter: {{counts.available}} verfügbar · {{counts.spent}} verbraucht · {{counts.locked}} gesperrt{{/unless}}</span>
+      <button type="button" class="frn-secondary" data-action="rewardPage" data-step="-1" aria-label="Vorherige Seite" {{#unless prev}}disabled{{/unless}}>‹</button>
+      <span>{{pageNumber}} / {{pages}}</span>
+      <button type="button" class="frn-secondary" data-action="rewardPage" data-step="1" aria-label="Nächste Seite" {{#unless next}}disabled{{/unless}}>›</button>
+    </div>
+    <div class="frn-rlist" tabindex="0" aria-label="Treffer">
+    {{#each items}}
+      <article class="frn-rrow" data-state="{{state}}">
+        <div>
+          <strong>{{#if actorId}}{{actorName}} · {{/if}}{{factionName}}</strong>
+          {{#if actorId}}<p>{{rank}} · {{points}} Renown</p>
+          <button type="button" class="frn-secondary" data-action="managePair" data-actor-id="{{actorId}}" data-faction-id="{{factionId}}">Verwalten</button>{{/if}}
+        </div>
+        <div>
+          <h3>{{title}}</h3>
+          <small>{{threshold}} Renown · {{type}} · {{cadence}}</small>
+          <p>{{description}}</p>
+        </div>
+        <div>
+          <strong>{{label}}</strong>
+          {{#if missing}}<p>Noch {{missing}} Renown</p>{{/if}}
+          {{#if tracked}}<p>{{used}} von {{usageLimit}} genutzt</p>{{/if}}
+          {{#if canUse}}<button type="button" data-action="changeBenefitUsage" data-usage-action="use" data-actor-id="{{actorId}}" data-faction-id="{{factionId}}" data-perk-id="{{id}}" aria-label="{{title}} für {{actorName}} einlösen">Einlösen</button>{{/if}}
+          {{#if canRestore}}<button type="button" class="frn-secondary" data-action="changeBenefitUsage" data-usage-action="restore" data-actor-id="{{actorId}}" data-faction-id="{{factionId}}" data-perk-id="{{id}}" aria-label="{{title}} für {{actorName}} zurücknehmen">+1 Nutzung</button>{{/if}}
+        </div>
+      </article>
+    {{else}}<p>Keine passenden Belohnungen. Filter löschen oder die Katalogvorschau öffnen.</p>{{/each}}
+    </div>
+  </section>
+  {{/with}}
+  {{else if dashboardView}}
   <section class="frn-panel frn-dashboard">
     <div class="frn-dashboard-head">
       <div><h2>Gruppenübersicht</h2><p class="frn-muted">Aktuelle Rangtitel, nächste Rangstufen, freigeschaltete Vorteile und verbleibende Nutzungen.</p></div>
@@ -204,7 +258,7 @@
         <p><span class="frn-legend-dot historical"></span> Zu diesem Zeitpunkt bereits aufgelöst</p>
         <p>Aus dem Wiki importierte Einträge sind zunächst <strong>ungeprüft</strong> – die Zugehörigkeit zur Kategorie beweist keine Aktivität im Jahr 1492.</p>
       </div>
-      <small class="frn-bottom-note">Version 0.6.0 · Spielleitungsansicht · Kein automatisches Ändern von Charakterwerten oder Inventaren</small>
+      <small class="frn-bottom-note">Spielleitungsansicht · Kein automatisches Ändern von Charakterwerten oder Inventaren</small>
     </aside>
   </div>
   {{/if}}

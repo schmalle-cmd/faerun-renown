@@ -252,3 +252,30 @@ for (const [id,limit] of [['faction-most-careful-order-of-skilled-smiths-and-met
   assert.equal(events.at(-1).amountGP,limit?180:undefined);
   assert.equal(events.at(-1).factionId,id);
 }
+
+const rewardActions=a.constructor.DEFAULT_OPTIONS.actions;
+store.set('ledger',{'a1::harpers':10});
+store.set('benefitUsage',{uses:{},history:[]});
+await rewardActions.showRewards.call(a);
+assert.ok(a.lastContext.rewardsView);
+const available=a.lastContext.browser.items.find(item=>item.canUse);
+assert.equal(available.actorId,'a1');
+Object.assign(target.dataset,{actorId:available.actorId,factionId:available.factionId,perkId:available.id,usageAction:'use'});
+dialog.input=async()=>({note:'Über Übersicht'});
+await redeem();
+assert.equal(a.lastContext.browser.counts.spent,1);
+target.dataset.usageAction='restore';
+dialog.input=async()=>({note:'Korrektur'});
+await redeem();
+assert.equal(a.lastContext.browser.counts.spent,0);
+await rewardActions.showRewards.call(a,null,{dataset:{scope:'catalog'}});
+assert.ok(a.lastContext.browser.catalog);
+await rewardActions.rewardPage.call(a,null,{dataset:{step:'1'}});
+assert.equal(a.lastContext.browser.pageNumber,2);
+await rewardActions.clearRewards.call(a);
+assert.equal(a.lastContext.browser.pageNumber,1);
+const dashboardScope=a.showAllCharacters;
+await rewardActions.showRewards.call(a,null,{dataset:{scope:'party'}});
+await rewardActions.toggleRewardScope.call(a);
+assert.equal(a.lastContext.browser.showAll,true);
+assert.equal(a.showAllCharacters,dashboardScope);

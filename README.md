@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — v0.8.4
+# Faerûn Renown · 1492 DR — v0.9.0
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -444,3 +444,22 @@ Keine Migration. Vorhandene Titel, Schwellen, IDs, Zähler und eigene Profile bl
 3. Bei Candlekeep das Forschungsdossier ohne Betragsfeld einlösen. Spielerbogen, Gruppenübersicht und Protokoll nach Neuladen und Backup-Import vergleichen.
 
 Offline unter Node 22 und Python 3 mit Foundry-Mocks geprüft. Live-Test steht aus.
+
+## v0.9.0 – Zentrale Belohnungsübersicht
+
+Die SL öffnet **Belohnungen** in der Hauptnavigation.
+
+- **Gruppe** zeigt für jede positive Renown-Beziehung Rang, aktuelle Leistungen und gesperrte Vorteile mit fehlenden Punkten. Standardmäßig erscheinen Spielercharaktere einschließlich offline geführter Figuren. „Alle Charaktere anzeigen“ gilt nur hier und ändert den Umfang des Abenteuer-Resets in der Gruppenübersicht nicht.
+- **Katalog** zeigt alle 268 Leistungen der 67 individuellen Standardprofile sowie eigene Profile. Lokale Profile ersetzen die jeweiligen Standards. Die Vorschau funktioniert ohne Charakter und Ruf. Generische Rangpfade erscheinen in der Gruppe, sobald Ruf vorhanden ist.
+- **Suche** mit Enter oder „Suchen“ auslösen. Mehrere Wörter müssen gemeinsam vorkommen. Name, Fraktion, Alias, Rang, Vorteil und Beschreibung werden berücksichtigt. Filter für Charakter, Fraktion, Vorteilsart, Nutzung und Status lassen sich kombinieren. Die drei Statuszahlen zählen vor dem Statusfilter. Pro Seite erscheinen höchstens 20 Treffer.
+- **Verfügbar** schließt dauerhafte Privilegien ein. „Einlösen“ und „+1 Nutzung“ verwenden bei begrenzten, freigeschalteten Leistungen die bestehenden SL-Dialoge samt Betragsprüfung und Protokoll. „Verwalten“ führt direkt zum passenden Charakter und zur Fraktion. Bei Rangverlust hat „Gesperrt“ Vorrang. Ein erneuter Aufstieg setzt den Verbrauch nicht zurück.
+- **Charakterbogen** zeigt die Titel der nächsten Belohnungsstufe und den fehlenden Ruf. Aufgeklappte Vorteile bleiben bei einer Aktualisierung des Modulpaneels offen. Die bisherige Sichtbarkeit und der Schreibschutz bleiben erhalten. Keine Migration oder neuen Welt-Einstellungen.
+
+### Live-Prüfung in Foundry 14 mit D&D5e 6.1.2
+
+1. Zwei Charaktere mit 1 und 10 Renown bei Harpers vergleichen. Nach „Recherche“ suchen und Status wechseln. Bei 1 Renown fehlen 9 Punkte zur Recherche und 2 zum ersten Vorteil.
+2. Bei 10 Renown die Recherche einlösen. Gruppenübersicht und Besitzerbogen kontrollieren. Unter „Verbraucht“ mit Begründung zurücknehmen. Eine abgebrochene Buchung darf nichts ändern.
+3. Im Katalog ohne Filter blättern und eigenes Profil kontrollieren. Die Vorschau enthält keine Buchungsschaltflächen. Im schmalen Fenster die Tastaturnavigation prüfen.
+4. Spieleranzeige deaktivieren und mit einem zweiten Nutzer prüfen. Gesperrte Titel gehören zur Vorschau, Buchungsnotizen bleiben aus dem Bogen ausgeblendet.
+
+Offline-Prüfung mit Node 22, Python 3, Foundry-Mocks und gerendertem Handlebars-Template. Live-Test steht aus.
