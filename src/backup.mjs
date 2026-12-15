@@ -1,7 +1,7 @@
 import {validateQuests} from './quests.mjs';
 import { validateMetadata, validateProfile } from './editor-data.mjs';
 import { VALID_ARCHETYPES, normaliseFaction } from './core.mjs';
-import { usageKey } from './usage.mjs';
+import { usageKey, usageDetails } from './usage.mjs';
 
 export const BACKUP_KEYS=['customFactions','factionOverrides','ledger','history','benefitUsage','campaignYear','showPlayerRenown','quests'];
 const copy=v=>JSON.parse(JSON.stringify(v));
@@ -35,7 +35,7 @@ export function validateBackup(input){
   const baseEvent=e=>{obj(e,'Historieneintrag');return {actorId:id(e.actorId,'Actor-ID'),factionId:factionId(e.factionId),when:date(e.when),gm:str(e.gm,300,'GM',false)};};
   result.history=arr(b.history,600,'Renown-Historie').map(e=>{const before=int(e.before,0,10000,'Vorher'),after=int(e.after,0,10000,'Nachher'),delta=int(e.delta,-10000,10000,'Änderung');if(after-before!==delta)fail('Inkonsistente Renown-Historie.');return {...baseEvent(e),before,after,delta,reason:str(e.reason,240,'Begründung',false),...(e.batchId!==undefined?{batchId:str(e.batchId,200,'Vorgangs-ID')}: {})};});
   if(version>=3){const u=obj(b.benefitUsage,'Verbrauchsdaten');for(const [key,r] of entries(u.uses,'Verbrauchszähler')){obj(r,'Verbrauchszähler');const actorId=id(r.actorId,'Actor-ID'),fid=factionId(r.factionId),perkId=id(r.perkId,'Vorteil-ID');if(key!==usageKey(actorId,fid,perkId))fail('Inkonsistenter Verbrauchsschlüssel.');result.benefitUsage.uses[key]={actorId,factionId:fid,perkId,count:int(r.count,1,100,'Verbrauch')};}
-    result.benefitUsage.history=arr(u.history,1000,'Verbrauchshistorie').map(e=>{if(!['use','restore','reset'].includes(e.action))fail('Ungültige Nutzungsaktion.');const before=int(e.before,0,100,'Vorher'),after=int(e.after,0,100,'Nachher');if((e.action==='use'&&after!==before+1)||(e.action==='restore'&&after!==before-1)||(e.action==='reset'&&after!==0))fail('Inkonsistente Verbrauchshistorie.');return {...baseEvent(e),perkId:id(e.perkId,'Vorteil-ID'),actorName:str(e.actorName??'',300,'Charaktername',false),factionName:str(e.factionName??'',150,'Fraktionsname',false),title:str(e.title,120,'Vorteilname'),action:e.action,before,after};});}
+    result.benefitUsage.history=arr(u.history,1000,'Verbrauchshistorie').map(e=>{if(!['use','restore','reset'].includes(e.action))fail('Ungültige Nutzungsaktion.');const before=int(e.before,0,100,'Vorher'),after=int(e.after,0,100,'Nachher');if((e.action==='use'&&after!==before+1)||(e.action==='restore'&&after!==before-1)||(e.action==='reset'&&after!==0))fail('Inkonsistente Verbrauchshistorie.');return {...baseEvent(e),...usageDetails(e,e.action),perkId:id(e.perkId,'Vorteil-ID'),actorName:str(e.actorName??'',300,'Charaktername',false),factionName:str(e.factionName??'',150,'Fraktionsname',false),title:str(e.title,120,'Vorteilname'),action:e.action,before,after};});}
   result.quests=version>=5?validateQuests(b.quests):[];
   return result;
 }

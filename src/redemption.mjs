@@ -1,0 +1,45 @@
+import {decorateBenefit} from './usage.mjs';
+import {rankFor} from './core.mjs';
+
+// Only unmodified campaign grants have a fixed funding ceiling.
+const grants = new Map([
+  ['adventurer-guild-waterdeep',250], ['order-gauntlet',200],
+  ['watchful-order',250], ['faction-church-of-tymora',300], ['wiki-a1b5d2ca947463',250]
+]);
+
+export function fundingLimit(faction,perk) {
+  if (faction.profile) return;
+  if (perk.id==='builtin-50') return grants.get(faction.id);
+  if (perk.id==='builtin-25' && ['adventurer-guild-waterdeep','wiki-a1b5d2ca947463'].includes(faction.id)) return 50;
+}
+
+const escape = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+
+export async function confirmRedemption({actor,faction,points,perk,action,usage}) {
+  const view = decorateBenefit(perk,usage,actor.id,faction.id);
+  const undo = action==='restore';
+  if (!(undo ? view.canRestore : view.canUse)) throw new Error('Diese Buchung ist nicht verfügbar.');
+  const cap = undo ? undefined : fundingLimit(faction,perk);
+  const label = undo ? 'Eine Nutzung zurücknehmen' : 'Einlösung bestätigen';
+  const content = `<p><strong>${escape(actor.name)} · ${escape(faction.name)}</strong><br>
+    ${escape(rankFor(points,faction).title)} · ${points} Renown</p>
+    <p><strong>${escape(perk.title)}</strong><br>${escape(perk.description)}</p>
+    <p>${escape(view.usageLabel)} · Danach ${view.remaining+(undo?1:-1)}/${view.usageLimit}</p>
+    ${cap ? `<label>Gewährter Betrag in GP (max. ${cap})<input name="amountGP" type="number" min="0.01" max="${cap}" step="0.01" required></label>` : ''}
+    <label>${undo?'Grund der Rücknahme (Pflichtfeld)':'Gewährte Leistung / Notiz (optional)'}
+    <textarea name="note" rows="3" maxlength="500" ${undo?'required':''}></textarea></label>
+    <small>Nur Protokollierung. Keine automatische Vergabe. Keine vertraulichen Angaben eintragen.</small>`;
+  const form = await foundry.applications.api.DialogV2.input({
+    window:{title:label}, content, ok:{label}, modal:true, rejectClose:false
+  });
+  if (!form) return null;
+  const note = String(form.note??'').trim();
+  if (undo && !note) throw new Error('Bitte die Rücknahme begründen.');
+  const details = note ? {note} : {};
+  if (cap) {
+    const amountGP = Number(form.amountGP);
+    if (!(amountGP>0 && amountGP<=cap)) throw new Error(`Betrag muss zwischen 0,01 und ${cap} GP liegen.`);
+    details.amountGP = amountGP;
+  }
+  return details;
+}

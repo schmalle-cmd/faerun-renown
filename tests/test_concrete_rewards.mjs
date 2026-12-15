@@ -22,7 +22,7 @@ for (const id of Object.keys(CONCRETE_PERKS)) {
     const row = sheetRows([faction], ledger, 'a')[0];
     const party = partyDashboard([actor], [faction], ledger).cards[0].factions[0];
     assert.equal(row.benefits.length, i+1);
-    assert.deepEqual(row.benefits, party.benefits.map(({title,description}) => ({title,description})));
+    assert.deepEqual(row.benefits, party.benefits.map(({title,description,tracked,usageLabel}) => tracked ? {title,description,usageLabel} : {title,description}));
     assert.match(row.benefits[i].description, /SL-Freigabe/);
     assert.equal(perks[i].id, 'builtin-'+threshold);
   }
@@ -36,7 +36,7 @@ const perk = rewardsFor(faction,50)[3];
 assert.equal(perk.usageMode,'once');
 const when = '2026-12-15T10:00:00.000Z';
 const meta = {actorId:'a',factionId:faction.id,perk,action:'use',when,gm:'SL',actorName:actor.name,factionName:faction.name};
-const benefitUsage = changeUsage({},meta);
+const benefitUsage = changeUsage({},{...meta,details:{amountGP:180.25,note:'Expedition'}});
 assert.equal(resetAdventure(benefitUsage,['a'],()=>perk).count,0);
 const source = {customFactions:[],factionOverrides:{},ledger:{['a::'+faction.id]:25},history:[],
   benefitUsage,campaignYear:1492,showPlayerRenown:true,quests:[]};
@@ -49,3 +49,14 @@ for (const points of [25,50]) {
 }
 assert.throws(()=>changeUsage(restored.benefitUsage,{...meta,actorId:'b'}), /verbraucht/);
 console.log('PASS: concrete rewards, sheet, dashboard, overrides and restored grant');
+assert.equal(restored.benefitUsage.history[0].amountGP,180.25);
+assert.equal(restored.benefitUsage.history[0].note,'Expedition');
+const projected = sheetRows([faction],{['b::'+faction.id]:50},'b',restored.benefitUsage)[0].benefits[3];
+assert.match(projected.usageLabel,/0\/1 verfügbar/);
+assert.equal(projected.note,undefined);
+assert.equal(projected.amountGP,undefined);
+for (const invalid of [{amountGP:-1},{amountGP:0.001},{amountGP:'10'},{note:'x'.repeat(501)}]) {
+  const copy = structuredClone(backup);
+  Object.assign(copy.benefitUsage.history[0], invalid);
+  assert.throws(()=>validateBackup(copy));
+}

@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — v0.8.0
+# Faerûn Renown · 1492 DR — v0.8.1
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -289,7 +289,7 @@ Die folgenden 13 der 67 Einzelprofile enthalten je vier konkrete Homebrew-Vortei
 | Jewelers’ Guild | Prüftisch | Werkstatttermin | Rohstoffeinkauf | Meisterband |
 | House Amcathra | Stallvorrecht | Reisepferd | Reisebeihilfe | Patronage |
 
-Bisher waren etwa die Leihgrenze der Abenteurergilde (10 GP), die Schriftrolle Grad 1 und der Werkstatttag bereits konkret. Wachkontakte, Fürsprache und Patronage ließen den Umfang häufig offen. Jetzt zeigt die Fraktionsansicht die Konditionen, die Gruppenübersicht die freigeschalteten Leistungen samt Zählern und der Charakterbogen die freigeschalteten Texte ohne Verbrauchsstatus. Eigene Profiltexte werden damit bei aktivierter Spieleranzeige auch für Besitzer sichtbar. SL-Notizen gehören nicht in diese Texte.
+Bisher waren etwa die Leihgrenze der Abenteurergilde (10 GP), die Schriftrolle Grad 1 und der Werkstatttag bereits konkret. Wachkontakte, Fürsprache und Patronage ließen den Umfang häufig offen. Jetzt zeigt die Fraktionsansicht die Konditionen, die Gruppenübersicht die freigeschalteten Leistungen samt Zählern und der Charakterbogen die freigeschalteten Texte mit Verbrauchsstatus ab v0.8.1. Eigene Profiltexte werden damit bei aktivierter Spieleranzeige auch für Besitzer sichtbar. SL-Notizen gehören nicht in diese Texte.
 
 - **Privilegien** gelten ab dem nötigen Rang ohne Zähler. Die SL entscheidet stets über Verfügbarkeit und Einlösung.
 - **Gefallen** gelten einmal pro Abenteuer, etwa 10 % auf einen Schmuckrohstoffeinkauf mit höchstens 10 GP Ersparnis ohne Kombination. Den Wegkundigen der Emerald Enclave setzt die SL separat nach jeder Reise zurück.
@@ -300,10 +300,30 @@ Keine Migration. Eigene Profile haben Vorrang. Bestehende Verbrauchseinträge bl
 
 ### Prüfung in einer Foundry-14-Testwelt mit D&D5e 6.1.2
 
-1. Welt und Modul sichern. Im Foundry-Setup unter Zusatzmodule aktualisieren und die Version 0.8.0 prüfen.
+1. Welt und Modul sichern. Im Foundry-Setup unter Zusatzmodule aktualisieren und die installierte Version prüfen.
 2. Harpers bei 1, 3, 10, 25 und 50 prüfen. Rangtitel, Chat-Sichtbarkeit und Freischaltungen in Einzelansicht, Gruppe und Biografie vergleichen. Mit Besitzer, fremdem Spieler und deaktivierter Spieleranzeige gegenprüfen.
 3. Gildenleihe und Reisebegleitung verbrauchen. Abenteuer zurücksetzen. Nur die Leihe sollte wieder verfügbar sein. Reise manuell zurücksetzen.
 4. Expeditionsfonds buchen, Rang senken, wieder aufsteigen und Backup exportieren und in der Testwelt zurückspielen. Fonds bleibt verbraucht. Keine Änderung an Inventar oder Geld.
 5. Eigenes Profil im Editor speichern und erneut öffnen. Texte und Limits müssen in allen Ansichten Vorrang haben.
 
 Offline geprüft mit Node 22 und Python 3 einschließlich Katalog, Editor, Backup und Foundry-Mock. Live-Rendering und Mehrbenutzerbetrieb stehen aus.
+
+## v0.8.1 – Einlösungen und Verbrauchsprotokoll
+
+1. In der Fraktionsansicht oder Gruppenübersicht **Einlösen** wählen. Charakter, Fraktion, Rang, Leistung und Restkontingent prüfen. Bei Bedarf die tatsächlich gewährte Leistung in der Notiz festhalten (maximal 500 Zeichen). In Welt-Einstellungen und Backups keine Geheimnisse hinterlegen.
+2. Für die sieben Zuschüsse der unveränderten Standardprofile den gewährten Betrag in GP eintragen (bis zu zwei Nachkommastellen). Es gelten die jeweiligen Obergrenzen von 50 bis 300 GP. Auch eine Teilförderung verbraucht eine ganze Nutzung. Bei eigenen Profilen gilt der eigene Text, Beträge dort in der Notiz erfassen.
+3. Erst nach bestätigter Speicherung die Leistung am Spieltisch gewähren. Gold, Inventar, Effekte und Rezepte bleiben unverändert. **+1 Nutzung bestätigen** erfordert einen Grund und erzeugt eine Gegenbuchung. Bei manuellen Reisegefallen etwa „Neue Reise“ eintragen.
+4. Die Gruppenübersicht zeigt die letzten 100 Vorgänge mit Datum, SL und Details. Die Historie behält bis zu 1.000 Vorgänge. Verbrauchszähler bleiben unabhängig davon erhalten. Auf dem Charakterbogen erscheinen ausschließlich freigeschaltete Vorteile mit Restkontingent, ohne Notizen, Beträge aus dem Protokoll oder Bedienelemente.
+
+Keine Migration. Backup-Schema 5 enthält optionale Felder für Betrag und Notiz. Alte Sicherungen bleiben lesbar. Ein Restore ersetzt den Stand vollständig. Schema 1 und 2 enthalten keine Verbrauchszähler. Vor einem Import den aktuellen Stand sichern.
+
+Mehrere SL sollten Buchungen abstimmen. Änderungen während des Dialogs führen nach lokaler Synchronisation zum Abbruch. Der lokale Stand wird nach dem Schreiben kontrolliert. Gleichzeitige Schreibzugriffe verschiedener Clients sind nicht atomar.
+
+### Live-Prüfung in einer Testwelt
+
+- Gilde bei 50 Renown öffnen, Expeditionsfonds abbrechen, 251 GP ablehnen lassen, danach 180 GP mit Notiz bestätigen. Verlauf und Spielerbogen nach Neuladen vergleichen.
+- Abenteuerwechsel und Rangverlust mit Wiederaufstieg testen. Der Fonds bleibt verbraucht. Fehlbuchung mit Grund zurücknehmen und den Gegenposten prüfen.
+- Zwei SL öffnen denselben Dialog. Die erste bucht, die zweite bestätigt nach der Synchronisation. Die zweite Buchung muss abgewiesen werden.
+- Sicherung exportieren und in der Testwelt zurückspielen. Betrag, Notiz, Zähler und Zuordnung prüfen.
+
+Automatische Prüfungen laufen unter Node 22 und Python 3 mit Foundry-Mocks. Live-Prüfung von v0.8.1 steht aus.

@@ -17,7 +17,22 @@ export function decorateBenefit(perk,state,actorId,factionId){
     usageLabel:tracked?`${remaining}/${policy.usageLimit} verfügbar · ${USAGE_MODES[policy.usageMode]}`:USAGE_MODES.permanent};
 }
 const withHistory=(state,uses,events)=>({uses,history:[...(state?.history??[]),...events].slice(-1000)});
-export function changeUsage(state,{actorId,factionId,perk,action,when,gm,actorName,factionName}){
+// Shared by the live ledger and the schema-5 backup reader.
+export function usageDetails({note,amountGP},action) {
+  const details = {};
+  if (note !== undefined) {
+    if (typeof note !== 'string' || note.length>500) throw new Error('Ungültige Notiz (max. 500 Zeichen).');
+    if (note.trim()) details.note = note.trim();
+  }
+  if (amountGP !== undefined) {
+    if (action !== 'use' || !Number.isFinite(amountGP) || amountGP<=0 || Number(amountGP.toFixed(2))!==amountGP)
+      throw new Error('Ungültiger GP-Betrag. Höchstens zwei Nachkommastellen.');
+    details.amountGP = amountGP;
+  }
+  return details;
+}
+
+export function changeUsage(state,{actorId,factionId,perk,action,when,gm,actorName,factionName,details={}}){
   if(!actorId||!factionId||!perk?.id)throw new Error('Vorteil nicht gefunden.');
   const view=decorateBenefit(perk,state,actorId,factionId);
   if(!view.tracked)throw new Error('Dieser Vorteil hat keinen Verbrauchszähler.');
@@ -27,7 +42,7 @@ export function changeUsage(state,{actorId,factionId,perk,action,when,gm,actorNa
   const key=usageKey(actorId,factionId,perk.id), count=view.used+(action==='use'?1:-1);
   const uses={...(state?.uses??{})};
   if(count===0)delete uses[key];else uses[key]={actorId,factionId,perkId:perk.id,count};
-  const event={actorId,factionId,perkId:perk.id,actorName,factionName,title:perk.title,action,before:view.used,after:count,when,gm};
+  const event={...usageDetails(details,action),actorId,factionId,perkId:perk.id,actorName,factionName,title:perk.title,action,before:view.used,after:count,when,gm};
   return withHistory(state,uses,[event]);
 }
 // Only reset records whose CURRENT policy is adventure (including currently locked benefits).

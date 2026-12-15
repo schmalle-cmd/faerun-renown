@@ -1,14 +1,18 @@
+import {decorateBenefit} from './usage.mjs';
 import { rankFor, rankOrigin, rewardsFor } from './core.mjs';
 
 // Read-only projection of the existing world ledger, not duplicate Actor data.
-export function sheetRows(factions, ledger, actorId) {
+export function sheetRows(factions, ledger, actorId, usage = {}) {
   return factions.flatMap(f => {
     const points = Math.max(0, Math.trunc(Number(ledger[`${actorId}::${f.id}`]) || 0));
     if (!points) return [];
     const rank = rankFor(points, f);
     const next = rank.next;
     const benefits = rewardsFor(f, points).filter(p => p.unlocked)
-      .map(({title, description}) => ({title, description}));
+      .map(perk => {
+        const {title,description,tracked,usageLabel} = decorateBenefit(perk,usage,actorId,f.id);
+        return tracked ? {title,description,usageLabel} : {title,description};
+      });
     return [{ benefits, name:f.name, points, rank:rank.title, next, nextTitle:rank.nextTitle, rankOrigin:rankOrigin(f),
       progress: next === null ? 100 : Math.round(100 * (points-rank.threshold)/(next-rank.threshold)) }];
   }).sort((a,b) => b.points-a.points || a.name.localeCompare(b.name));
@@ -19,14 +23,14 @@ export function canSeeSheet(actor, user, showPlayers) {
     (user?.isGM || (showPlayers && actor.isOwner));
 }
 
-export function registerSheetIntegration({ getFactions, getLedger, showPlayers }) {
+export function registerSheetIntegration({ getFactions, getLedger, getUsage, showPlayers }) {
   const open = new Map();
   const asElement = value => value?.querySelector ? value : value?.[0];
   function update(app, root) {
     const actor = app.actor ?? app.document;
     const old = root.querySelector('.frn-sheet-panel');
     if (!canSeeSheet(actor, game.user, showPlayers())) { old?.remove(); return; }
-    const rows = sheetRows(getFactions(), getLedger(), actor.id);
+    const rows = sheetRows(getFactions(), getLedger(), actor.id, getUsage());
     // Prefer a biography tab/part. No modifications to the actual biography data.
     const target = root.querySelector('section[data-tab="biography"], div[data-tab="biography"], [data-application-part="biography"], section[data-tab="bio"], div[data-tab="bio"]')
       ?? root.querySelector('.window-content');
@@ -50,7 +54,9 @@ export function registerSheetIntegration({ getFactions, getLedger, showPlayers }
         const list = create('details');
         list.append(create('summary', '', `Freigeschaltete Vorteile (${row.benefits.length}) · Einlösung über die SL`));
         for (const perk of row.benefits) {
-          list.append(create('strong', '', perk.title), create('p', '', perk.description));
+          list.append(create('strong', '', perk.title));
+          if (perk.usageLabel) list.append(create('div', '', perk.usageLabel));
+          list.append(create('p', '', perk.description));
         }
         body.append(list);
       }
