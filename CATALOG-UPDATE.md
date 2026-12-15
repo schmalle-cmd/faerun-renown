@@ -40,3 +40,6 @@ Separate, nachvollziehbare Metadaten-Inferenz und Adels-Fortbestandsannahme für
 
 ### v0.6.4 – Katalogmetadaten und Scanner-Korrektur
 1.144 Overlay-Einträge aus dem übermittelten CSV-Bericht, davon 1.069 Typ- und 258 Regionszuordnungen sowie 7 als Kampagnenannahme gekennzeichnete Adels-Fortbestände. 55 bisherige explizite Quellenbelege bleiben unverändert. Mehrdeutige Regionen sperren die Adelsannahme nicht mehr. Leere Endfelder und Feldnamen werden nicht als Untergangshinweise gewertet. Neue Cache-Version und gezielter Adelsscan (Vorschau). Die restlichen 398 neu erkannten Adelshäuser sind weiter ungeprüft; Datumshinweise sind kein automatischer kanonischer Beleg. Kein Austausch des Seed-/Wiki-Katalogs und keine Änderung gespeicherter Renown-Daten.
+
+## v0.6.5
+315 Fortbestandsannahmen aus dem gezielten Adelsscan (davon 308 neu). 90 gescannte Familien mit Konflikten bleiben ungeprüft. 1.156 Metadaten-Overlay-Einträge insgesamt; sämtliche bisherigen Felder erhalten. Quell-CSV und lokale Prüfliste sind nicht Teil des Modulpakets. Keine neuen historischen Quellenbelege, keine Änderung von IDs, Basiskatalogen oder Weltdaten.

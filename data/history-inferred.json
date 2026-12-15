@@ -3,7 +3,8 @@
     "name": "Adarbrent",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Adarbrent"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Adarbrent",
+    "nobleContinuity": true
   },
   "wiki-6860f93f6801b1": {
     "name": "Adjudicators",
@@ -40,7 +41,8 @@
     "name": "Agundar",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Agundar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Agundar",
+    "nobleContinuity": true
   },
   "wiki-01dc1047846cd8": {
     "name": "Akash (house)",
@@ -60,7 +62,8 @@
   "wiki-6dd5c483040fb9": {
     "name": "Alastrarra",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Alastrarra"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Alastrarra",
+    "nobleContinuity": true
   },
   "wiki-3c79869bf995bd": {
     "name": "Albrath",
@@ -70,7 +73,8 @@
   "wiki-b995d9f00377c5": {
     "name": "Aldimer",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Aldimer"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Aldimer",
+    "nobleContinuity": true
   },
   "wiki-fb5e1c648cb54d": {
     "name": "Alleviators",
@@ -91,7 +95,8 @@
   "wiki-28a2c991c01474": {
     "name": "Amarthen",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Amarthen"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Amarthen",
+    "nobleContinuity": true
   },
   "wiki-a1835e6c695570": {
     "name": "Ambershield",
@@ -103,18 +108,21 @@
     "name": "Amcathra",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Amcathra"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Amcathra",
+    "nobleContinuity": true
   },
   "wiki-eb320d86852090": {
     "name": "Ammakyl",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ammakyl"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ammakyl",
+    "nobleContinuity": true
   },
   "wiki-a86012511168a2": {
     "name": "Ampner",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ampner"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ampner",
+    "nobleContinuity": true
   },
   "wiki-b34d3e11c8bf83": {
     "name": "Amskar's army",
@@ -135,7 +143,8 @@
     "name": "Anteos",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Anteos"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Anteos",
+    "nobleContinuity": true
   },
   "wiki-7842a06475d1c4": {
     "name": "Aquarian",
@@ -162,7 +171,8 @@
     "name": "Argent",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Argent"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Argent",
+    "nobleContinuity": true
   },
   "wiki-fea4da9efffb7d": {
     "name": "Argent Legion",
@@ -214,7 +224,8 @@
     "name": "Artemel",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Artemel"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Artemel",
+    "nobleContinuity": true
   },
   "wiki-b629932b04c12b": {
     "name": "Ashen Order",
@@ -231,7 +242,8 @@
     "name": "Assumbar",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Assumbar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Assumbar",
+    "nobleContinuity": true
   },
   "wiki-baf85c79df3995": {
     "name": "Astorians",
@@ -241,12 +253,14 @@
   "wiki-bce00c4e195104": {
     "name": "Auglamyr",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Auglamyr"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Auglamyr",
+    "nobleContinuity": true
   },
   "wiki-5ae4dba436bff4": {
     "name": "Aumar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Aumar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Aumar",
+    "nobleContinuity": true
   },
   "wiki-02853dd920a254": {
     "name": "Axe of Mirabar",
@@ -262,7 +276,8 @@
   "wiki-be96d851349121": {
     "name": "Balathorp",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Balathorp"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Balathorp",
+    "nobleContinuity": true
   },
   "wiki-595250023d065c": {
     "name": "Bannerless Legion",
@@ -277,12 +292,14 @@
   "wiki-0dc19fd9bd1821": {
     "name": "Baraedin",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baraedin"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Baraedin",
+    "nobleContinuity": true
   },
   "wiki-5a5c96fbce7626": {
     "name": "Barelder",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Barelder"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Barelder",
+    "nobleContinuity": true
   },
   "wiki-f3b8e99b26ecf0": {
     "name": "Barodal chaka",
@@ -292,7 +309,8 @@
   "wiki-c996bf72b1d755": {
     "name": "Battlebar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Battlebar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Battlebar",
+    "nobleContinuity": true
   },
   "wiki-585e4099f50194": {
     "name": "Bear-Tooth tribe",
@@ -308,7 +326,8 @@
     "name": "Belabranta",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belabranta"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belabranta",
+    "nobleContinuity": true
   },
   "wiki-43a5c9171f8d9f": {
     "name": "Belark",
@@ -338,18 +357,21 @@
   "wiki-af4434bf8f011f": {
     "name": "Bellas",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bellas"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bellas",
+    "nobleContinuity": true
   },
   "wiki-fecd7d35c5c0bc": {
     "name": "Belorgan",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belorgan"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belorgan",
+    "nobleContinuity": true
   },
   "wiki-0ef6e6e96dba3c": {
     "name": "Belt (family)",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belt_(family)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Belt_(family)",
+    "nobleContinuity": true
   },
   "wiki-0f1d51d63b059d": {
     "name": "Benaral chaka",
@@ -364,12 +386,14 @@
   "wiki-35b3d8976bd05b": {
     "name": "Bentillail",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bentillail"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bentillail",
+    "nobleContinuity": true
   },
   "wiki-bffaca2a534012": {
     "name": "Beutaleen'dal",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Beutaleen'dal"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Beutaleen'dal",
+    "nobleContinuity": true
   },
   "wiki-d602ddc580a3bd": {
     "name": "Bhuklyn",
@@ -449,23 +473,27 @@
   "wiki-9201bb89c996f0": {
     "name": "Blacktree",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blacktree"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Blacktree",
+    "nobleContinuity": true
   },
   "wiki-6f700385988790": {
     "name": "Bladesemmer",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bladesemmer"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bladesemmer",
+    "nobleContinuity": true
   },
   "wiki-cf1eed0408f3f2": {
     "name": "Bleth",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bleth"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bleth",
+    "nobleContinuity": true
   },
   "wiki-4653700c8ace82": {
     "name": "Bleyshar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bleyshar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bleyshar",
+    "nobleContinuity": true
   },
   "wiki-e8fde281fbe5b8": {
     "name": "Blood Axe Smashers",
@@ -535,7 +563,8 @@
   "wiki-73ca89a9a8cbd5": {
     "name": "Boldtalon",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Boldtalon"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Boldtalon",
+    "nobleContinuity": true
   },
   "wiki-f98649b41be03b": {
     "name": "Bounty Hunters of Cavus Dun",
@@ -555,7 +584,8 @@
   "wiki-20b8e33c3a8ab0": {
     "name": "Bracegauntlet",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bracegauntlet"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Bracegauntlet",
+    "nobleContinuity": true
   },
   "wiki-cf03a8704cc5a1": {
     "name": "Braeder Merchant Collective",
@@ -565,7 +595,8 @@
   "wiki-6483a48951e5f6": {
     "name": "Braerwinter",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Braerwinter"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Braerwinter",
+    "nobleContinuity": true
   },
   "wiki-dc3cf7b574a3b7": {
     "name": "Braethar",
@@ -611,13 +642,15 @@
     "name": "Brokengulf",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brokengulf"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brokengulf",
+    "nobleContinuity": true
   },
   "wiki-4c7b2916980ab7": {
     "name": "Brossfeather",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brossfeather"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Brossfeather",
+    "nobleContinuity": true
   },
   "wiki-5bc79a9d1afdb0": {
     "name": "Brotherhood of Light",
@@ -678,7 +711,8 @@
   "wiki-5e97dd74606c1d": {
     "name": "Caladanter",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Caladanter"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Caladanter",
+    "nobleContinuity": true
   },
   "wiki-8ddff6cf1ab22c": {
     "name": "Calauth",
@@ -689,7 +723,8 @@
     "name": "Caldwell",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Caldwell"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Caldwell",
+    "nobleContinuity": true
   },
   "wiki-2a59446a4c7f8c": {
     "name": "Callidyrr dragoons",
@@ -699,7 +734,8 @@
   "wiki-15fe6865954b33": {
     "name": "Cambridge",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cambridge"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cambridge",
+    "nobleContinuity": true
   },
   "wiki-3f415b70ab867d": {
     "name": "Camel Corps",
@@ -724,7 +760,8 @@
   "wiki-19cb1a6c5b053b": {
     "name": "Cathone",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cathone"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cathone",
+    "nobleContinuity": true
   },
   "wiki-36f3e7712f3a9b": {
     "name": "Cavaliers of the Ever-Changing Truth",
@@ -1305,7 +1342,8 @@
     "name": "Cragsmere",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cragsmere"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cragsmere",
+    "nobleContinuity": true
   },
   "wiki-e82d7bba03219e": {
     "name": "Craumerdaun",
@@ -1315,7 +1353,8 @@
   "wiki-0718f1e6bc89f7": {
     "name": "Creth",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Creth"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Creth",
+    "nobleContinuity": true
   },
   "wiki-ab38c11a4d8528": {
     "name": "Crimmor Guard",
@@ -1331,7 +1370,8 @@
     "name": "Crommor",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Crommor"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Crommor",
+    "nobleContinuity": true
   },
   "wiki-c06265dda8a757": {
     "name": "Crones of Thanatos",
@@ -1392,7 +1432,8 @@
   "wiki-652022587fad2c": {
     "name": "Cyric (family)",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cyric_(family)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cyric_(family)",
+    "nobleContinuity": true
   },
   "wiki-6fa49429475e77": {
     "name": "Cyric's Legion",
@@ -1417,7 +1458,8 @@
   "wiki-866f66fd8dc4a8": {
     "name": "Dagohnlar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dagohnlar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dagohnlar",
+    "nobleContinuity": true
   },
   "wiki-24918101e65ab4": {
     "name": "Dale Wind Troubadours",
@@ -1427,17 +1469,20 @@
   "wiki-1d4307dca71cad": {
     "name": "Daradusk",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daradusk"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daradusk",
+    "nobleContinuity": true
   },
   "wiki-053834e80d8c3a": {
     "name": "Daramos",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daramos"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daramos",
+    "nobleContinuity": true
   },
   "wiki-5164077b9ea650": {
     "name": "Dargren",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dargren"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dargren",
+    "nobleContinuity": true
   },
   "wiki-3ea2207bdf8ec8": {
     "name": "Dark Dagger",
@@ -1472,7 +1517,8 @@
   "wiki-67dc04f17022ac": {
     "name": "Daudil Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daudil_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Daudil_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-3481bc115ae9a6": {
     "name": "Dauntinghorn",
@@ -1483,7 +1529,8 @@
   "wiki-d3be53acc20294": {
     "name": "De La Sunya",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/De_La_Sunya"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/De_La_Sunya",
+    "nobleContinuity": true
   },
   "wiki-dc96f47eddc236": {
     "name": "Dead Rats",
@@ -1509,7 +1556,8 @@
   "wiki-b3b6c0242f2eed": {
     "name": "Demaz Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Demaz_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Demaz_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-7e6646109525aa": {
     "name": "Desert Fire",
@@ -1519,7 +1567,8 @@
   "wiki-b38c53fa6cb00d": {
     "name": "DeSheers",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/DeSheers"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/DeSheers",
+    "nobleContinuity": true
   },
   "wiki-ae38bb148e0ad7": {
     "name": "Destroyers",
@@ -1540,7 +1589,8 @@
     "name": "Dezlentyr",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dezlentyr"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dezlentyr",
+    "nobleContinuity": true
   },
   "wiki-361f385c5698fa": {
     "name": "Dhaeraowathila",
@@ -1550,7 +1600,8 @@
   "wiki-43bd3311bc216d": {
     "name": "Dheolur",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dheolur"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dheolur",
+    "nobleContinuity": true
   },
   "wiki-b8f19e43db0fc7": {
     "name": "Diamond Legion",
@@ -1595,7 +1646,8 @@
     "name": "Dlusker",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dlusker"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dlusker",
+    "nobleContinuity": true
   },
   "wiki-496ad528ad054f": {
     "name": "DMI Incorporated",
@@ -1656,7 +1708,8 @@
   "wiki-379497c0321566": {
     "name": "Dree",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dree"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Dree",
+    "nobleContinuity": true
   },
   "wiki-3424748b58a12e": {
     "name": "Dulkaster and Sons",
@@ -1671,12 +1724,14 @@
   "wiki-80afb71727e3a4": {
     "name": "Durinbold",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Durinbold"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Durinbold",
+    "nobleContinuity": true
   },
   "wiki-548b44d8b1b738": {
     "name": "Durlarven Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Durlarven_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Durlarven_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-b4b436135658f7": {
     "name": "Durothil",
@@ -1692,12 +1747,14 @@
     "name": "Eagleshield",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eagleshield"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eagleshield",
+    "nobleContinuity": true
   },
   "wiki-971cb9bbd5db40": {
     "name": "Ealoeth",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ealoeth"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ealoeth",
+    "nobleContinuity": true
   },
   "wiki-cc5af64b8148f7": {
     "name": "Ear Seekers",
@@ -1712,7 +1769,8 @@
   "wiki-5ac121902e943b": {
     "name": "Echorn",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Echorn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Echorn",
+    "nobleContinuity": true
   },
   "wiki-abf65f0ccf77da": {
     "name": "Efead",
@@ -1723,7 +1781,8 @@
     "name": "Eirontalar",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eirontalar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eirontalar",
+    "nobleContinuity": true
   },
   "wiki-9415e51410fd05": {
     "name": "El Ahimar",
@@ -1758,24 +1817,28 @@
   "wiki-4c38ca1a79bde5": {
     "name": "Eldermore",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eldermore"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eldermore",
+    "nobleContinuity": true
   },
   "wiki-9261b963b5266d": {
     "name": "Elethlim Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Elethlim_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Elethlim_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-c478c2950ade69": {
     "name": "Eltan (family)",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eltan_(family)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eltan_(family)",
+    "nobleContinuity": true
   },
   "wiki-1fed7fe8bbc8d5": {
     "name": "Eltorchul",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eltorchul"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eltorchul",
+    "nobleContinuity": true
   },
   "wiki-51286cf571e3e5": {
     "name": "Elves of Cormanthor",
@@ -1785,18 +1848,21 @@
   "wiki-c32cca737aaa69": {
     "name": "Emmarask",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Emmarask"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Emmarask",
+    "nobleContinuity": true
   },
   "wiki-11fd7ca8c6bf86": {
     "name": "Emmerdin",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Emmerdin"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Emmerdin",
+    "nobleContinuity": true
   },
   "wiki-25585faeb4ee8e": {
     "name": "Emveolstone",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Emveolstone"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Emveolstone",
+    "nobleContinuity": true
   },
   "wiki-1fc7b150fe431d": {
     "name": "Eradsari",
@@ -1812,7 +1878,8 @@
     "name": "Estelmer",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Estelmer"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Estelmer",
+    "nobleContinuity": true
   },
   "wiki-10f167f479e239": {
     "name": "Eternal Brigade",
@@ -1837,7 +1904,8 @@
   "wiki-5b5cd8e53d3582": {
     "name": "Evendusk",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Evendusk"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Evendusk",
+    "nobleContinuity": true
   },
   "wiki-1d29bf4509a5b4": {
     "name": "Evereskan tomb guardian",
@@ -1848,7 +1916,8 @@
   "wiki-fe611bde10c695": {
     "name": "Everet",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Everet"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Everet",
+    "nobleContinuity": true
   },
   "wiki-5ec4c6648fd0e8": {
     "name": "Everwatch Knights",
@@ -1858,7 +1927,8 @@
   "wiki-93d5af1c6f9633": {
     "name": "Exeltis",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Exeltis"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Exeltis",
+    "nobleContinuity": true
   },
   "wiki-70dd7688dc9c52": {
     "name": "Eye of Justice",
@@ -1888,7 +1958,8 @@
   "wiki-b32f6976a193fb": {
     "name": "Falanae",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Falanae"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Falanae",
+    "nobleContinuity": true
   },
   "wiki-e85a80f6b2d71a": {
     "name": "Fallen Justice",
@@ -1903,7 +1974,8 @@
   "wiki-2f2e54f0a3d260": {
     "name": "Farrowbrace",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Farrowbrace"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Farrowbrace",
+    "nobleContinuity": true
   },
   "wiki-287abffaa6bab8": {
     "name": "Farthing Custom & Trade",
@@ -2009,22 +2081,26 @@
   "wiki-7a7e4b0145bda7": {
     "name": "Flass",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flass"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flass",
+    "nobleContinuity": true
   },
   "wiki-935c3d5fba7777": {
     "name": "Fleetwood",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fleetwood"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Fleetwood",
+    "nobleContinuity": true
   },
   "wiki-8d997e33248529": {
     "name": "Flermeer",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flermeer"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Flermeer",
+    "nobleContinuity": true
   },
   "wiki-1d42fe4b6f389e": {
     "name": "Floshin",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Floshin"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Floshin",
+    "nobleContinuity": true
   },
   "wiki-10f6ac327b9d0f": {
     "name": "Flotilla of DEATH",
@@ -2071,7 +2147,8 @@
   "wiki-496744f235ba1d": {
     "name": "Foulweather",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Foulweather"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Foulweather",
+    "nobleContinuity": true
   },
   "wiki-b72a9d1a59109a": {
     "name": "Four Anchors House",
@@ -2081,7 +2158,8 @@
   "wiki-d675b766b97f14": {
     "name": "Foxmantle",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Foxmantle"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Foxmantle",
+    "nobleContinuity": true
   },
   "wiki-43db3c07920eff": {
     "name": "Freedom Riders",
@@ -2124,12 +2202,14 @@
   "wiki-844242f566ba1a": {
     "name": "Ghastkill",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ghastkill"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ghastkill",
+    "nobleContinuity": true
   },
   "wiki-8e987befb603d9": {
     "name": "Gheldieg",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gheldieg"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gheldieg",
+    "nobleContinuity": true
   },
   "wiki-1dd543115708b7": {
     "name": "Ghost Swords (militia)",
@@ -2150,12 +2230,14 @@
     "name": "Gist",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gist"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gist",
+    "nobleContinuity": true
   },
   "wiki-f3b3ab81b9a3be": {
     "name": "Glarmeir",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Glarmeir"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Glarmeir",
+    "nobleContinuity": true
   },
   "wiki-1a5a73da6632d2": {
     "name": "Glimmertree House",
@@ -2185,7 +2267,8 @@
   "wiki-0e9a122c135528": {
     "name": "Goldsword",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Goldsword"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Goldsword",
+    "nobleContinuity": true
   },
   "wiki-660c84c6dd1932": {
     "name": "Gost",
@@ -2273,17 +2356,20 @@
     "name": "Gulderhorn",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gulderhorn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gulderhorn",
+    "nobleContinuity": true
   },
   "wiki-9647e3c4c99a30": {
     "name": "Gultoss",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gultoss"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gultoss",
+    "nobleContinuity": true
   },
   "wiki-f3b74f633c35af": {
     "name": "Gunder",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gunder"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gunder",
+    "nobleContinuity": true
   },
   "wiki-d77ab64f45712a": {
     "name": "Gundwynd",
@@ -2300,12 +2386,14 @@
     "name": "Guthmere",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guthmere"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Guthmere",
+    "nobleContinuity": true
   },
   "wiki-0ef1495ae6342d": {
     "name": "Gwaelon",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gwaelon"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gwaelon",
+    "nobleContinuity": true
   },
   "wiki-ba761f7aefddea": {
     "name": "Gwarlor chaka",
@@ -2315,7 +2403,8 @@
   "wiki-51c4a46526ccc8": {
     "name": "Gyrlond",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gyrlond"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Gyrlond",
+    "nobleContinuity": true
   },
   "wiki-a65f7a5f2e02c3": {
     "name": "Haedi",
@@ -2330,7 +2419,8 @@
   "wiki-d526a979a5147c": {
     "name": "Haladavar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Haladavar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Haladavar",
+    "nobleContinuity": true
   },
   "wiki-cbdd52c51a99a8": {
     "name": "Halanthor",
@@ -2385,7 +2475,8 @@
   "wiki-ac5cea7762f41b": {
     "name": "Handragon",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Handragon"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Handragon",
+    "nobleContinuity": true
   },
   "wiki-5c865a4d625daa": {
     "name": "Harbingers of Ixthul",
@@ -2415,23 +2506,27 @@
   "wiki-b756a7709378b3": {
     "name": "Hawkdragon",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawkdragon"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawkdragon",
+    "nobleContinuity": true
   },
   "wiki-981a2b1f36754f": {
     "name": "Hawklin",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawklin"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawklin",
+    "nobleContinuity": true
   },
   "wiki-8b1c1b68f1573d": {
     "name": "Hawkwinter",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawkwinter"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawkwinter",
+    "nobleContinuity": true
   },
   "wiki-a542b1ffda92d6": {
     "name": "Hawkynfleur",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawkynfleur"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hawkynfleur",
+    "nobleContinuity": true
   },
   "wiki-cff6fa40ac47c2": {
     "name": "Headless Serpent, Secret Venom",
@@ -2467,7 +2562,8 @@
   "wiki-b369171043af64": {
     "name": "Hethcanter (family)",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hethcanter_(family)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hethcanter_(family)",
+    "nobleContinuity": true
   },
   "wiki-a1b8ac63d833dd": {
     "name": "High Forest scout",
@@ -2483,7 +2579,8 @@
     "name": "Hiilgauntlet",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hiilgauntlet"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hiilgauntlet",
+    "nobleContinuity": true
   },
   "wiki-bc804c1b68f94f": {
     "name": "Hillsfar Rogues' Guild",
@@ -2499,12 +2596,14 @@
     "name": "Hlath (family)",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hlath_(family)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hlath_(family)",
+    "nobleContinuity": true
   },
   "wiki-3347aa8045dd00": {
     "name": "Hlombur",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hlombur"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hlombur",
+    "nobleContinuity": true
   },
   "wiki-37f52b3527ef8b": {
     "name": "Hoktant chaka",
@@ -2529,7 +2628,8 @@
   "wiki-2bc4e82daf0242": {
     "name": "Homurr Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Homurr_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Homurr_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-06800f660f39f6": {
     "name": "Horde of the Wastes",
@@ -2583,7 +2683,8 @@
     "name": "House Belek'tyr",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Belek'tyr"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Belek'tyr",
+    "nobleContinuity": true
   },
   "wiki-0f19d7980a16d2": {
     "name": "House Bron'tej",
@@ -2607,19 +2708,22 @@
     "name": "House Druu'giir",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Druu'giir"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Druu'giir",
+    "nobleContinuity": true
   },
   "wiki-88f154c32e87ac": {
     "name": "House Duskryn",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Duskryn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Duskryn",
+    "nobleContinuity": true
   },
   "wiki-42d164c7a10c92": {
     "name": "House Elec'thil",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Elec'thil"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Elec'thil",
+    "nobleContinuity": true
   },
   "wiki-d47d0e172b1685": {
     "name": "House Everhate",
@@ -2642,31 +2746,36 @@
     "name": "House Godeep",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Godeep"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Godeep",
+    "nobleContinuity": true
   },
   "wiki-abfe0be368eeaa": {
     "name": "House H'kar",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_H'kar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_H'kar",
+    "nobleContinuity": true
   },
   "wiki-9d875be841b4c2": {
     "name": "House Higure",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Higure"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Higure",
+    "nobleContinuity": true
   },
   "wiki-831e51a10d067b": {
     "name": "House Hrost Ulu'ar",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Hrost_Ulu'ar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Hrost_Ulu'ar",
+    "nobleContinuity": true
   },
   "wiki-feb268e49cd79e": {
     "name": "House Hun'ett",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Hun'ett"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Hun'ett",
+    "nobleContinuity": true
   },
   "wiki-efad0c8ea3ab23": {
     "name": "House Jaelre",
@@ -2678,13 +2787,15 @@
     "name": "House Maevret",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Maevret"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Maevret",
+    "nobleContinuity": true
   },
   "wiki-6828de8c47a847": {
     "name": "House Masq'il'yr",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Masq'il'yr"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Masq'il'yr",
+    "nobleContinuity": true
   },
   "wiki-0f1cc060dd5693": {
     "name": "House Melarn (Menzoberranzan)",
@@ -2696,13 +2807,15 @@
     "name": "House Millithor",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Millithor"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Millithor",
+    "nobleContinuity": true
   },
   "wiki-f20b5953e20002": {
     "name": "House Mlin'thobbyn",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Mlin'thobbyn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Mlin'thobbyn",
+    "nobleContinuity": true
   },
   "wiki-be898d4dc229c8": {
     "name": "House Nasadra",
@@ -2720,7 +2833,8 @@
     "name": "House Nurbonnis",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Nurbonnis"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Nurbonnis",
+    "nobleContinuity": true
   },
   "wiki-2fcc69b28f0d2a": {
     "name": "House of Dilvanthor",
@@ -2771,13 +2885,15 @@
     "name": "House Ousstyl (Menzoberranzan)",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Ousstyl_(Menzoberranzan)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Ousstyl_(Menzoberranzan)",
+    "nobleContinuity": true
   },
   "wiki-a2e21762500270": {
     "name": "House S'sril",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_S'sril"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_S'sril",
+    "nobleContinuity": true
   },
   "wiki-394820921a0e2e": {
     "name": "House Serrat",
@@ -2788,7 +2904,8 @@
     "name": "House Shadalun",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Shadalun"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Shadalun",
+    "nobleContinuity": true
   },
   "wiki-707138bcf193fe": {
     "name": "House Srune'Lett",
@@ -2806,7 +2923,8 @@
     "name": "House T'orgh",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_T'orgh"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_T'orgh",
+    "nobleContinuity": true
   },
   "wiki-054e5eaf35b820": {
     "name": "House Teken'duis",
@@ -2823,13 +2941,15 @@
     "name": "House Thaeyalla",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Thaeyalla"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Thaeyalla",
+    "nobleContinuity": true
   },
   "wiki-d1c5ff70f913db": {
     "name": "House Tuin'Tarl",
     "archetype": "noble",
     "region": "Menzoberranzan",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Tuin'Tarl"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Tuin'Tarl",
+    "nobleContinuity": true
   },
   "wiki-ccff3dc5bba679": {
     "name": "House Uoswiir",
@@ -2862,7 +2982,8 @@
   "wiki-24c331b6ff4552": {
     "name": "Huntcrown",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Huntcrown"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Huntcrown",
+    "nobleContinuity": true
   },
   "wiki-d0724374ff4c07": {
     "name": "Hunters of Vengeance",
@@ -2872,28 +2993,33 @@
   "wiki-4248392a8665a5": {
     "name": "Huntingdown",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Huntingdown"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Huntingdown",
+    "nobleContinuity": true
   },
   "wiki-10cb5a505e1e3f": {
     "name": "Huntinghorn",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Huntinghorn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Huntinghorn",
+    "nobleContinuity": true
   },
   "wiki-b17b49d8856f93": {
     "name": "Husteem",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Husteem"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Husteem",
+    "nobleContinuity": true
   },
   "wiki-2d586ce8b94888": {
     "name": "Hyraken",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hyraken"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hyraken",
+    "nobleContinuity": true
   },
   "wiki-566fe60d856395": {
     "name": "Ibryiil",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ibryiil"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ibryiil",
+    "nobleContinuity": true
   },
   "wiki-81b2981cdac53a": {
     "name": "Ice Troll lodge",
@@ -2908,12 +3034,14 @@
   "wiki-7fef1c719102ac": {
     "name": "Idogyr",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Idogyr"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Idogyr",
+    "nobleContinuity": true
   },
   "wiki-305ca2f06b24b1": {
     "name": "Ildacer Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ildacer_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ildacer_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-12fb94ad016fcd": {
     "name": "Ilitul",
@@ -2930,7 +3058,8 @@
     "name": "Ilvastarr",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ilvastarr"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ilvastarr",
+    "nobleContinuity": true
   },
   "wiki-29b85fa3e0a7a0": {
     "name": "Ilzimmer",
@@ -2962,12 +3091,14 @@
   "wiki-b237af7194e2bd": {
     "name": "Indemmer",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Indemmer"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Indemmer",
+    "nobleContinuity": true
   },
   "wiki-2a2307610acda7": {
     "name": "Indesm",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Indesm"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Indesm",
+    "nobleContinuity": true
   },
   "wiki-d77e5d324ff1e1": {
     "name": "Industrious Brothers and Sisters of Carpentry, Cabinetry, Puppetry, and Toymaking",
@@ -2982,13 +3113,15 @@
   "wiki-484908caad9d31": {
     "name": "Irithyl",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Irithyl"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Irithyl",
+    "nobleContinuity": true
   },
   "wiki-6526d4d5a6cb38": {
     "name": "Irlingstar",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Irlingstar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Irlingstar",
+    "nobleContinuity": true
   },
   "wiki-43e8d9d056c86c": {
     "name": "Iron Collar Band",
@@ -3018,7 +3151,8 @@
   "wiki-d8dbc6535b6bbd": {
     "name": "Isterin",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Isterin"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Isterin",
+    "nobleContinuity": true
   },
   "wiki-28e776dd1e454d": {
     "name": "Jaipur chaka",
@@ -3034,12 +3168,14 @@
     "name": "Jardeth",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jardeth"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jardeth",
+    "nobleContinuity": true
   },
   "wiki-b1fd089d7528ac": {
     "name": "Jarthoon",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jarthoon"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jarthoon",
+    "nobleContinuity": true
   },
   "wiki-65684a5326c23f": {
     "name": "Jathlet",
@@ -3049,13 +3185,15 @@
   "wiki-eab5b296362d85": {
     "name": "Jedea",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jedea"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jedea",
+    "nobleContinuity": true
   },
   "wiki-9342865214b401": {
     "name": "Jhansczil",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jhansczil"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Jhansczil",
+    "nobleContinuity": true
   },
   "wiki-4e9f48e551adb2": {
     "name": "Jhasinnar Sodality",
@@ -3090,7 +3228,8 @@
   "wiki-a62096b338cef6": {
     "name": "Karn",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Karn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Karn",
+    "nobleContinuity": true
   },
   "wiki-27e16f83743f0b": {
     "name": "Kashik",
@@ -3110,22 +3249,26 @@
   "wiki-6d7638a02656cc": {
     "name": "Kendrick",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kendrick"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kendrick",
+    "nobleContinuity": true
   },
   "wiki-5015d5a4fe89a7": {
     "name": "Keskrel",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Keskrel"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Keskrel",
+    "nobleContinuity": true
   },
   "wiki-cb6d435b5c268b": {
     "name": "Kimball",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kimball"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kimball",
+    "nobleContinuity": true
   },
   "wiki-310bef459f0694": {
     "name": "Kincaid",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kincaid"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kincaid",
+    "nobleContinuity": true
   },
   "wiki-253601d40ac8f9": {
     "name": "Kirinar",
@@ -3240,7 +3383,8 @@
     "name": "Kormallis",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kormallis"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Kormallis",
+    "nobleContinuity": true
   },
   "wiki-3eb527cc3c3228": {
     "name": "Korrunhel Dynasty",
@@ -3282,7 +3426,8 @@
     "name": "Lanngolyn",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lanngolyn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lanngolyn",
+    "nobleContinuity": true
   },
   "wiki-e7fbc22d5a6c49": {
     "name": "Lar & Sons Imports",
@@ -3302,7 +3447,8 @@
   "wiki-231f1f927c22d5": {
     "name": "Leorduin",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Leorduin"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Leorduin",
+    "nobleContinuity": true
   },
   "wiki-e9ada57e3c111e": {
     "name": "Lightfingers",
@@ -3313,7 +3459,8 @@
     "name": "Linnacker",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Linnacker"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Linnacker",
+    "nobleContinuity": true
   },
   "wiki-daf418c8fe3462": {
     "name": "Lionshield Coster",
@@ -3323,7 +3470,8 @@
   "wiki-97e1e6f08b782f": {
     "name": "Liontower",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Liontower"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Liontower",
+    "nobleContinuity": true
   },
   "wiki-b9f5fcccc7dd02": {
     "name": "Literate Brotherhood",
@@ -3339,7 +3487,8 @@
   "wiki-3bb51e94b3d41d": {
     "name": "Lobilyn",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lobilyn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lobilyn",
+    "nobleContinuity": true
   },
   "wiki-cab918c2a3a4f6": {
     "name": "Lockkeepers",
@@ -3355,12 +3504,14 @@
   "wiki-1f4e9cf1b10445": {
     "name": "Longbottle",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Longbottle"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Longbottle",
+    "nobleContinuity": true
   },
   "wiki-fa91ff43d75934": {
     "name": "Longbrooke",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Longbrooke"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Longbrooke",
+    "nobleContinuity": true
   },
   "wiki-a8731395620380": {
     "name": "Lord's Men",
@@ -3375,7 +3526,8 @@
   "wiki-827f73eb38a46d": {
     "name": "Loroun",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Loroun"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Loroun",
+    "nobleContinuity": true
   },
   "wiki-fad420ef166be5": {
     "name": "Lostafinga",
@@ -3395,7 +3547,8 @@
   "wiki-053a457062e7fe": {
     "name": "Lurian",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lurian"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Lurian",
+    "nobleContinuity": true
   },
   "wiki-38e2c9b62e054d": {
     "name": "Maces of Elversult",
@@ -3405,12 +3558,14 @@
   "wiki-f5692442c23789": {
     "name": "MacIntyre",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/MacIntyre"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/MacIntyre",
+    "nobleContinuity": true
   },
   "wiki-e5ec5176618df3": {
     "name": "Maendellyn",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Maendellyn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Maendellyn",
+    "nobleContinuity": true
   },
   "wiki-fb55d663f257a7": {
     "name": "Maerklos",
@@ -3448,7 +3603,8 @@
   "wiki-e4049aae218339": {
     "name": "Malgath",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Malgath"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Malgath",
+    "nobleContinuity": true
   },
   "wiki-2cba8fcec87053": {
     "name": "Mallyth",
@@ -3463,7 +3619,8 @@
   "wiki-6e73225f66c390": {
     "name": "Maluradek",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Maluradek"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Maluradek",
+    "nobleContinuity": true
   },
   "wiki-f107074f51e8c1": {
     "name": "Malveen",
@@ -3485,7 +3642,8 @@
     "name": "Manthar",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Manthar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Manthar",
+    "nobleContinuity": true
   },
   "wiki-c9946dcbc125b0": {
     "name": "Many Long Arms",
@@ -3506,7 +3664,8 @@
     "name": "Margaster",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Margaster"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Margaster",
+    "nobleContinuity": true
   },
   "wiki-920e24b7b14e53": {
     "name": "Marhana Shipping",
@@ -3521,7 +3680,8 @@
   "wiki-81d19339c4a4cf": {
     "name": "Marliir",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Marliir"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Marliir",
+    "nobleContinuity": true
   },
   "wiki-c58548904b929b": {
     "name": "Marsember Watch",
@@ -3537,12 +3697,14 @@
     "name": "Massalan",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Massalan"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Massalan",
+    "nobleContinuity": true
   },
   "wiki-c2d305b2e881a7": {
     "name": "Mathlin",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mathlin"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mathlin",
+    "nobleContinuity": true
   },
   "wiki-45e87f8d444812": {
     "name": "Mazewalker",
@@ -3553,7 +3715,8 @@
     "name": "Melshimber",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Melshimber"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Melshimber",
+    "nobleContinuity": true
   },
   "wiki-9dda84877ee4c6": {
     "name": "Merchant houses of Ravens Bluff",
@@ -3583,7 +3746,8 @@
   "wiki-9a52eb0c80c718": {
     "name": "Merendil",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Merendil"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Merendil",
+    "nobleContinuity": true
   },
   "wiki-0bebf1e18f6574": {
     "name": "Mier Clan",
@@ -3593,7 +3757,8 @@
   "wiki-bdd3fc8f88b486": {
     "name": "Mindosel Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mindosel_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mindosel_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-c0625d3bcff5b7": {
     "name": "Mindulgulph Mercenary Company",
@@ -3603,12 +3768,14 @@
   "wiki-99a9b96d042c6c": {
     "name": "Minstrelwish",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Minstrelwish"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Minstrelwish",
+    "nobleContinuity": true
   },
   "wiki-8bd0d7fa5bee25": {
     "name": "Mirandor Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mirandor_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mirandor_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-7b9fe50472580a": {
     "name": "Mischiefmaker",
@@ -3623,12 +3790,14 @@
   "wiki-06ce64fac20078": {
     "name": "Mistwind",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mistwind"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mistwind",
+    "nobleContinuity": true
   },
   "wiki-2b46b943e3662d": {
     "name": "Mithertul",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mithertul"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Mithertul",
+    "nobleContinuity": true
   },
   "wiki-3974eed622ab3f": {
     "name": "Mithril Legion",
@@ -3648,7 +3817,8 @@
   "wiki-e2caa2e596ecc5": {
     "name": "Monthor",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Monthor"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Monthor",
+    "nobleContinuity": true
   },
   "wiki-0e0ad06cdd8ca7": {
     "name": "Moon Daggers",
@@ -3663,7 +3833,8 @@
   "wiki-c031e95c714008": {
     "name": "Moonbrace",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moonbrace"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moonbrace",
+    "nobleContinuity": true
   },
   "wiki-26e4fd1fd78f7b": {
     "name": "Moonclaws",
@@ -3673,7 +3844,8 @@
   "wiki-bf69d26da26b84": {
     "name": "Moonglow (family)",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moonglow_(family)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moonglow_(family)",
+    "nobleContinuity": true
   },
   "wiki-83d8c12241ed5f": {
     "name": "Moonstar (family)",
@@ -3684,7 +3856,8 @@
   "wiki-0141398c0ed3ab": {
     "name": "Moorland",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moorland"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Moorland",
+    "nobleContinuity": true
   },
   "wiki-2cccdc3097b14b": {
     "name": "Morada Topolino",
@@ -3694,7 +3867,8 @@
   "wiki-d0552ffba1b497": {
     "name": "Morn",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Morn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Morn",
+    "nobleContinuity": true
   },
   "wiki-33e541129f682b": {
     "name": "Morvaeril",
@@ -3752,7 +3926,8 @@
   "wiki-e7cbacb3e4dd63": {
     "name": "Nalander",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nalander"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nalander",
+    "nobleContinuity": true
   },
   "wiki-ae7d988d8e9f04": {
     "name": "Nallojal",
@@ -3763,12 +3938,14 @@
     "name": "Nandar",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nandar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nandar",
+    "nobleContinuity": true
   },
   "wiki-8c8f6a4d3adf5c": {
     "name": "Naskurl",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Naskurl"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Naskurl",
+    "nobleContinuity": true
   },
   "wiki-4773da426edf58": {
     "name": "Naug-orls",
@@ -3788,13 +3965,15 @@
   "wiki-374a00d0fc7297": {
     "name": "Nemrin",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nemrin"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nemrin",
+    "nobleContinuity": true
   },
   "wiki-4df5600755cf4f": {
     "name": "Nesher",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nesher"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nesher",
+    "nobleContinuity": true
   },
   "wiki-3f5aaaffb70ef7": {
     "name": "Nethertide Horde",
@@ -3805,7 +3984,8 @@
     "name": "Neverember",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Neverember"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Neverember",
+    "nobleContinuity": true
   },
   "wiki-efb37cb3b3582a": {
     "name": "Neverwinter Guard",
@@ -3815,7 +3995,8 @@
   "wiki-bc747ab72859b7": {
     "name": "Ni'Tessine",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ni'Tessine"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ni'Tessine",
+    "nobleContinuity": true
   },
   "wiki-9b53ea4240a50f": {
     "name": "Night Brigade",
@@ -3845,12 +4026,14 @@
   "wiki-ab99cef10c8b53": {
     "name": "Nlossae",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nlossae"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nlossae",
+    "nobleContinuity": true
   },
   "wiki-6c2b4a64d3f063": {
     "name": "Norwood",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Norwood"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Norwood",
+    "nobleContinuity": true
   },
   "wiki-353dc6558cbd05": {
     "name": "Nyaril",
@@ -3860,13 +4043,15 @@
   "wiki-6d8e19087b6064": {
     "name": "Nyntynel",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nyntynel"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Nyntynel",
+    "nobleContinuity": true
   },
   "wiki-b491031068d3de": {
     "name": "Oberon (family)",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Oberon_(family)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Oberon_(family)",
+    "nobleContinuity": true
   },
   "wiki-d7a548c591f892": {
     "name": "Olaundran",
@@ -3886,12 +4071,14 @@
   "wiki-ce30e4c06577d6": {
     "name": "Olyrnn",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Olyrnn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Olyrnn",
+    "nobleContinuity": true
   },
   "wiki-3de264f69c422e": {
     "name": "Onsil",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Onsil"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Onsil",
+    "nobleContinuity": true
   },
   "wiki-5be3175d158856": {
     "name": "Oracles of the Moon",
@@ -4033,12 +4220,14 @@
   "wiki-6d5ceecc8e906e": {
     "name": "Ormitar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ormitar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ormitar",
+    "nobleContinuity": true
   },
   "wiki-c44c291a9c03d1": {
     "name": "Ormynd",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ormynd"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ormynd",
+    "nobleContinuity": true
   },
   "wiki-3b84bf66aa452c": {
     "name": "Ornwindsea",
@@ -4053,7 +4242,8 @@
   "wiki-65fe3b3f64cfdf": {
     "name": "Ortauré",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ortaur%C3%A9"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ortaur%C3%A9",
+    "nobleContinuity": true
   },
   "wiki-c4b5d76b608826": {
     "name": "Orthodox Church of Oghma",
@@ -4073,17 +4263,20 @@
   "wiki-1a353d1e2160ee": {
     "name": "Paeral",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Paeral"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Paeral",
+    "nobleContinuity": true
   },
   "wiki-eca548ec16dc29": {
     "name": "Paerindon",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Paerindon"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Paerindon",
+    "nobleContinuity": true
   },
   "wiki-21876f9ab57812": {
     "name": "Paertrover",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Paertrover"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Paertrover",
+    "nobleContinuity": true
   },
   "wiki-60b5828e0bbe0e": {
     "name": "Paladins of Velen",
@@ -4093,7 +4286,8 @@
   "wiki-604c1acf8417d6": {
     "name": "Palraedinor",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Palraedinor"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Palraedinor",
+    "nobleContinuity": true
   },
   "wiki-4348bb544ca3dd": {
     "name": "Panthras Procuring",
@@ -4119,7 +4313,8 @@
   "wiki-d522ca32707d26": {
     "name": "Pemberton",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Pemberton"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Pemberton",
+    "nobleContinuity": true
   },
   "wiki-e43397b23faf85": {
     "name": "Perfectone Mercantile",
@@ -4135,23 +4330,27 @@
     "name": "Phaulkon",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phaulkon"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phaulkon",
+    "nobleContinuity": true
   },
   "wiki-9dd909c1661014": {
     "name": "Phelaniityr",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phelaniityr"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phelaniityr",
+    "nobleContinuity": true
   },
   "wiki-8ac20e068099b0": {
     "name": "Phull",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phull"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phull",
+    "nobleContinuity": true
   },
   "wiki-a7da751ee6352a": {
     "name": "Phylund",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phylund"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Phylund",
+    "nobleContinuity": true
   },
   "wiki-af2bea1f1c379e": {
     "name": "Piiradost",
@@ -4200,7 +4399,8 @@
     "name": "Provoss",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Provoss"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Provoss",
+    "nobleContinuity": true
   },
   "wiki-7926ae638cd90f": {
     "name": "Purple Dragon Highknights",
@@ -4225,7 +4425,8 @@
   "wiki-ca677dbf5bdade": {
     "name": "Pursenose",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Pursenose"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Pursenose",
+    "nobleContinuity": true
   },
   "wiki-b56d7a6af34291": {
     "name": "Pursuers of Pure Knowledge",
@@ -4235,22 +4436,26 @@
   "wiki-2b4ba83d808da8": {
     "name": "Quallem",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Quallem"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Quallem",
+    "nobleContinuity": true
   },
   "wiki-2259aa7485836e": {
     "name": "Queens' Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Queens'_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Queens'_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-96ed547dbc3957": {
     "name": "Quelemter",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Quelemter"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Quelemter",
+    "nobleContinuity": true
   },
   "wiki-6d137e44c74957": {
     "name": "Rallyhorn",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rallyhorn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rallyhorn",
+    "nobleContinuity": true
   },
   "wiki-f5c32e8eb4970a": {
     "name": "Ramedaran Brotherhood",
@@ -4260,7 +4465,8 @@
   "wiki-74b6025b19be38": {
     "name": "Raphiel",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Raphiel"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Raphiel",
+    "nobleContinuity": true
   },
   "wiki-00e4f6a99549f1": {
     "name": "Rashemaar berserkers",
@@ -4275,13 +4481,15 @@
   "wiki-2a2bbb153aeb2e": {
     "name": "Ravensgar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ravensgar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ravensgar",
+    "nobleContinuity": true
   },
   "wiki-70103a02e1505c": {
     "name": "Ravenshade",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ravenshade"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ravenshade",
+    "nobleContinuity": true
   },
   "wiki-e9b93c9df7ab58": {
     "name": "Raventree",
@@ -4297,7 +4505,8 @@
   "wiki-d2f674cdf64912": {
     "name": "Rayburton",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rayburton"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rayburton",
+    "nobleContinuity": true
   },
   "wiki-2caa672f238a5a": {
     "name": "Red Brigade",
@@ -4358,7 +4567,8 @@
   "wiki-f6e6f08e732d82": {
     "name": "Rewen",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rewen"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rewen",
+    "nobleContinuity": true
   },
   "wiki-173c96ef72e72d": {
     "name": "Riders in Red Cloaks",
@@ -4378,7 +4588,8 @@
   "wiki-46a429c673ae0e": {
     "name": "Riker",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Riker"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Riker",
+    "nobleContinuity": true
   },
   "wiki-c3a299982928be": {
     "name": "Ripped Gut",
@@ -4388,7 +4599,8 @@
   "wiki-2783a598ec2c2d": {
     "name": "Riturba",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Riturba"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Riturba",
+    "nobleContinuity": true
   },
   "wiki-2f216c0f12a1fb": {
     "name": "Riverborn",
@@ -4403,13 +4615,15 @@
   "wiki-7730b4cf10cdd8": {
     "name": "Roaringhorn (house)",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Roaringhorn_(house)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Roaringhorn_(house)",
+    "nobleContinuity": true
   },
   "wiki-5b0670ddf4e453": {
     "name": "Roaringhorn (Waterdeep)",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Roaringhorn_(Waterdeep)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Roaringhorn_(Waterdeep)",
+    "nobleContinuity": true
   },
   "wiki-a25bdbc8bca813": {
     "name": "Rogues of Tilverton",
@@ -4420,7 +4634,8 @@
     "name": "Rosznar",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rosznar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rosznar",
+    "nobleContinuity": true
   },
   "wiki-96123f2c7a822a": {
     "name": "Rot Grubs",
@@ -4451,7 +4666,8 @@
   "wiki-20ea35b471ed44": {
     "name": "Sahdein",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sahdein"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sahdein",
+    "nobleContinuity": true
   },
   "wiki-aaf298e3001d13": {
     "name": "Salicur chaka",
@@ -4473,7 +4689,8 @@
     "name": "Sashenstar",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sashenstar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sashenstar",
+    "nobleContinuity": true
   },
   "wiki-274780f415bb41": {
     "name": "Scar Company",
@@ -4489,7 +4706,8 @@
   "wiki-3c78866f7bec1e": {
     "name": "Scatterstars",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scatterstars"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scatterstars",
+    "nobleContinuity": true
   },
   "wiki-0d054c3a59cd3d": {
     "name": "Scepters",
@@ -4514,7 +4732,8 @@
   "wiki-5c814651a30dc8": {
     "name": "Scoril",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scoril"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Scoril",
+    "nobleContinuity": true
   },
   "wiki-4f59162eb3674a": {
     "name": "Scoured Legion",
@@ -4539,7 +4758,8 @@
   "wiki-2ef0efad7f8899": {
     "name": "Seasilver",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seasilver"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Seasilver",
+    "nobleContinuity": true
   },
   "wiki-eff7f6ef0128fb": {
     "name": "Seeds of Cultivation",
@@ -4554,7 +4774,8 @@
   "wiki-6055b906d49c51": {
     "name": "Selorn",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Selorn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Selorn",
+    "nobleContinuity": true
   },
   "wiki-787f12c47777a8": {
     "name": "Selvetargtlin",
@@ -4606,7 +4827,8 @@
     "name": "Shadowdusk",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shadowdusk"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shadowdusk",
+    "nobleContinuity": true
   },
   "wiki-f08965a2329424": {
     "name": "Shadoweirs",
@@ -4627,7 +4849,8 @@
   "wiki-b8750e15a7e550": {
     "name": "Shaeremae",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shaeremae"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shaeremae",
+    "nobleContinuity": true
   },
   "wiki-aa0190fa9b720f": {
     "name": "Sharwomen",
@@ -4638,7 +4861,8 @@
     "name": "Shattershield",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shattershield"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Shattershield",
+    "nobleContinuity": true
   },
   "wiki-57e573d69b6b8e": {
     "name": "Shield of Iriaebor",
@@ -4711,7 +4935,8 @@
   "wiki-096c3a759533fe": {
     "name": "Siirist",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Siirist"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Siirist",
+    "nobleContinuity": true
   },
   "wiki-64e0666db93694": {
     "name": "Silent Helpers",
@@ -4732,12 +4957,14 @@
   "wiki-351a09b195cbba": {
     "name": "Silver (half-elf house)",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_(half-elf_house)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_(half-elf_house)",
+    "nobleContinuity": true
   },
   "wiki-c4cceffaa8932f": {
     "name": "Silver (human house)",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_(human_house)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silver_(human_house)",
+    "nobleContinuity": true
   },
   "wiki-379d29209e125a": {
     "name": "Silver ladies",
@@ -4782,12 +5009,14 @@
   "wiki-84bd37b1d15655": {
     "name": "Silverhorn",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silverhorn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silverhorn",
+    "nobleContinuity": true
   },
   "wiki-1142689b8d294b": {
     "name": "Silvermace",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silvermace"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silvermace",
+    "nobleContinuity": true
   },
   "wiki-df87ebb8b6a6f8": {
     "name": "Silvermaid",
@@ -4798,12 +5027,14 @@
     "name": "Silvershield",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silvershield"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silvershield",
+    "nobleContinuity": true
   },
   "wiki-ee932e9da653b8": {
     "name": "Silversword",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silversword"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Silversword",
+    "nobleContinuity": true
   },
   "wiki-9c2b54f30feed0": {
     "name": "Silvertor",
@@ -4824,7 +5055,8 @@
   "wiki-08ca9df6279494": {
     "name": "Sinaran",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sinaran"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Sinaran",
+    "nobleContinuity": true
   },
   "wiki-71926c0197f88f": {
     "name": "Sindarian",
@@ -4875,7 +5107,8 @@
   "wiki-7115548c169218": {
     "name": "Skatterhawk",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Skatterhawk"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Skatterhawk",
+    "nobleContinuity": true
   },
   "wiki-c63283ca401065": {
     "name": "Skeletal Finger",
@@ -4890,7 +5123,8 @@
   "wiki-75ac60e5b2b42b": {
     "name": "Skyhawk",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Skyhawk"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Skyhawk",
+    "nobleContinuity": true
   },
   "wiki-866f00a20c61ab": {
     "name": "Skyriders of Aglandar",
@@ -4916,7 +5150,8 @@
     "name": "Snome",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Snome"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Snome",
+    "nobleContinuity": true
   },
   "wiki-73c070d37a1d36": {
     "name": "Snow Tiger lodge",
@@ -4926,7 +5161,8 @@
   "wiki-368f6a12b4e8b6": {
     "name": "Soargyl",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Soargyl"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Soargyl",
+    "nobleContinuity": true
   },
   "wiki-bc85ef6b4f9dab": {
     "name": "Society of Creative Castle Design and Construction",
@@ -4956,7 +5192,8 @@
   "wiki-a91f8db84e643c": {
     "name": "Spurbright",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Spurbright"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Spurbright",
+    "nobleContinuity": true
   },
   "wiki-4f11e79b5888c6": {
     "name": "Stags Caravan Company",
@@ -4971,7 +5208,8 @@
   "wiki-31364e98a58cda": {
     "name": "Starfall",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Starfall"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Starfall",
+    "nobleContinuity": true
   },
   "wiki-613a338ea16af0": {
     "name": "Steel Shadows",
@@ -4991,7 +5229,8 @@
   "wiki-61bcf29553fa8f": {
     "name": "Stoneshoulder (noble family)",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stoneshoulder_(noble_family)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stoneshoulder_(noble_family)",
+    "nobleContinuity": true
   },
   "wiki-312b5651769b51": {
     "name": "Storm Dragon House",
@@ -5007,7 +5246,8 @@
     "name": "Stormweather",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stormweather"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Stormweather",
+    "nobleContinuity": true
   },
   "wiki-082948ef48a8da": {
     "name": "Strangestars",
@@ -5033,7 +5273,8 @@
   "wiki-5a194687532553": {
     "name": "Summerstar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Summerstar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Summerstar",
+    "nobleContinuity": true
   },
   "wiki-06ff6ce9bf095e": {
     "name": "Sunlords",
@@ -5109,17 +5350,20 @@
   "wiki-b30ac9b603a457": {
     "name": "Talcontin",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talcontin"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talcontin",
+    "nobleContinuity": true
   },
   "wiki-010c7e96a5dcdd": {
     "name": "Taldavar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Taldavar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Taldavar",
+    "nobleContinuity": true
   },
   "wiki-9f99f2cf1fcfa2": {
     "name": "Talendar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talendar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talendar",
+    "nobleContinuity": true
   },
   "wiki-c4461a3cd18559": {
     "name": "Talking Skull House",
@@ -5140,7 +5384,8 @@
     "name": "Talmost",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talmost"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Talmost",
+    "nobleContinuity": true
   },
   "wiki-606de7e0e0197b": {
     "name": "Talons of Justice",
@@ -5150,7 +5395,8 @@
   "wiki-72dbf44fd55401": {
     "name": "Tammarast",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tammarast"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tammarast",
+    "nobleContinuity": true
   },
   "wiki-ddfdcbdfb73862": {
     "name": "Tamoah",
@@ -5160,7 +5406,8 @@
   "wiki-3f6762b8c56080": {
     "name": "Tanthul",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tanthul"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tanthul",
+    "nobleContinuity": true
   },
   "wiki-234a08c93673d3": {
     "name": "Tarm",
@@ -5176,12 +5423,14 @@
   "wiki-8803346b5a3504": {
     "name": "Tassarion",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tassarion"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tassarion",
+    "nobleContinuity": true
   },
   "wiki-d072eea1fcaaf1": {
     "name": "Tathcrown",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tathcrown"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tathcrown",
+    "nobleContinuity": true
   },
   "wiki-0d1bfe6900dec8": {
     "name": "Tathtard's Rose",
@@ -5207,7 +5456,8 @@
     "name": "Tchazzam",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tchazzam"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tchazzam",
+    "nobleContinuity": true
   },
   "wiki-73b72c4bde163e": {
     "name": "Telsark's House",
@@ -5228,7 +5478,8 @@
     "name": "Tesper",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tesper"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tesper",
+    "nobleContinuity": true
   },
   "wiki-b61a317d23d509": {
     "name": "Testers",
@@ -5239,7 +5490,8 @@
     "name": "Thann",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thann"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thann",
+    "nobleContinuity": true
   },
   "wiki-cd2750c2665e66": {
     "name": "Thanterim",
@@ -5249,7 +5501,8 @@
   "wiki-ff68c3ebd1cffd": {
     "name": "Thardresk",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thardresk"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thardresk",
+    "nobleContinuity": true
   },
   "wiki-bc3b423de04ac5": {
     "name": "Tharthyn",
@@ -5314,34 +5567,40 @@
   "wiki-fbfe475379c088": {
     "name": "Therogeon",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Therogeon"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Therogeon",
+    "nobleContinuity": true
   },
   "wiki-55077528e683b1": {
     "name": "Thistle (family)",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thistle_(family)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thistle_(family)",
+    "nobleContinuity": true
   },
   "wiki-f2dce3c935af32": {
     "name": "Thoden",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thoden"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thoden",
+    "nobleContinuity": true
   },
   "wiki-c9cbd3f3d81483": {
     "name": "Thongolir",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thongolir"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thongolir",
+    "nobleContinuity": true
   },
   "wiki-a834ca8197d0b3": {
     "name": "Thorntower",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thorntower"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thorntower",
+    "nobleContinuity": true
   },
   "wiki-0318f02dd78e95": {
     "name": "Thorp (family)",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thorp_(family)"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thorp_(family)",
+    "nobleContinuity": true
   },
   "wiki-c82e03e466bd10": {
     "name": "Thousandheads Trading Coster",
@@ -5356,18 +5615,21 @@
   "wiki-61842288302897": {
     "name": "Thultyrl",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thultyrl"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thultyrl",
+    "nobleContinuity": true
   },
   "wiki-3932cc4e981476": {
     "name": "Thunderstaff",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thunderstaff"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thunderstaff",
+    "nobleContinuity": true
   },
   "wiki-0deb1504b6b36a": {
     "name": "Thundersword",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thundersword"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Thundersword",
+    "nobleContinuity": true
   },
   "wiki-89a43f32af0ad3": {
     "name": "Tightpurse",
@@ -5377,13 +5639,15 @@
   "wiki-289ba0a809628d": {
     "name": "Tiiraklar Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tiiraklar_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tiiraklar_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-d0220c53d4be4f": {
     "name": "Tillerturn",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tillerturn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tillerturn",
+    "nobleContinuity": true
   },
   "wiki-1608663ab35393": {
     "name": "Torchriders",
@@ -5393,22 +5657,26 @@
   "wiki-6ad1149d4c3009": {
     "name": "Torchtower",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Torchtower"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Torchtower",
+    "nobleContinuity": true
   },
   "wiki-ced0d5d64b7301": {
     "name": "Torchwinter",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Torchwinter"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Torchwinter",
+    "nobleContinuity": true
   },
   "wiki-74b569e9e133bc": {
     "name": "Tornamn Dynasty",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tornamn_Dynasty"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tornamn_Dynasty",
+    "nobleContinuity": true
   },
   "wiki-069d990fdd31e1": {
     "name": "Tornglara",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tornglara"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Tornglara",
+    "nobleContinuity": true
   },
   "wiki-647d196da8ce30": {
     "name": "Tornskulls",
@@ -5484,7 +5752,8 @@
   "wiki-15d4699e1087d5": {
     "name": "Uirthur",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Uirthur"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Uirthur",
+    "nobleContinuity": true
   },
   "wiki-6cc81ef28e47c5": {
     "name": "Ul-shim Guild",
@@ -5495,7 +5764,8 @@
     "name": "Ulbrinter",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ulbrinter"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Ulbrinter",
+    "nobleContinuity": true
   },
   "wiki-27b788bfc30d43": {
     "name": "Ulvax",
@@ -5515,7 +5785,8 @@
   "wiki-d5f377ace9e2be": {
     "name": "Urddusk",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Urddusk"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Urddusk",
+    "nobleContinuity": true
   },
   "wiki-f7d8b44c8cf0df": {
     "name": "Urmbrusk",
@@ -5531,17 +5802,20 @@
   "wiki-5ba1d4077a311c": {
     "name": "Uruthkurt",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Uruthkurt"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Uruthkurt",
+    "nobleContinuity": true
   },
   "wiki-c7b402392ae8e9": {
     "name": "Uskevren",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Uskevren"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Uskevren",
+    "nobleContinuity": true
   },
   "wiki-20f12e0a46a877": {
     "name": "Vaeren",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vaeren"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vaeren",
+    "nobleContinuity": true
   },
   "wiki-85aa43adb30e56": {
     "name": "Vale Guard",
@@ -5551,29 +5825,34 @@
   "wiki-afc0a1d4981577": {
     "name": "Valwater",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Valwater"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Valwater",
+    "nobleContinuity": true
   },
   "wiki-00aea5eb88609a": {
     "name": "Vammas",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vammas"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vammas",
+    "nobleContinuity": true
   },
   "wiki-75cdd1e27b09c0": {
     "name": "Vannath",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vannath"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vannath",
+    "nobleContinuity": true
   },
   "wiki-132e661ba12729": {
     "name": "Vaylan",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vaylan"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vaylan",
+    "nobleContinuity": true
   },
   "wiki-33d5460c0a62be": {
     "name": "Velgath",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Velgath"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Velgath",
+    "nobleContinuity": true
   },
   "wiki-5fd82bf5ea0822": {
     "name": "Velvet Hands",
@@ -5583,7 +5862,8 @@
   "wiki-4f46db31894488": {
     "name": "Vernadsky",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vernadsky"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vernadsky",
+    "nobleContinuity": true
   },
   "wiki-48059273195412": {
     "name": "Vespers",
@@ -5613,7 +5893,8 @@
   "wiki-8c00d9a35aca61": {
     "name": "Vilirith",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vilirith"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Vilirith",
+    "nobleContinuity": true
   },
   "wiki-bbd4e57b65a46a": {
     "name": "Villax",
@@ -5638,7 +5919,8 @@
   "wiki-0d78db6773374c": {
     "name": "Waelvor",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waelvor"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Waelvor",
+    "nobleContinuity": true
   },
   "wiki-589cbab17196a5": {
     "name": "Wanderers Mamluk Society",
@@ -5649,7 +5931,8 @@
     "name": "Wands",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wands"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wands",
+    "nobleContinuity": true
   },
   "wiki-017161dc4ae583": {
     "name": "Warders",
@@ -5684,13 +5967,15 @@
   "wiki-0e6e9d89b58daf": {
     "name": "Wavegallant",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wavegallant"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wavegallant",
+    "nobleContinuity": true
   },
   "wiki-d26aff047a0db9": {
     "name": "Wavesilver",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wavesilver"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wavesilver",
+    "nobleContinuity": true
   },
   "wiki-ec47ddf96326e0": {
     "name": "Wayward Wardens",
@@ -5737,7 +6022,8 @@
     "name": "Whitburn",
     "archetype": "noble",
     "region": "Baldur's Gate",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Whitburn"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Whitburn",
+    "nobleContinuity": true
   },
   "wiki-7dae28d27ff4b3": {
     "name": "White Dragon lodge",
@@ -5767,7 +6053,8 @@
   "wiki-756d8301e9eeaa": {
     "name": "Windstag",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Windstag"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Windstag",
+    "nobleContinuity": true
   },
   "wiki-c4e85e6326ab0a": {
     "name": "Wingstarl",
@@ -5777,7 +6064,8 @@
   "wiki-fde07385c1e56b": {
     "name": "Wintersun",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wintersun"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wintersun",
+    "nobleContinuity": true
   },
   "wiki-5452ffdaf2ce2f": {
     "name": "Wolf lodge",
@@ -5792,7 +6080,8 @@
   "wiki-4d136c42f0474c": {
     "name": "Wolfwinter",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wolfwinter"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Wolfwinter",
+    "nobleContinuity": true
   },
   "wiki-badfc3edff8d77": {
     "name": "Wraith of the Inner Sea",
@@ -5823,12 +6112,14 @@
   "wiki-081db4a4f08661": {
     "name": "Yarvandar",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yarvandar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yarvandar",
+    "nobleContinuity": true
   },
   "wiki-1f7dcc242b00dd": {
     "name": "Yeschant",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yeschant"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yeschant",
+    "nobleContinuity": true
   },
   "wiki-9b592dc8cb1c7c": {
     "name": "Yevven Riders",
@@ -5843,7 +6134,8 @@
   "wiki-f9e054897c7837": {
     "name": "Yridnae",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yridnae"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Yridnae",
+    "nobleContinuity": true
   },
   "wiki-f35c6cbca42554": {
     "name": "Yrkhetep's Devoted",
@@ -5890,23 +6182,87 @@
     "name": "Zoar",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zoar"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zoar",
+    "nobleContinuity": true
   },
   "wiki-398044f5d77544": {
     "name": "Zorden",
     "archetype": "noble",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zorden"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zorden",
+    "nobleContinuity": true
   },
   "wiki-276f1b6b4b3498": {
     "name": "Zulpair",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zulpair"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zulpair",
+    "nobleContinuity": true
   },
   "wiki-9a991e5affe9ed": {
     "name": "Zun",
     "archetype": "noble",
     "region": "Waterdeep",
-    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zun"
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Zun",
+    "nobleContinuity": true
+  },
+  "faction-hhune": {
+    "name": "Hhune",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Hhune",
+    "nobleContinuity": true
+  },
+  "faction-eomane": {
+    "name": "Eomane",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Eomane",
+    "nobleContinuity": true
+  },
+  "faction-rillyn": {
+    "name": "Rillyn",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rillyn",
+    "nobleContinuity": true
+  },
+  "faction-house-hunzrin": {
+    "name": "House Hunzrin",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Hunzrin",
+    "nobleContinuity": true
+  },
+  "faction-house-xorlarrin": {
+    "name": "House Xorlarrin",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Xorlarrin",
+    "nobleContinuity": true
+  },
+  "faction-house-vandree": {
+    "name": "House Vandree",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Vandree",
+    "nobleContinuity": true
+  },
+  "faction-house-symryvvin": {
+    "name": "House Symryvvin",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/House_Symryvvin",
+    "nobleContinuity": true
+  },
+  "faction-crownsilver": {
+    "name": "Crownsilver",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Crownsilver",
+    "nobleContinuity": true
+  },
+  "faction-huntsilver": {
+    "name": "Huntsilver",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Huntsilver",
+    "nobleContinuity": true
+  },
+  "faction-truesilver": {
+    "name": "Truesilver",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Truesilver",
+    "nobleContinuity": true
+  },
+  "faction-rowanmantle": {
+    "name": "Rowanmantle",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Rowanmantle",
+    "nobleContinuity": true
+  },
+  "faction-cormaeril": {
+    "name": "Cormaeril",
+    "sourceUrl": "https://forgottenrealms.fandom.com/wiki/Cormaeril",
+    "nobleContinuity": true
   }
 }
