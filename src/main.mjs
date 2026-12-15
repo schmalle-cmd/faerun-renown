@@ -1,3 +1,4 @@
+import { publishPromotions } from "./rank-notifications.mjs";
 import {createGeography, geographySummary} from "./geography.mjs";
 import {applyHistoricalEvidence,historicalSummary,applyInferredMetadata,assumedContinuity,applyInstitutionContinuity} from "./history-catalog.mjs";
 import { QuestApp } from "./quest-app.mjs";
@@ -33,6 +34,16 @@ const readSetting = (key) => game.settings.get(ID, key);
 const writeSetting = (key, value) => game.settings.set(ID, key, value);
 const allFactions = () => applyOverrides(mergeCatalog(baseCatalog(), [], readSetting("customFactions")), readSetting("factionOverrides"), normaliseFaction).map(f=>geography.enrich(f,geographyHints[f.id]));
 const characters = () => game.actors.filter(a => a.type === "character" && !a.pack).sort((a,b) => a.name.localeCompare(b.name, "de"));
+
+// Best effort, after successful persistence only. No chat on backup/import or profile edits.
+async function notifyPromotions(rows){
+ try{
+  if(!game.user.isGM)return;
+  const mode=readSetting("rankChatMode");if(mode==="off")return;
+  const result=await publishPromotions({rows,factions:allFactions(),actors:characters(),users:game.users?.contents??[],mode,showPlayers:readSetting("showPlayerRenown"),gmId:game.user.id,create:data=>(globalThis.ChatMessage??foundry.documents.ChatMessage).create(data)});
+  if(result.failed)ui.notifications.warn(`Renown gespeichert; ${result.failed} Rangnachricht(en) konnten nicht gesendet werden.`);
+ }catch(error){console.warn("Faerûn Renown: Rangnachricht",error);ui.notifications.warn("Renown gespeichert; Rangnachricht fehlgeschlagen.");}
+}
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
 
@@ -268,6 +279,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       const history=groupHistory(readSetting('history'),plan,{when:new Date().toISOString(),gm:game.user.name,batchId:globalThis.crypto?.randomUUID?.()??`${Date.now()}-${Math.random()}`});
       await writeSetting('ledger',plan.next);ledgerWritten=true;
       await writeSetting('history',history);
+      await notifyPromotions(plan.changed);
       g.ids.clear();g.reason='';
       ui.notifications.info(`Renown: ${plan.changed.length} Charakter(e) aktualisiert.`);
       await this.render();
@@ -386,6 +398,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       history.push({ actorId, factionId, delta:appliedDelta, before, after,
         reason, when:new Date().toISOString(), gm:game.user.name });
       await writeSetting("history", history.slice(-600));
+      await notifyPromotions([{actorId,factionId,before,after}]);
       ui.notifications.info(`Renown: ${before} → ${after} (${appliedDelta > 0?"+":""}${appliedDelta})`);
       await this.render();
     } catch (error) {
@@ -444,7 +457,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
 
   static async _openQuests() {
     if (!game.user.isGM) return;
-    questApp ??= new QuestApp({read:readSetting,write:writeSetting,getActors:characters,getFactions:allFactions});
+    questApp ??= new QuestApp({read:readSetting,write:writeSetting,getActors:characters,getFactions:allFactions,notifyPromotions});
     return questApp.render({force:true});
   }
 
@@ -461,6 +474,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
 }
 
 Hooks.once("init", () => {
+  game.settings.register(ID,"rankChatMode", {name:"Rangaufstiege im Chat",hint:"Nur nach gespeicherter Renown-Vergabe. Bei deaktivierter Spieleranzeige gehen Nachrichten ausschließlich an die SL.",scope:"world",config:true,type:String,choices:{off:"Aus",gm:"Nur Spielleitung",owners:"Spielleitung und Charakterbesitzer",public:"Öffentlich"},default:"owners"});
   game.settings.register(ID,"showPlayerRenown", {name:"Renown auf Spieler-Charakterbögen anzeigen", hint:"Deaktivieren: Der Bereich ist nur für die Spielleitung sichtbar. Die Anzeige ist schreibgeschützt.", scope:"world",config:true,type:Boolean,default:true,onChange:()=>refreshSheets()});
   refreshSheets = registerSheetIntegration({getFactions:allFactions,getLedger:()=>readSetting("ledger"),showPlayers:()=>readSetting("showPlayerRenown")});
   game.settings.register(ID,"campaignYear", {name:"Kampagnenjahr (DR)", hint:"Standard: 1492 DR. Ungeprüfte Wiki-Einträge bleiben als ungeprüft gekennzeichnet.",scope:"world",config:true,type:Number,default:1492,onChange:()=>(app?.rendered && app.render())});

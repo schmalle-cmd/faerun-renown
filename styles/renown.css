@@ -197,3 +197,6 @@
 .frn-window .frn-rank-row strong { overflow-wrap:anywhere; }
 .frn-window .frn-rank-current { border:1px solid #b58a4d; border-radius:4px; background:#b58a4d22; }
 .frn-window .frn-rank-row small { color:#e4c98f; }
+.frn-rank-chat { border-left:3px solid #b58a4d; padding:4px 8px; overflow-wrap:anywhere; }
+.frn-rank-chat h3 { margin:0 0 6px; }
+.frn-rank-chat ul { margin:4px 0; padding-left:18px; }

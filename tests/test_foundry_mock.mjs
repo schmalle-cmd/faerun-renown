@@ -6,10 +6,11 @@ class FakeApp { constructor(options){this.options=options}; async _prepareContex
 globalThis.foundry={ applications:{ api:{ ApplicationV2:FakeApp, HandlebarsApplicationMixin:Base=>Base } } };
 globalThis.Hooks={once:(event,fn)=>callbacks[event]=fn,on:(event,fn)=>callbacks[event]=fn};
 const store=new Map();
-const actor={id:'a1',name:'Testheld',type:'character',pack:null,hasPlayerOwner:true,img:'test.webp'};
+const actor={testUserPermission:u=>u.id==='owner',id:'a1',name:'Testheld',type:'character',pack:null,hasPlayerOwner:true,img:'test.webp'};
 const mod={};
 globalThis.game={
- user:{isGM:true,name:'GM'},
+ user:{isGM:true,name:'GM',id:'gm'},
+ users:{contents:[{id:'gm',isGM:true},{id:'owner'},{id:'other'}]},
  actors:[actor],
  modules:{get:()=>mod},
  settings:{
@@ -20,6 +21,8 @@ globalThis.game={
 };
 globalThis.ui={notifications:{error:()=>{},warn:()=>{},info:()=>{}}};
 globalThis.fetch=async url=>({ok:true,json:async()=>JSON.parse(await readFile(new URL('../'+url.replace('modules/faerun-renown/',''), import.meta.url),'utf8'))});
+const chat=[];
+globalThis.ChatMessage={create:async data=>{chat.push(data);}};
 await import('../src/main.mjs');
 callbacks.init();
 await callbacks.ready();
@@ -140,6 +143,7 @@ a.group.factionId='harpers';a.group.ids=new Set(['a1','b2']);a.group.reason='Gem
 const usageBefore=JSON.stringify(store.get('benefitUsage'));
 await a.constructor.DEFAULT_OPTIONS.actions.awardGroup.call(a);
 assert.equal(store.get('ledger')['a1::harpers'],12);assert.equal(store.get('ledger')['b2::harpers'],2);assert.equal(store.get('history').length,2);assert.equal(store.get('history')[0].batchId,store.get('history')[1].batchId);assert.equal(a.group.ids.size,0);assert.equal(JSON.stringify(store.get('benefitUsage')),usageBefore);
+assert.equal(chat.length,1);assert.deepEqual(chat[0].whisper,['gm']);
 a.group.ids.add('a1');a.group.reason='Cancel';foundry.applications.api.DialogV2.confirm=async()=>false;
 await a.constructor.DEFAULT_OPTIONS.actions.awardGroup.call(a);assert.equal(store.get('ledger')['a1::harpers'],12);assert.equal(store.get('history').length,2);
 foundry.applications.api.DialogV2.confirm=async()=>true;game.user.isGM=false;
@@ -170,3 +174,7 @@ foundry.applications.api.DialogV2.confirm=async()=>true;await qa.completeQuest.c
 assert.equal(store.get('ledger')['b2::harpers'],2);assert.equal(JSON.stringify(store.get('benefitUsage')),questUsageBefore);
 await qa.newQuest.call(questApp);questApp.draft.title='Abbruch';questApp.draft.rewards=[{factionId:'harpers',delta:3,reason:''}];await qa.saveQuest.call(questApp);await qa.cancelQuest.call(questApp);assert.equal(store.get('quests').find(q=>q.title==='Abbruch').status,'cancelled');assert.equal(store.get('ledger')['a1::harpers'],14);
 console.log('PASS: Quest window, save, preview, confirm, double-award guard, cancellation and unchanged benefit usage in Foundry mock');
+assert.equal(chat.length,1); // No rank change, cancelled award, import, profile edits or aborted quest.
+await qa.newQuest.call(questApp);questApp.draft.title='Rangquest';questApp.draft.rewards=[{factionId:'harpers',delta:11,reason:'Aufstieg'}];await qa.saveQuest.call(questApp);questApp.ids.add('a1');await qa.completeQuest.call(questApp);assert.equal(store.get('ledger')['a1::harpers'],25);assert.equal(chat.length,2);assert.match(chat.at(-1).content,/Wise Owl/);assert.deepEqual(chat.at(-1).whisper,['gm','owner']);await qa.completeQuest.call(questApp);assert.equal(chat.length,2);
+game.actors.get=id=>game.actors.find(a=>a.id===id);a.selectedFactionId='harpers';a.element={querySelector:s=>({value:s.includes('actor')?'a1':s.includes('delta')?'1':'Einzelvergabe'})};store.set('ledger',{'a1::harpers':49});await a.constructor.DEFAULT_OPTIONS.actions.award.call(a);assert.equal(store.get('ledger')['a1::harpers'],50);assert.equal(chat.length,3);assert.match(chat.at(-1).content,/High Harper/);
+console.log('PASS: notifications after group, quest and individual commits only');

@@ -1,3 +1,4 @@
+import { WATERDEEP_PROFILES } from "./waterdeep-profiles.mjs";
 import { EXPANDED_PROFILES } from "./expanded-profiles.mjs";
 // Original campaign rules, not official perks. Canonical five rank ladders:
 // DMG 2014, Examples of Faction Ranks; DMG 2024 permits custom thresholds.
@@ -7,6 +8,7 @@ import { EXPANDED_PROFILES } from "./expanded-profiles.mjs";
 const p = (ranks, actions, perks, classic=false) => ({ranks, actions, perks, classic});
 export const PROFILES = {
  ...EXPANDED_PROFILES,
+ ...WATERDEEP_PROFILES,
  harpers: p(['Watcher','Harpshadow','Brightcandle','Wise Owl','High Harper'],[
  'Glaubwürdige Informationen über Machtmissbrauch an einen Harfner übergeben.',
  'Einen gefährdeten Informanten retten oder eine Tyrannei im Auftrag der Harfner vereiteln.',

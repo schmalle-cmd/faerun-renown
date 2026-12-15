@@ -11,7 +11,7 @@ import {applyInferredMetadata,applyHistoricalEvidence,applyInstitutionContinuity
 const load=async file=>JSON.parse(await readFile(new URL('../data/'+file,import.meta.url)));
 const [seed,wiki,inferred,evidence,reviewed,institutions]=await Promise.all(['seed-factions.json','wiki-organizations.json','history-inferred.json','history-evidence.json','history-reviewed.json','history-institutions.json'].map(load));
 assert.equal(Object.keys(EXPANDED_PROFILES).length,27);
-assert.equal(Object.keys(PROFILES).length,45);
+assert.equal(Object.keys(PROFILES).length,67);
 assert.deepEqual(Object.keys(ARCHETYPE_RANKS).sort(),[...VALID_ARCHETYPES].sort());
 const base=mergeCatalog(seed,wiki,[]);
 const catalog=applyHistoricalEvidence(applyInstitutionContinuity(applyInferredMetadata(base,inferred,evidence,reviewed),institutions,evidence,reviewed),evidence,reviewed);

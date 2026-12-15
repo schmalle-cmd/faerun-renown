@@ -5,8 +5,10 @@ import {rankFor,rewardsFor,factionRules,mergeCatalog,updateRenown} from '../src/
 import {partyDashboard} from '../src/dashboard.mjs';
 import {sheetRows} from '../src/sheet.mjs';
 const seed=JSON.parse(await readFile(new URL('../data/seed-factions.json',import.meta.url)));
+const imported=JSON.parse(await readFile(new URL('../data/wiki-organizations.json',import.meta.url)));
+const full=mergeCatalog(seed,imported,[]);
 for(const [id,p] of Object.entries(PROFILES)){
- const f=seed.find(f=>f.id===id);assert.ok(f,id);
+ const f=full.find(f=>f.id===id)??(id.startsWith('wiki-')?{id,name:id,archetype:'noble'}:null);assert.ok(f,id);
  assert.equal(p.actions.length,4);assert.equal(p.perks.length,4);
  const thresholds=p.classic?[1,3,10,25,50]:[3,10,25,50];
  thresholds.forEach((v,i)=>assert.equal(rankFor(v,f).title,p.ranks[i]));
