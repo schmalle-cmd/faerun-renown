@@ -138,3 +138,12 @@ Im Party Dashboard und in der Fraktionsverwaltung zeigt jeder begrenzte Vorteil 
 Das separate World-Setting `benefitUsage` enthält Zähler und bis zu 1000 Nutzungsereignisse. JSON-Export Schema 3 enthält es; kein automatischer Restore. Nur der GM verwaltet Nutzungen. Keine Änderungen an Actor-Werten, Inventaren, Renown-Scores, bestehender Historie oder Katalogdateien. Charakterbogen zeigt weiterhin Renown und Rang, nicht die neuen Verbrauchszähler. Bei parallelen Änderungen mehrerer GMs kann es wie bei den bisherigen World-Settings zu konkurrierenden Schreibvorgängen kommen; daher jeweils einen GM verwalten lassen.
 
 Update setzt v0.3.1 voraus. Vorher JSON-Backup exportieren. Offline: `node tests/test_usage.mjs` und bestehende Tests. Live-Rendering und dauerhafte Speicherung in einer echten Foundry-Instanz sind noch zu testen.
+
+## v0.4.1 – Gruppenvergabe
+
+- Neuer Tab „Gruppenvergabe“ und Einstieg aus der Fraktionsverwaltung. Suche zeigt bis zu 100 Treffer plus die gewählte Fraktion; Suchbegriff eingeben und Suchen klicken.
+- Charaktere werden zunächst nicht ausgewählt. Standardmäßig Spieler-Eigentümerschaft (auch offline), optional alle Character-Actors. Teilnehmer einzeln wählen oder alle angezeigten auswählen.
+- Fraktionsregel (ohne individuelle Downtime) übernehmen oder ganze Änderung -20 bis +20 eingeben; gemeinsame Begründung ist Pflicht. Live-Vorschau zeigt tatsächliche Änderung, inkl. Rangwechsel und Grenzen 0/10000.
+- Bestätigungsdialog mit Fraktion, Begründung und Charakterwerten. Speichert einmal den Ledger und einmal die bestehende Historie (bis 600 Einträge); je geänderten Charakter ein Eintrag mit gemeinsamem batchId. Kein automatischer Abenteuerreset, keine Verbrauchsänderungen. Nach Erfolg Auswahl und Begründung geleert.
+- Keine Datenmigration. Update-ZIP enthält keine Katalogdateien. Gleichzeitige Schreibzugriffe mehrerer GM-Clients sind nicht transaktional; Gruppenvergabe am besten durch einen GM durchführen.
+- Tests: node tests/test_group_award.mjs und bestehende Foundry-Mock-/Regressionstests. Live-DOM in Foundry nicht getestet.

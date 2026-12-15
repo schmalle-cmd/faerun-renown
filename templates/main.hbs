@@ -7,7 +7,8 @@
   </header>
   <nav class="frn-navigation" aria-label="Faerûn Renown Ansichten">
     <button type="button" class="{{#unless dashboardView}}frn-secondary{{/unless}}" data-action="showDashboard" aria-pressed="{{dashboardView}}"><i class="fa-solid fa-users"></i> Gruppenübersicht</button>
-    <button type="button" class="{{#if dashboardView}}frn-secondary{{/if}}" data-action="showManager" aria-pressed="{{#if dashboardView}}false{{else}}true{{/if}}"><i class="fa-solid fa-shield-halved"></i> Fraktionsverwaltung</button>
+    <button type="button" class="{{#unless managerView}}frn-secondary{{/unless}}" data-action="showManager" aria-pressed="{{managerView}}"><i class="fa-solid fa-shield-halved"></i> Fraktionsverwaltung</button>
+    <button type="button" class="{{#unless groupView}}frn-secondary{{/unless}}" data-action="showGroup" aria-pressed="{{groupView}}"><i class="fa-solid fa-people-group"></i> Gruppenvergabe</button>
   </nav>
   {{#if dashboardView}}
   <section class="frn-panel frn-dashboard">
@@ -45,6 +46,35 @@
     </div>
     <details class="frn-usage-history"><summary>Letzte Nutzungen und Resets</summary>{{#each usageHistory}}<p><strong>{{actorName}} · {{title}}</strong> – {{actionLabel}} ({{before}} → {{after}} verbraucht)<br><small>{{factionName}} · {{when}} · {{gm}}</small></p>{{else}}<p>Keine Nutzung vermerkt.</p>{{/each}}</details>
     <div class="frn-notice"><i class="fa-solid fa-circle-info"></i> Angezeigt werden durch Renown freigeschaltete Homebrew-Privilegien, keine automatisch angewendeten Active Effects. Verfügbarkeit und tatsächliche Nutzung liegen beim DM.</div>
+  </section>
+  {{else if groupView}}
+  <section class="frn-panel frn-dashboard frn-group">
+    <h2>Renown-Gruppenvergabe</h2>
+    <p class="frn-muted">Wähle die tatsächlich beteiligten Charaktere aus. Jeder erhält die eingetragene Änderung, nicht einen Anteil davon.</p>
+    <div class="frn-group-grid">
+      <div class="frn-group-block">
+        <h3>1 · Fraktion und Vergaberegel</h3>
+        <div class="frn-group-inline"><input data-role="group-query" type="search" value="{{group.query}}" placeholder="Name, Region, Typ …" aria-label="Fraktion suchen"/><button type="button" class="frn-secondary" data-action="searchGroup">Suchen</button></div>
+        <select data-role="group-faction" aria-label="Fraktion wählen"><option value="">Bitte auswählen …</option>{{#each group.options}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{name}} · {{region}} ({{status}})</option>{{/each}}</select>
+        <small class="frn-muted">{{group.count}} Treffer · bis zu 100 Suchtreffer plus gewählte Fraktion. Suche bei Bedarf eingrenzen.</small>
+        {{#if group.selected}}<strong>{{group.selected.name}}</strong>{{/if}}
+        {{#each group.rules}}<button type="button" class="frn-secondary frn-group-rule" data-action="chooseGroupRule" data-index="{{index}}"><strong>{{delta}} · {{title}}</strong><small>{{reason}}</small></button>{{/each}}
+        <label>Änderung pro Charakter<input data-role="group-delta" type="number" min="-20" max="20" step="1" value="{{group.delta}}"/></label>
+        <label>Gemeinsame Begründung (Pflichtfeld)<input data-role="group-reason" type="text" maxlength="240" value="{{group.reason}}" placeholder="z. B. Gildenauftrag erfolgreich abgeschlossen"/></label>
+        <p class="frn-muted">Downtime wird weiterhin individuell vergeben.</p>
+      </div>
+      <div class="frn-group-block">
+        <h3>2 · Teilnehmer und Vorschau</h3>
+        <label class="frn-group-check"><input data-role="group-scope" type="checkbox" {{#if group.showAll}}checked{{/if}}/> Auch GM-Charaktere anzeigen</label>
+        <div class="frn-group-inline"><button type="button" class="frn-secondary" data-action="selectGroupRoster" data-mode="all">Alle angezeigten</button><button type="button" class="frn-secondary" data-action="selectGroupRoster" data-mode="none">Keine</button></div>
+        {{#each group.actors}}
+        <div class="frn-group-actor"><input data-role="group-actor" type="checkbox" value="{{id}}" {{#if checked}}checked{{/if}} aria-label="{{name}} auswählen"/><img src="{{img}}" alt=""/><div><strong>{{name}}</strong><small>Aktuell: {{points}} Renown</small><span data-role="group-preview" data-actor-id="{{id}}">—</span></div></div>
+        {{else}}<p class="frn-muted">Keine Charaktere gefunden.</p>{{/each}}
+        <p class="frn-muted" data-role="group-summary" aria-live="polite">Bitte Fraktion und Teilnehmer auswählen.</p>
+        <button type="button" data-action="awardGroup" disabled><i class="fa-solid fa-plus-minus"></i> Renown gemeinsam ändern</button>
+      </div>
+    </div>
+    <div class="frn-notice">Keine automatische Auswahl nach Online-Status. Prüfe die Teilnehmerliste. Unveränderte Werte (z. B. Verlust bei 0 Renown) werden übersprungen.</div>
   </section>
   {{else}}
   <div class="frn-three-col">
@@ -86,6 +116,7 @@
         </div>
         {{#if selectedFaction.sourceUrl}}<button type="button" class="frn-secondary frn-small" data-action="openSource" data-url="{{selectedFaction.sourceUrl}}"><i class="fa-solid fa-arrow-up-right-from-square"></i> Quelle</button>{{/if}}
       </div>
+      <button type="button" class="frn-secondary" data-action="showGroup" data-from-manager="true"><i class="fa-solid fa-people-group"></i> Gruppenvergabe für diese Fraktion</button>
       <button type="button" class="frn-secondary" data-action="editFaction"><i class="fa-solid fa-pen-to-square"></i> Fraktionsprofil bearbeiten</button>
       <p class="frn-description">{{selectedFaction.note}}</p>
       <div class="frn-notice"><i class="fa-solid fa-circle-info"></i> Die Privilegien sind <strong>Homebrew-Vorschläge</strong>, keine offiziell belegten Fraktionsregeln. Freigaben liegen beim DM.</div>
@@ -155,7 +186,7 @@
         <p><span class="frn-legend-dot historical"></span> Zu diesem Zeitpunkt bereits aufgelöst</p>
         <p>Aus dem Wiki importierte Einträge sind zunächst <strong>ungeprüft</strong> – die Zugehörigkeit zur Kategorie beweist keine Aktivität im Jahr 1492.</p>
       </div>
-      <small class="frn-bottom-note">Version 0.4.0 · Spielleitungsansicht · Kein automatisches Ändern von Charakterwerten oder Inventaren</small>
+      <small class="frn-bottom-note">Version 0.4.1 · Spielleitungsansicht · Kein automatisches Ändern von Charakterwerten oder Inventaren</small>
     </aside>
   </div>
   {{/if}}

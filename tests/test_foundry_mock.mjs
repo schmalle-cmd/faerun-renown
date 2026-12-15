@@ -123,3 +123,15 @@ await a.constructor.DEFAULT_OPTIONS.actions.changeBenefitUsage.call(a,null,targe
 assert.equal(store.get('benefitUsage').history.length,2);
 game.user.isGM=true;
 console.log('PASS: GM-only consumption, repeat guard, individual reset and unchanged Renown in Foundry mock');
+await a.constructor.DEFAULT_OPTIONS.actions.showGroup.call(a);
+assert.equal(a.lastContext.groupView,true);assert.equal(a.lastContext.group.actors[0].checked,false);
+const player2={id:'b2',name:'Zweitheld',type:'character',hasPlayerOwner:true};game.actors.push(player2);
+a.group.factionId='harpers';a.group.ids=new Set(['a1','b2']);a.group.reason='Gemeinsame Quest';a.group.delta='2';
+const usageBefore=JSON.stringify(store.get('benefitUsage'));
+await a.constructor.DEFAULT_OPTIONS.actions.awardGroup.call(a);
+assert.equal(store.get('ledger')['a1::harpers'],12);assert.equal(store.get('ledger')['b2::harpers'],2);assert.equal(store.get('history').length,2);assert.equal(store.get('history')[0].batchId,store.get('history')[1].batchId);assert.equal(a.group.ids.size,0);assert.equal(JSON.stringify(store.get('benefitUsage')),usageBefore);
+a.group.ids.add('a1');a.group.reason='Cancel';foundry.applications.api.DialogV2.confirm=async()=>false;
+await a.constructor.DEFAULT_OPTIONS.actions.awardGroup.call(a);assert.equal(store.get('ledger')['a1::harpers'],12);assert.equal(store.get('history').length,2);
+foundry.applications.api.DialogV2.confirm=async()=>true;game.user.isGM=false;
+await a.constructor.DEFAULT_OPTIONS.actions.awardGroup.call(a);assert.equal(store.get('ledger')['a1::harpers'],12);game.user.isGM=true;
+console.log('PASS: group view, confirmed multi-character award, shared batch history, unchanged usage, cancel and GM guard (Foundry mock)');

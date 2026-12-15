@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {planGroupAward,groupHistory} from '../src/group-award.mjs';
+const actors=[{id:'a',name:'A',type:'character'},{id:'b',name:'B',type:'character'},{id:'c',name:'C',type:'character'},{id:'n',type:'npc'},{id:'p',type:'character',pack:'comp'}];
+const faction={id:'harpers',name:'Harpers',archetype:'intrigue'};
+const ledger={'a::harpers':2,'b::harpers':9,'c::harpers':0,'a::other':50};
+const args={ledger,actors,faction,actorIds:['a','b','a'],delta:2,reason:'Quest'};
+const p=planGroupAward(args);
+assert.equal(p.rows.length,2);assert.equal(p.next['a::harpers'],4);assert.equal(p.next['b::harpers'],11);assert.equal(p.next['c::harpers'],0);assert.equal(p.next['a::other'],50);assert.equal(ledger['a::harpers'],2);assert.ok(p.rows.every(r=>r.rankChanged));
+const n=planGroupAward({...args,actorIds:['a','c'],delta:-5});assert.equal(n.next['a::harpers'],0);assert.equal(n.rows[0].delta,-2);assert.equal(n.changed.length,1);assert.equal(n.rows[1].delta,0);
+const cap=planGroupAward({...args,ledger:{'a::harpers':9999,'b::harpers':10000}});assert.equal(cap.changed.length,1);assert.equal(cap.changed[0].delta,1);
+const hist=groupHistory([],p,{when:'now',gm:'GM',batchId:'test'});assert.equal(hist.length,2);assert.ok(hist.every(e=>e.batchId==='test'&&e.reason==='Quest'));assert.equal(groupHistory(Array(600).fill({}),p,{batchId:'test'}).length,600);
+for(const delta of [0,21,-21,1.5,NaN])assert.throws(()=>planGroupAward({...args,delta}));
+for(const actorIds of [[],['n'],['p'],['missing']])assert.throws(()=>planGroupAward({...args,actorIds}));
+for(const reason of ['', ' ', 'x'.repeat(241)])assert.throws(()=>planGroupAward({...args,reason}));
+assert.throws(()=>planGroupAward({...args,faction:null}));
+console.log('PASS: group award calculation, duplicates, rank changes, caps, no-op, exclusions, history and validation');
