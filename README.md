@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — Prototyp 0.7.0
+# Faerûn Renown · 1492 DR — Entwicklungsstand für v0.8.0
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -268,3 +268,42 @@ Getestet: 16 JavaScript-Testskripte, neun Python-Unit-Tests, Rangpfad/Editorvali
 22 weitere Homebrew-Einzelprofile (12 Handwerksgilden, 10 Adelshäuser), insgesamt 67. Die Themen der neuen Privilegien sind Kampagnenvorschläge, keine belegten offiziellen Ämter, Besitzstände oder kanonischen Privilegien. Eigene Profile haben unverändert Vorrang. Schwellen und IDs der vorhandenen Vorteile bleiben gleich; die neuen Texte und Möglichkeiten können bisher generische Privilegien ersetzen.
 
 Die Welteinstellung **Rangaufstiege im Chat** bietet Aus, nur Spielleitung, Spielleitung und Charakterbesitzer (Standard), öffentlich. Bei ausgeschalteter Spieleranzeige sind Nachrichten unabhängig vom Modus nur für die SL sichtbar (oder ganz aus). Ein Aufstieg wird erst nach erfolgreicher Speicherung einer Einzel-, Gruppen- oder Questvergabe gesendet. Pro Charakter und Fraktion eine Nachricht, einschließlich sämtlicher neu freigeschalteter Privilegien. Kein Chat bei unverändertem Rang, Abstiegen, Vorschau, Abbruch, Profiländerung oder Backup-Import. Ein Chatfehler lässt gespeicherte Renown-Daten unangetastet. Chatnachrichten sind nicht Teil des Renown-Backups; die neue Chat-Einstellung bleibt eine lokale Welteinstellung.
+
+## v0.8.0 – Concrete Faction Rewards (lokaler Teststand)
+
+Die folgenden 13 der 67 Einzelprofile enthalten je vier konkrete Homebrew-Vorteile. Alle Beträge und Rechte sind Kampagnenvorschläge. Renown verleiht kein Amt und keine Mitgliedschaft. Die fünf klassischen Fraktionen behalten ihren Titel bei 1 Renown. Die erste Leistung beginnt bei 3.
+
+| Fraktion | 3 | 10 | 25 | 50 |
+|---|---|---|---|---|
+| Waterdeep Adventurers’ Guild | Gildenbrief | Ausrüstungskiste | Bergungstrupp | Expeditionsfonds |
+| City Watch | Fahndungsbrett | Fallakte | Wachbegleitung | Fürsprache |
+| City Guard | Torplan | Patrouillenschutz | Wagenplatz | Signalstation |
+| Harpers | Toter Briefkasten | Verdeckte Recherche | Sicheres Haus | Kuriernetz |
+| Lords’ Alliance | Amtsweg | Empfehlungsschreiben | Diplomatenpost | Beobachterplatz |
+| Zhentarim | Handelsregister | Diskrete Beschaffung | Zwischenlager | Frachtkontingent |
+| Emerald Enclave | Pfadkarte | Wegkundiger | Naturrefugium | Wanderstationen |
+| Order of the Gauntlet | Übungsplatz | Heilkundige Hilfe | Ordensbegleitung | Feldhospital |
+| Watchful Order | Arkanes Gutachten | Schriftrollenservice | Laborzugang | Forschungsfonds |
+| Church of Tymora | Glückssegen | Tempelhilfe | Zweite Chance | Großes Wagnis |
+| Church of Selûne | Mondkalender | Sternenrat | Nachtfähre | Nachtwarte |
+| Jewelers’ Guild | Prüftisch | Werkstatttermin | Rohstoffeinkauf | Meisterband |
+| House Amcathra | Stallvorrecht | Reisepferd | Reisebeihilfe | Patronage |
+
+Bisher waren etwa die Leihgrenze der Abenteurergilde (10 GP), die Schriftrolle Grad 1 und der Werkstatttag bereits konkret. Wachkontakte, Fürsprache und Patronage ließen den Umfang häufig offen. Jetzt zeigt die Fraktionsansicht die Konditionen, die Gruppenübersicht die freigeschalteten Leistungen samt Zählern und der Charakterbogen die freigeschalteten Texte ohne Verbrauchsstatus. Eigene Profiltexte werden damit bei aktivierter Spieleranzeige auch für Besitzer sichtbar. SL-Notizen gehören nicht in diese Texte.
+
+- **Privilegien** gelten ab dem nötigen Rang ohne Zähler. Die SL entscheidet stets über Verfügbarkeit und Einlösung.
+- **Gefallen** gelten einmal pro Abenteuer, etwa 10 % auf einen Schmuckrohstoffeinkauf mit höchstens 10 GP Ersparnis ohne Kombination. Den Wegkundigen der Emerald Enclave setzt die SL separat nach jeder Reise zurück.
+- **Einmalig je Charakter** sind Expeditionsfonds, Feldhospital, Forschungsfonds, Großes Wagnis, Meisterband und Patronage. Die SL bucht die Nutzung im bestehenden Verbrauchssystem. Abenteuerwechsel und erneuter Aufstieg setzen sie nicht zurück. Eine irrtümliche Buchung kann die SL zurücknehmen.
+- Keine automatische Auszahlung, Zauberwirkung oder Inventaränderung. Zuschüsse decken nur belegte Kosten bis zur Obergrenze. Reguläre Preise gelten außerhalb ausdrücklich genannter Vergünstigungen. Für Fabricate/KCTG bleiben Rezeptbücher, Werkzeuge, Ausbildung, Zeit und Material erforderlich.
+
+Keine Migration. Eigene Profile haben Vorrang. Bestehende Verbrauchseinträge bleiben an Charakter, Fraktion und Vorteil-ID gebunden. Früher ungezählte Leistungen werden nicht rückwirkend erfasst. Gleichzeitige Buchungen mehrerer SL sind nicht transaktional. Eine SL sollte die Buchung abschließen und den gespeicherten Stand prüfen, bevor die Leistung ausgegeben wird.
+
+### Prüfung in einer Foundry-14-Testwelt mit D&D5e 6.1.2
+
+1. Welt und Modul sichern. Test-ZIP bei gestopptem Server direkt nach Data/modules/faerun-renown entpacken. Das Manifest bleibt bis zur Releaseentscheidung auf 0.7.1. Ein Update über das öffentliche Manifest lädt die veröffentlichte Version.
+2. Harpers bei 1, 3, 10, 25 und 50 prüfen. Rangtitel, Chat-Sichtbarkeit und Freischaltungen in Einzelansicht, Gruppe und Biografie vergleichen. Mit Besitzer, fremdem Spieler und deaktivierter Spieleranzeige gegenprüfen.
+3. Gildenleihe und Reisebegleitung verbrauchen. Abenteuer zurücksetzen. Nur die Leihe sollte wieder verfügbar sein. Reise manuell zurücksetzen.
+4. Expeditionsfonds buchen, Rang senken, wieder aufsteigen und Backup exportieren und in der Testwelt zurückspielen. Fonds bleibt verbraucht. Keine Änderung an Inventar oder Geld.
+5. Eigenes Profil im Editor speichern und erneut öffnen. Texte und Limits müssen in allen Ansichten Vorrang haben.
+
+Offline geprüft mit Node 22 und Python 3 einschließlich Katalog, Editor, Backup und Foundry-Mock. Live-Rendering und Mehrbenutzerbetrieb stehen aus.

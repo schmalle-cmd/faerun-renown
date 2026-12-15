@@ -134,6 +134,7 @@ export function rewardsFor(faction, renown) {
     title: source[i][0],
     description: source[i][1].replaceAll("{name}", faction.name),
     type: source[i][2],
+    usageMode: source[i][3],
     unlocked: renown >= threshold,
     origin: "homebrew"
   })).map(p=>({...p,...usagePolicy(p)}));

@@ -1,3 +1,4 @@
+import { CONCRETE_PERKS } from "./concrete-rewards.mjs";
 import { WATERDEEP_PROFILES } from "./waterdeep-profiles.mjs";
 import { EXPANDED_PROFILES } from "./expanded-profiles.mjs";
 // Original campaign rules, not official perks. Canonical five rank ladders:
@@ -67,6 +68,10 @@ export const PROFILES = {
  'Brauchbare Baustoffe liefern oder eine überprüfbare Gefahr auf einer Baustelle melden.', 'Einen vereinbarten Transport, Reparatur- oder Schutzauftrag für die Gilde abschließen.', 'Ein größeres Bau- oder Wiederaufbauvorhaben vor dem Scheitern bewahren.', 'Baustoffe unterschlagen oder wissentlich Sicherheitsmängel verursachen.'
  ],[['Handwerkerkontakt','Vermittlung eines geeigneten Holz- oder Bauhandwerkers.','Kontakt'],['Werkstattzugang','Einmal pro Abenteuer einen verfügbaren Arbeitsplatz für einen Tag anfragen; Material, Werkzeug und Gebühren bleiben regulär.','Gefallen'],['Baustoffnetz','Vermittlung von Holzlieferanten, Lehrmeistern und kaufbaren Rezeptbüchern; keine automatische Rezeptfreischaltung.','Privileg'],['Bauprojekt','Mehrere Werkstätten für ein größeres Vorhaben zu vereinbarten Kosten koordinieren lassen.','Privileg']]),
 };
+for (const [id, perks] of Object.entries(CONCRETE_PERKS)) {
+  PROFILES[id] = { ...PROFILES[id], perks };
+}
+
 // Archetype fallback: useful guidance, not a historically verified organization profile.
 export const ARCHETYPE_ACTIONS = {
  general:['Einen überprüfbaren kleinen Beitrag zum erklärten Ziel leisten.','Einen vereinbarten Auftrag erfolgreich abschließen.','Ein bedeutendes Ziel der Organisation dauerhaft sichern.','Die Organisation oder Schutzbefohlene wissentlich schwer schädigen.'],
