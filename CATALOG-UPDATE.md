@@ -24,3 +24,6 @@ Dieser lokale Import ist optional. Er ruft öffentlich zugängliche Kategorien �
 `node tests/test_core.mjs`, `node tests/test_sheet.mjs`, `node tests/test_catalog.mjs`, `node tests/test_foundry_mock.mjs`.
 
 Quellen sind pro Eintrag in der Datenbank verlinkt. Neue Einträge enthalten Organisationsnamen, Quelllinks und eigene kurze Statusvermerke, keine Wiki-Artikeltexte oder Bilder. Die 1492-Einstufung der Waterdeep-Gilden basiert auf der Gildenliste in Dragon Heist. Die Einstufung der Durthan beruht auf dem Wiki-Eintrag, laut dem die Organisation 1479 DR nicht mehr bestand. Andere neue Organisationen sind ausdrücklich ungeprüft.
+
+### v0.6.0
+22 Einordnungen mit URL und eigener Kurzbegründung, getrennt als Overlay. Keine Änderung der beiden Katalogdateien. Weitere Einträge bleiben ungeprüft, wenn kein Beleg vorliegt. Lokaler CSV-Prüfer mit optionalen API-Hinweisen und expliziter Freigabe. Vollständiger lokaler Wiki-Katalog nicht verfügbar; keine Behauptung einer abgeschlossenen historischen Prüfung.

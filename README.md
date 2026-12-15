@@ -166,3 +166,27 @@ Update setzt v0.4.1 voraus. Enthält keine Katalogdateien. Offline: `node tests/
 ## v0.5.0 – Gildenaufträge
 
 Aufträge im neuen Fenster vorbereiten, Fraktionsänderungen (+/−) hinzufügen, speichern, Teilnehmer auswählen, Vorschau prüfen und Abschluss bestätigen. Abgeschlossene und abgebrochene Aufträge bleiben archiviert. Kein automatischer Abenteuer-Reset. Nur ein GM sollte gleichzeitig schreiben; bei Schreibfehlern wird ein Rollback versucht. Backup-Schema 5 enthält Aufträge; ältere Sicherungen löschen Aufträge bei vollständiger Wiederherstellung. Keine Journal- oder externe Questmodul-Anbindung.
+
+## v0.6.0 – Historische Katalogprüfung
+
+- `data/history-evidence.json`: 22 quellenbezogene Einordnungen. Wirkt nur bei passenden bestehenden IDs. Kein neuer Eintrag wird automatisch erzeugt. Die 1492-Datierung von Dragon Heist folgt der Wiki-Chronologie.
+- `data/history-reviewed.json`: separat freigegebene Prüfungen (Vorrang vor mitgelieferten Belegen). Weltbezogene Änderungen im Fraktionseditor haben weiterhin Vorrang. Katalogdateien, Ledger, Quests und Historien werden nicht geändert.
+- Die Fraktionsverwaltung zeigt Statuszahlen und Quellenbelege. „Aktiv (1492 / Setzung)“ umfasst sowohl zuvor gesetzte als auch belegte Fraktionen. Eine belegte Aktivität für 1492 wird nicht pauschal auf andere Jahre übertragen. Ein historischer Endtermin wird nur für die Zeit danach verwendet; Jahresgrenzen innerhalb von 1492 bedürfen der DM-Entscheidung.
+- `tools/review_history.py` erzeugt einen lokalen Prüfbericht; standardmäßig offline, optional Wiki-API. Automatische Datums- und Wiedergründungshinweise sind **keine** abgeschlossene historische Einordnung. Kein Artikeltext wird gespeichert. Netzwerkfehler unterbrechen die Abfrage, bereits gewonnene Hinweise bleiben im Cache. Ein neuer Bericht benötigt einen neuen Dateinamen, um manuelle Änderungen nicht zu überschreiben.
+
+```bash
+python3 tools/review_history.py scan --online --limit 100 --out history-review-01.csv
+# später alle noch nicht abgefragten Wiki-Einträge
+python3 tools/review_history.py scan --online --out history-review-full.csv
+```
+
+CSV in LibreOffice Calc (UTF-8, Komma als Trennzeichen) öffnen. Für geprüfte Zeilen `approved=ja`, `status1492=active|historical|unverified`, eine eigene `evidence_note` (max. 400 Zeichen), `source_url` (HTTPS) setzen. Optionale Felder `startDR`, `endDR`, `region`, `archetype` können ergänzt werden; `CLEAR` entfernt ein Datum. Zukünftige Fraktionen: `status1492=unverified` und belegtes `startDR` nach 1492. Die Spalten `founding_hint` und `ending_hint` werden **nicht** automatisch übernommen. Vor allem Wiedergründungen und ungefähre Datierungen sind manuell zu prüfen. Bei unveränderten Datumsfeldern gelten die früheren Werte. Nicht freigegebene Zeilen werden ignoriert. Keine unbearbeiteten Wiki-Artikeltexte veröffentlichen.
+
+```bash
+python3 tools/review_history.py apply history-review-full.csv
+python3 tools/review_history.py apply history-review-full.csv --write
+```
+
+Das schreibt ausschließlich die separate Overlay-Datei und sichert den alten Stand als `.bak`. Prüfberichte und Cache sind in `.gitignore` eingetragen. Beim nächsten Release `data/history-reviewed.json` committen und Manifest-Version/Tag gemeinsam erhöhen. Die Overlay-Datei ist Bestandteil des Moduls, nicht des Welt-Backups. Ein eigenes Weltprofil überlagert die mitgelieferte Einordnung. Beim erstmaligen Update ist die mitgelieferte lokale Overlay-Datei leer; nach manuellen Prüfungen nicht mit einer leeren Datei überschreiben.
+
+Der echte importierte Katalog war beim Bau nicht verfügbar. Die Online-Abfragen und Darstellung in Foundry wurden nicht live getestet. Die Quellenhinweise wurden anhand öffentlich indexierter Wiki-Angaben erstellt, keine vollständige Primärquellenprüfung aller Einträge.

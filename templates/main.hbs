@@ -82,6 +82,7 @@
   <div class="frn-three-col">
     <aside class="frn-panel frn-factions">
       <div class="frn-panel-head"><h2>Fraktionen</h2><span class="frn-count">{{resultCount}} Treffer</span></div>
+      <p class="frn-muted">{{year}} DR: {{historicalSummary.active}} aktiv · {{historicalSummary.historical}} historisch · {{historicalSummary.future}} zukünftig · {{historicalSummary.unverified}} ungeprüft. {{historicalSummary.evidence}} mit Quellenbeleg.</p>
       <input data-role="search" type="search" value="{{query}}" placeholder="Name, Region, Typ …" aria-label="Fraktionen suchen" />
       <select data-role="filter" aria-label="Filter für das Jahr {{year}} DR">
         {{#each statusOptions}}<option value="{{value}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
@@ -121,6 +122,7 @@
       <button type="button" class="frn-secondary" data-action="showGroup" data-from-manager="true"><i class="fa-solid fa-people-group"></i> Gruppenvergabe für diese Fraktion</button>
       <button type="button" class="frn-secondary" data-action="editFaction"><i class="fa-solid fa-pen-to-square"></i> Fraktionsprofil bearbeiten</button>
       <p class="frn-description">{{selectedFaction.note}}</p>
+      {{#if selectedFaction.historyEvidence}}<div class="frn-description"><strong>Historische Einordnung ({{selectedFaction.historyEvidence.kind}}):</strong> {{selectedFaction.historyEvidence.note}} <button type="button" class="frn-secondary frn-small" data-action="openSource" data-url="{{selectedFaction.historyEvidence.url}}">Beleg</button>{{#if selectedFaction.edited}} <small>Lokale Profiländerung hat Vorrang.</small>{{/if}}</div>{{/if}}
       <div class="frn-notice"><i class="fa-solid fa-circle-info"></i> Die Privilegien sind <strong>Homebrew-Vorschläge</strong>, keine offiziell belegten Fraktionsregeln. Freigaben liegen beim DM.</div>
       <div class="frn-subhead"><h3>Renown des Charakters</h3></div>
       {{#unless actorMissing}}
@@ -190,7 +192,7 @@
         <p><span class="frn-legend-dot historical"></span> Zu diesem Zeitpunkt bereits aufgelöst</p>
         <p>Aus dem Wiki importierte Einträge sind zunächst <strong>ungeprüft</strong> – die Zugehörigkeit zur Kategorie beweist keine Aktivität im Jahr 1492.</p>
       </div>
-      <small class="frn-bottom-note">Version 0.4.1 · Spielleitungsansicht · Kein automatisches Ändern von Charakterwerten oder Inventaren</small>
+      <small class="frn-bottom-note">Version 0.6.0 · Spielleitungsansicht · Kein automatisches Ändern von Charakterwerten oder Inventaren</small>
     </aside>
   </div>
   {{/if}}

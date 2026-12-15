@@ -101,8 +101,8 @@ export function yearStatus(f, year = 1492) {
   const end = f.endDR == null ? null : Number(f.endDR);
   if (Number.isFinite(start) && start !== null && start > year) return "future";
   if (Number.isFinite(end) && end !== null && end < year) return "historical";
-  if (f.status1492 === "historical") return "historical";
-  if (f.status1492 === "active") return "active";
+  if (year === 1492 && f.status1492 === "historical") return "historical";
+  if (year === 1492 && f.status1492 === "active") return "active";
   return "unverified";
 }
 
@@ -146,6 +146,7 @@ export function normaliseFaction(f) {
   if(f.profile) { try { profile=validateProfile(f.profile); } catch { /* Invalid imported profiles fall back to defaults. */ } }
   return {
     ...(profile?{profile}:{}),
+    ...(f.historyEvidence ? {historyEvidence:f.historyEvidence} : {}),
     id,
     name,
     aliases: Array.isArray(f.aliases) ? f.aliases.filter(a => typeof a === "string").map(a => a.trim().slice(0,150)).filter(Boolean).slice(0,20) : [],

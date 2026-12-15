@@ -1,3 +1,6 @@
 dist/
 __pycache__/
 *.pyc
+history-review*.csv
+history-review-cache.json
+data/history-reviewed.json.bak

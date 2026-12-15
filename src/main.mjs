@@ -1,3 +1,4 @@
+import {applyHistoricalEvidence,historicalSummary} from "./history-catalog.mjs";
 import { QuestApp } from "./quest-app.mjs";
 import { BackupApp } from "./backup-app.mjs";
 import { BACKUP_KEYS, makeBackup } from "./backup.mjs";
@@ -13,6 +14,9 @@ const ID = "faerun-renown";
 const ASSET = `modules/${ID}`;
 let builtInFactions = [];
 let wikiFactions = [];
+let historicalEvidence = {};
+let reviewedEvidence = {};
+const baseCatalog = () => mergeCatalog(applyHistoricalEvidence(builtInFactions,historicalEvidence,reviewedEvidence),applyHistoricalEvidence(wikiFactions,historicalEvidence,reviewedEvidence),[]);
 let app;
 let editor;
 let backupApp;
@@ -21,7 +25,7 @@ let refreshSheets = () => {};
 
 const readSetting = (key) => game.settings.get(ID, key);
 const writeSetting = (key, value) => game.settings.set(ID, key, value);
-const allFactions = () => applyOverrides(mergeCatalog(builtInFactions, wikiFactions, readSetting("customFactions")), readSetting("factionOverrides"), normaliseFaction);
+const allFactions = () => applyOverrides(mergeCatalog(baseCatalog(), [], readSetting("customFactions")), readSetting("factionOverrides"), normaliseFaction);
 const characters = () => game.actors.filter(a => a.type === "character" && !a.pack).sort((a,b) => a.name.localeCompare(b.name, "de"));
 
 const { ApplicationV2, HandlebarsApplicationMixin } = foundry.applications.api;
@@ -99,6 +103,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       }));
     return {
       ...base, year, isGM: game.user.isGM,
+      historicalSummary: historicalSummary(factions,year,yearStatus),
       dashboardView: this.view === "dashboard",
       groupView: this.view === "group",
       managerView: this.view === "manager",
@@ -110,12 +115,12 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
         originLabel: ORIGIN_LABELS[selected.origin],
         typeLabel: ARCHETYPE_LABELS[selected.archetype],
         isActive: yearStatus(selected, year) === "active",
-        statusLabel: ({active:"Aktiv (Setzung)", unverified:"Für 1492 ungeprüft", historical:"Historisch", future:"Noch nicht gegründet"})[yearStatus(selected, year)]
+        statusLabel: ({active:"Aktiv (1492 / Setzung)", unverified:"Für Kampagnenjahr ungeprüft", historical:"Historisch", future:"Noch nicht gegründet"})[yearStatus(selected, year)]
       } : null,
       factions: paging.items.map(f => ({
         ...f, selected: f.id === selected?.id,
         status: yearStatus(f, year),
-        statusLabel: ({active:"1492", unverified:"?", historical:"Historisch", future:"Zukunft"})[yearStatus(f, year)]
+        statusLabel: ({active:"Aktiv", unverified:"?", historical:"Historisch", future:"Zukunft"})[yearStatus(f, year)]
       })),
       resultCount: matches.length,
       pageNumber: paging.page+1, pageCount:paging.count, hasPrevious:paging.hasPrevious, hasNext:paging.hasNext,
@@ -139,7 +144,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       onlyActive: this.filter === "active",
       statusOptions: [
         {label:"Alle", value:"any", selected:this.filter==="any"},
-        {label:"Aktiv (Setzung)",value:"active",selected:this.filter==="active"},
+        {label:"Aktiv (1492 / Setzung)",value:"active",selected:this.filter==="active"},
         {label:"Ungeprüft",value:"unverified",selected:this.filter==="unverified"},
         {label:"Historisch",value:"historical",selected:this.filter==="historical"},
         {label:"Zukünftig",value:"future",selected:this.filter==="future"}
@@ -435,7 +440,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
 
   static async _openBackup() {
     if (!game.user.isGM) return;
-    backupApp ??= new BackupApp({read:readSetting,write:writeSetting,getActors:characters,getBaseFactions:()=>mergeCatalog(builtInFactions,wikiFactions,[]),exportCurrent:()=>RenownApp._exportData()});
+    backupApp ??= new BackupApp({read:readSetting,write:writeSetting,getActors:characters,getBaseFactions:baseCatalog,exportCurrent:()=>RenownApp._exportData()});
     return backupApp.render({force:true});
   }
 
@@ -466,6 +471,10 @@ Hooks.once("ready", async () => {
     if (!seedResp.ok || !wikiResp.ok) throw new Error("Katalog-Datei konnte nicht geladen werden.");
     builtInFactions = await seedResp.json();
     wikiFactions = await wikiResp.json();
+    for (const [file,set] of [["history-evidence.json",v=>historicalEvidence=v],["history-reviewed.json",v=>reviewedEvidence=v]]) {
+      try {const response=await fetch(`${ASSET}/data/${file}`);if(response.ok)set(await response.json());}
+      catch(error){console.warn(`Faerûn Renown: ${file} nicht geladen`,error);}
+    }
   } catch (error) {
     console.error("Faerûn Renown: Fehler beim Laden des Katalogs",error);
     ui.notifications.error("Faerûn Renown: Katalog konnte nicht geladen werden. Browser-Konsole prüfen.");

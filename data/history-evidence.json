@@ -1,0 +1,148 @@
+{
+  "harpers": {
+    "name": "Harpers",
+    "status1492": "active",
+    "evidenceNote": "Im Konflikt um den Schatz von Neverember in Waterdeep für 1492 DR belegt. Datierung folgt Dragon Heist/Wiki.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep"
+  },
+  "lords-alliance": {
+    "name": "Lords' Alliance",
+    "status1492": "active",
+    "evidenceNote": "Im Konflikt um den Schatz von Neverember in Waterdeep für 1492 DR belegt. Datierung folgt Dragon Heist/Wiki.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep"
+  },
+  "zhentarim": {
+    "name": "Zhentarim",
+    "status1492": "active",
+    "evidenceNote": "Im Konflikt um den Schatz von Neverember in Waterdeep für 1492 DR belegt. Datierung folgt Dragon Heist/Wiki.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep"
+  },
+  "xanathar-guild": {
+    "name": "Xanathar's Thieves' Guild",
+    "status1492": "active",
+    "evidenceNote": "Im Konflikt um den Schatz von Neverember in Waterdeep für 1492 DR belegt. Datierung folgt Dragon Heist/Wiki.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Waterdeep"
+  },
+  "emerald-enclave": {
+    "name": "Emerald Enclave",
+    "status1492": "active",
+    "evidenceNote": "Beteiligung an der Suche nach dem Schatz von Neverember; Datierung Dragon Heist auf 1492 DR.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Vault_of_Dragons"
+  },
+  "order-gauntlet": {
+    "name": "Order of the Gauntlet",
+    "status1492": "active",
+    "evidenceNote": "Beteiligung an der Suche nach dem Schatz von Neverember; Datierung Dragon Heist auf 1492 DR.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Vault_of_Dragons"
+  },
+  "cult-dragon": {
+    "name": "Cult of the Dragon",
+    "status1492": "active",
+    "evidenceNote": "Beteiligung an der Suche nach dem Schatz von Neverember; Datierung Dragon Heist auf 1492 DR.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Vault_of_Dragons"
+  },
+  "bregan-daerthe": {
+    "name": "Bregan D'aerthe",
+    "status1492": "active",
+    "evidenceNote": "Beteiligung an der Suche nach dem Schatz von Neverember; Datierung Dragon Heist auf 1492 DR.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Vault_of_Dragons"
+  },
+  "flaming-fist": {
+    "name": "Flaming Fist",
+    "status1492": "active",
+    "evidenceNote": "In Baldur’s Gate während der Ereignisse von 1492 DR belegt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Flaming_Fist"
+  },
+  "faction-city-watch-waterdeep": {
+    "name": "City Watch (Waterdeep)",
+    "status1492": "active",
+    "evidenceNote": "Für 1492 DR in Waterdeep als Strafverfolgungsorgan belegt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Laws_of_Waterdeep"
+  },
+  "faction-city-guard-waterdeep": {
+    "name": "City Guard (Waterdeep)",
+    "status1492": "active",
+    "evidenceNote": "1492 DR im Einsatz; laut Wiki bereits bis 1479 als Teil der Watch organisiert. Separater Renown-Eintrag bleibt bestehen.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Ambrose_Everdawn"
+  },
+  "faction-griffon-cavalry": {
+    "name": "Griffon Cavalry",
+    "status1492": "active",
+    "evidenceNote": "Bis 1492 DR wieder mit Greifen ausgestattet; Teil der städtischen Streitkräfte.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Griffon_Cavalry"
+  },
+  "faction-durthan": {
+    "name": "Durthan",
+    "status1492": "historical",
+    "evidenceNote": "Organisation bis 1479 DR vernichtet; 1479 ist hier die belegte späteste Grenze.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Durthan",
+    "endDR": 1479
+  },
+  "faction-house-devir": {
+    "name": "House DeVir",
+    "status1492": "historical",
+    "evidenceNote": "Adelshaus in Menzoberranzan 1297 DR vernichtet.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/1297_DR",
+    "endDR": 1297
+  },
+  "faction-house-oblodra": {
+    "name": "House Oblodra",
+    "status1492": "historical",
+    "evidenceNote": "Adelshaus 1358 DR vernichtet; einzelne Überlebende sind kein Nachweis einer Wiedergründung.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/1358_DR",
+    "endDR": 1358
+  },
+  "wiki-aa8606bd80948e": {
+    "name": "Force Grey",
+    "status1492": "active",
+    "evidenceNote": "1491 DR bereits aufgelöst, bis 1492 DR wiedergegründet; kein durchgehendes Endjahr.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Force_Grey",
+    "region": "Waterdeep",
+    "archetype": "military"
+  },
+  "wiki-92dc43c69c1e55": {
+    "name": "Undertakers",
+    "status1492": "active",
+    "evidenceNote": "Konflikt zwischen den Anführern für 1492 DR belegt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Undertakers",
+    "region": "Undermountain",
+    "archetype": "criminal"
+  },
+  "wiki-90163cf282f409": {
+    "name": "Docker's Guild",
+    "status1492": "active",
+    "evidenceNote": "Abkommen mit der Guild im Jahr 1492 DR belegt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Docker%27s_Guild",
+    "region": "Baldur’s Gate",
+    "archetype": "trade"
+  },
+  "wiki-0974c4ac5f633e": {
+    "name": "Handful of Coins",
+    "status1492": "historical",
+    "evidenceNote": "Nach dem Angriff 1368 DR aufgelöst.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Handful_of_Coins",
+    "region": "Zhentil Keep",
+    "archetype": "intrigue",
+    "endDR": 1368
+  },
+  "wiki-bc08e92f0c57b7": {
+    "name": "Dark Army of the Night",
+    "status1492": "active",
+    "evidenceNote": "Unter Keresta Delvingstone um 1492 DR belegt.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Dark_Army_of_the_Night",
+    "region": "Waterdeep",
+    "archetype": "cult"
+  },
+  "faction-council-of-four": {
+    "name": "Council of Four",
+    "status1492": "active",
+    "evidenceNote": "Im Verlauf von 1492 DR während der Absolute-Krise aufgelöst; für eine Kampagne vor diesem Ereignis aktiv. SL legt den genauen Zeitpunkt fest.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Council_of_Four"
+  },
+  "faction-parliament-of-peers": {
+    "name": "Parliament of Peers",
+    "status1492": "active",
+    "evidenceNote": "Im Verlauf von 1492 DR während der Absolute-Krise aufgelöst; für eine Kampagne vor diesem Ereignis aktiv. SL legt den genauen Zeitpunkt fest.",
+    "evidenceUrl": "https://forgottenrealms.fandom.com/wiki/Council_of_Four"
+  }
+}
