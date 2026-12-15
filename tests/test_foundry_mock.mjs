@@ -6,11 +6,11 @@ class FakeApp { constructor(options){this.options=options}; async _prepareContex
 globalThis.foundry={ applications:{ api:{ ApplicationV2:FakeApp, HandlebarsApplicationMixin:Base=>Base } } };
 globalThis.Hooks={once:(event,fn)=>callbacks[event]=fn,on:(event,fn)=>callbacks[event]=fn};
 const store=new Map();
-const actor={testUserPermission:u=>u.id==='owner',id:'a1',name:'Testheld',type:'character',pack:null,hasPlayerOwner:true,img:'test.webp'};
+const actor={testUserPermission:u=>u.id==='owner',id:'a1',name:'Testheld',type:'character',pack:null,hasPlayerOwner:true,assignedToPlayer:true,img:'test.webp'};
 const mod={};
 globalThis.game={
  user:{isGM:true,name:'GM',id:'gm'},
- users:{contents:[{id:'gm',isGM:true},{id:'owner'},{id:'other'}]},
+ users:{contents:[{id:'gm',isGM:true},{id:'owner',character:actor,active:false},{id:'other',character:'b2'}]},
  actors:[actor],
  modules:{get:()=>mod},
  settings:{
@@ -55,7 +55,7 @@ store.set('ledger',{'a1::harpers':2});
 await a.render();
 assert.equal(a.lastContext.party.totalBenefits,0);
 assert.equal(a.lastContext.party.cards[0].factions[0].points,2);
-const chars=[actor,{id:'a2',name:'GM Held',type:'character',hasPlayerOwner:false},{id:'a3',name:'NPC',type:'npc',hasPlayerOwner:true},{id:'a4',name:'Spieler 2',type:'character',hasPlayerOwner:true},{id:'a5',name:'Compendium',type:'character',pack:'test',hasPlayerOwner:true}];
+const chars=[actor,{id:'a2',name:'GM Held',type:'character',assignedToPlayer:false},{id:'a3',name:'NPC',type:'npc',assignedToPlayer:true},{id:'a4',name:'Spieler 2',type:'character',assignedToPlayer:true},{id:'a5',name:'Compendium',type:'character',pack:'test',assignedToPlayer:true}];
 const factions=[{id:'one',name:'One',archetype:'general'},{id:'two',name:'Two',archetype:'magic'}];
 const ledger={'a1::one':50,'a1::two':10,'a2::one':3,'a3::one':50,'a1::missing':99,'a4::one':0,'a4::two':-5,'a5::one':50};
 const party=partyDashboard(chars,factions,ledger);
@@ -169,7 +169,7 @@ game.user.isGM=true;
 console.log('PASS: GM-only consumption, repeat guard, individual reset and unchanged Renown in Foundry mock');
 await a.constructor.DEFAULT_OPTIONS.actions.showGroup.call(a);
 assert.equal(a.lastContext.groupView,true);assert.equal(a.lastContext.group.actors[0].checked,false);
-const player2={id:'b2',name:'Zweitheld',type:'character',hasPlayerOwner:true};game.actors.push(player2);
+const player2={id:'b2',name:'Zweitheld',type:'character',assignedToPlayer:true};game.actors.push(player2);
 a.group.factionId='harpers';a.group.ids=new Set(['a1','b2']);a.group.reason='Gemeinsame Quest';a.group.delta='2';
 const usageBefore=JSON.stringify(store.get('benefitUsage'));
 await a.constructor.DEFAULT_OPTIONS.actions.awardGroup.call(a);
@@ -279,3 +279,41 @@ await rewardActions.showRewards.call(a,null,{dataset:{scope:'party'}});
 await rewardActions.toggleRewardScope.call(a);
 assert.equal(a.lastContext.browser.showAll,true);
 assert.equal(a.showAllCharacters,dashboardScope);
+
+// Ownership alone does not make an actor a participant, even with Renown.
+const concept={...actor,id:'test',name:'Testkonzept'};
+delete concept.assignedToPlayer;
+game.actors.push(concept);
+game.users.contents=[{id:'owner',active:false,character:actor},{id:'other',character:null},
+  {id:'gm',isGM:true,character:concept},{id:'shared',character:actor}];
+store.set('ledger',{'a1::harpers':10,'test::harpers':10});
+a.showAllCharacters=a.rewardShowAll=a.group.showAll=false;
+await rewardActions.showDashboard.call(a);
+assert.deepEqual(a.lastContext.party.cards.map(c=>c.id),['a1']);
+assert.deepEqual(questApp.roster().map(c=>c.id),['a1']);
+await rewardActions.showRewards.call(a,null,{dataset:{scope:'party'}});
+assert.deepEqual(a.lastContext.browser.actors.map(x=>x.value),['a1']);
+await rewardActions.toggleRewardScope.call(a);
+assert.ok(a.lastContext.browser.actors.some(x=>x.value==='test'));
+await rewardActions.showGroup.call(a);
+await rewardActions.selectGroupRoster.call(a,null,{dataset:{mode:'all'}});
+assert.deepEqual([...a.group.ids],['a1']);
+await rewardActions.showDashboard.call(a);
+const uses={};
+for(const actorId of ['a1','test']) {
+  uses[JSON.stringify([actorId,'harpers','builtin-10'])]={actorId,factionId:'harpers',perkId:'builtin-10',count:1};
+}
+store.set('benefitUsage',{uses,history:[]});
+dialog.confirm=async()=>true;
+await rewardActions.resetAdventureUses.call(a,null,{dataset:{}});
+assert.deepEqual(Object.values(store.get('benefitUsage').uses).map(x=>x.actorId),['test']);
+game.users.contents=[{id:'owner',character:null}];
+await a.render();
+assert.equal(a.lastContext.party.characterCount,0);
+game.users.contents[0].character=concept;
+await a.render();
+assert.deepEqual(a.lastContext.party.cards.map(c=>c.id),['test']);
+dialog.confirm=async()=>{game.users.contents[0].character=actor;return true;};
+await rewardActions.resetAdventureUses.call(a,null,{dataset:{}});
+assert.equal(Object.values(store.get('benefitUsage').uses)[0].actorId,'test');
+console.log('PASS: offline assignment, shared actors, test sheets, no assignment and reset isolation');

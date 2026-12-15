@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — v0.9.0
+# Faerûn Renown · 1492 DR — v0.9.1
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -463,3 +463,11 @@ Die SL öffnet **Belohnungen** in der Hauptnavigation.
 4. Spieleranzeige deaktivieren und mit einem zweiten Nutzer prüfen. Gesperrte Titel gehören zur Vorschau, Buchungsnotizen bleiben aus dem Bogen ausgeblendet.
 
 Offline-Prüfung mit Node 22, Python 3, Foundry-Mocks und gerendertem Handlebars-Template. Live-Test steht aus.
+
+## v0.9.1 – Zugewiesene Spielerfiguren
+
+Gruppenübersicht, Belohnungsgruppe, Gruppenvergabe und Auftragsteilnehmer verwenden standardmäßig die in den Foundry-Benutzerprofilen gewählten Charaktere. Die Zuweisung eines Spielers zählt auch offline. Dieselbe Figur erscheint nur einmal. SL-Zuweisungen und bloße Besitzrechte reichen nicht. Ohne Zuweisung gibt es keine automatische Ersatzauswahl.
+
+„Alle Charaktere anzeigen“ nimmt auch Testfiguren in die jeweilige Liste auf. Der gemeinsame Abenteuer-Reset gilt für die in der Gruppenübersicht angezeigten Charaktere. Bei einer geänderten Auswahl während der Bestätigung bricht er ab. In der Einzelverwaltung bleiben alle Figuren erreichbar. Renown, Zähler, Berechtigungen und Backups bleiben erhalten.
+
+Live-Prüfung mit zwei eigenen Sheets: Eine Figur im Benutzerprofil zuweisen, Gruppenliste und Auftragsauswahl prüfen, dann Zuweisung wechseln. Den Verbrauch des nicht zugewiesenen Sheets vor und nach einem Abenteuer-Reset vergleichen.

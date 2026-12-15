@@ -37,6 +37,18 @@ const writeSetting = (key, value) => game.settings.set(ID, key, value);
 const allFactions = () => applyOverrides(mergeCatalog(baseCatalog(), [], readSetting("customFactions")), readSetting("factionOverrides"), normaliseFaction).map(f=>geography.enrich(f,geographyHints[f.id]));
 const characters = () => game.actors.filter(a => a.type === "character" && !a.pack).sort((a,b) => a.name.localeCompare(b.name, "de"));
 
+// Keep real Actor documents for permission checks, notifications and backups.
+function rosterCharacters() {
+  const assigned = new Set();
+  for (const user of game.users.contents) {
+    if (user.isGM) continue;
+    const character = user.character;
+    const id = typeof character === 'string' ? character : character?.id;
+    if (id) assigned.add(id);
+  }
+  return characters().map(({id,name,type,img})=>({id,name,type,img,assignedToPlayer:assigned.has(id)}));
+}
+
 // Best effort, after successful persistence only. No chat on backup/import or profile edits.
 async function notifyPromotions(rows){
  try{
@@ -107,7 +119,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
   async _prepareContext(options) {
     const base = await super._prepareContext(options);
     const year = readSetting("campaignYear");
-    const actors = characters();
+    const actors = rosterCharacters();
     if (this.view==='rewards' && game.user.isGM) {
       // Reuse the enriched catalog for paging and filtering only. Redemptions
       // always resolve against current settings in _changeBenefitUsage.
@@ -121,7 +133,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     }
     this.rewardCache=null;
     const factions=allFactions();
-    const actor = actors.find(a => a.id === this.selectedActorId) || actors[0];
+    const actor = actors.find(a => a.id === this.selectedActorId) || actors.find(a=>a.assignedToPlayer) || actors[0];
     if (actor) this.selectedActorId = actor.id;
     const selected = factions.find(f => f.id === this.selectedFactionId) || factions[0];
     if (selected) this.selectedFactionId = selected.id;
@@ -168,7 +180,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       originOptions:optionsFor(Object.keys(ORIGIN_LABELS),this.originFilter,ORIGIN_LABELS),
       catalogCount: factions.length,
       importedCount: wikiFactions.length,
-      actors: actors.map(a => ({ id:a.id, name:a.name, selected:a.id===actor?.id })),
+      actors: actors.map(a => ({ id:a.id, name:a.name, assignedToPlayer:a.assignedToPlayer, selected:a.id===actor?.id })),
       actorMissing: !actor,
       actorName: actor?.name || "Kein Charakter gefunden",
       points,
@@ -224,7 +236,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
         root.querySelector(`[data-role="${role}"]`)?.addEventListener("input",e=>{g[key]=e.target.value;this._refreshGroupPreview();});
       }
       root.querySelector('[data-role="group-faction"]')?.addEventListener('change',e=>{g.factionId=e.target.value;this.render();});
-      root.querySelector('[data-role="group-scope"]')?.addEventListener('change',e=>{g.showAll=e.target.checked; if(!g.showAll){const allowed=new Set(characters().filter(a=>a.hasPlayerOwner).map(a=>a.id));g.ids=new Set([...g.ids].filter(id=>allowed.has(id)));}this.render();});
+      root.querySelector('[data-role="group-scope"]')?.addEventListener('change',e=>{g.showAll=e.target.checked; if(!g.showAll){const allowed=new Set(rosterCharacters().filter(a=>a.assignedToPlayer).map(a=>a.id));g.ids=new Set([...g.ids].filter(id=>allowed.has(id)));}this.render();});
       for(const input of root.querySelectorAll('[data-role="group-actor"]')) input.addEventListener('change',e=>{if(e.target.checked)g.ids.add(e.target.value);else g.ids.delete(e.target.value);this._refreshGroupPreview();});
       this._refreshGroupPreview();
     }
@@ -258,7 +270,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     const matches=filterCatalog(factions,{query:g.query,year});
     const options=matches.slice(0,100);
     if(selected&&!options.some(f=>f.id===selected.id))options.unshift(selected);
-    const roster=actors.filter(a=>g.showAll||a.hasPlayerOwner);
+    const roster=actors.filter(a=>g.showAll||a.assignedToPlayer);
     const rosterIds=new Set(roster.map(a=>a.id));
     // Keep stale/deleted characters out of the preview and out of the next award.
     g.ids=new Set([...g.ids].filter(id=>rosterIds.has(id)));
@@ -274,7 +286,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     if(!summary)return;
     const button=root.querySelector('[data-action="awardGroup"]');
     let plan;
-    try{plan=planGroupAward({ledger:readSetting('ledger'),actors:characters(),faction:allFactions().find(f=>f.id===g.factionId),actorIds:[...g.ids],delta:Number(g.delta),reason:g.reason||'Vorschau'});}catch(e){summary.textContent=e.message;}
+    try{plan=planGroupAward({ledger:readSetting('ledger'),actors:rosterCharacters().filter(a=>g.showAll||a.assignedToPlayer),faction:allFactions().find(f=>f.id===g.factionId),actorIds:[...g.ids],delta:Number(g.delta),reason:g.reason||'Vorschau'});}catch(e){summary.textContent=e.message;}
     const byId=new Map((plan?.rows??[]).map(r=>[r.actorId,r]));
     for(const node of root.querySelectorAll('[data-role="group-preview"]')){
       const row=byId.get(node.dataset.actorId);
@@ -291,7 +303,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
   }
   static async _searchGroup(){await this.render();}
   static async _selectGroupRoster(_event,target){
-    this.group.ids=target.dataset.mode==='all'?new Set(characters().filter(a=>this.group.showAll||a.hasPlayerOwner).map(a=>a.id)):new Set();
+    this.group.ids=target.dataset.mode==='all'?new Set(rosterCharacters().filter(a=>this.group.showAll||a.assignedToPlayer).map(a=>a.id)):new Set();
     await this.render();
   }
   static async _chooseGroupRule(_event,target){
@@ -306,7 +318,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     let ledgerWritten=false;
     try{
       const g=this.group;
-      const args={ledger:readSetting('ledger'),actors:characters().filter(a=>g.showAll||a.hasPlayerOwner),faction:allFactions().find(f=>f.id===g.factionId),actorIds:[...g.ids],delta:Number(g.delta),reason:g.reason};
+      const args={ledger:readSetting('ledger'),actors:rosterCharacters().filter(a=>g.showAll||a.assignedToPlayer),faction:allFactions().find(f=>f.id===g.factionId),actorIds:[...g.ids],delta:Number(g.delta),reason:g.reason};
       const plan=planGroupAward(args);
       if(!plan.changed.length)throw new Error('Keine Werte würden sich ändern.');
       const snapshot=JSON.stringify(args.ledger);
@@ -315,7 +327,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       const ok=await foundry.applications.api.DialogV2.confirm({window:{title:'Gruppenvergabe bestätigen'},content:`<p><strong>${escape(args.faction.name)}</strong> · ${args.delta>0?'+':''}${args.delta} Renown pro Charakter</p><p>${escape(plan.reason)}</p><ul>${details}</ul><p>${plan.changed.length} Änderungen, ${plan.rows.length-plan.changed.length} unverändert.</p>`,rejectClose:false});
       if(!ok||!game.user.isGM)return;
       if(JSON.stringify(readSetting('ledger'))!==snapshot)throw new Error('Renown wurde inzwischen geändert. Bitte Vorschau prüfen und erneut bestätigen.');
-      const currentActors=characters().filter(a=>g.showAll||a.hasPlayerOwner);
+      const currentActors=rosterCharacters().filter(a=>g.showAll||a.assignedToPlayer);
       if(args.actorIds.some(id=>!currentActors.some(a=>a.id===id))||!allFactions().some(f=>f.id===args.faction.id))throw new Error('Auswahl ist nicht mehr gültig.');
       const history=groupHistory(readSetting('history'),plan,{when:new Date().toISOString(),gm:game.user.name,batchId:globalThis.crypto?.randomUUID?.()??`${Date.now()}-${Math.random()}`});
       await writeSetting('ledger',plan.next);ledgerWritten=true;
@@ -429,13 +441,16 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     this.usageBusy=true;
     try {
       const actorId=target.dataset.actorId;
-      const roster=characters().filter(a=>actorId?a.id===actorId:(this.showAllCharacters||a.hasPlayerOwner));
+      const eligible=()=>rosterCharacters().filter(a=>(!actorId||a.id===actorId)&&(this.showAllCharacters||a.assignedToPlayer));
+      const roster=eligible();
       if(!roster.length)return ui.notifications.warn('Keine Charaktere ausgewählt.');
       const snapshot=RenownApp.usageSnapshot();
       const ok=await foundry.applications.api.DialogV2.confirm({window:{title:'Neues Abenteuer'},content:`<p>Abenteuer-Kontingente für ${roster.length} Charakter(e) zurücksetzen? Einmalige und manuell verwaltete Vorteile bleiben unverändert.</p>`,rejectClose:false});
       if(!ok)return;
       RenownApp.checkUsageSnapshot(snapshot);
       const factions=new Map(allFactions().map(f=>[f.id,f]));
+      if (JSON.stringify(eligible().map(a=>a.id))!==JSON.stringify(roster.map(a=>a.id)))
+        throw new Error('Charakterauswahl geändert. Bitte erneut prüfen.');
       const names=new Map(roster.map(a=>[a.id,a.name]));
       const result=resetAdventure(readSetting('benefitUsage'),roster.map(a=>a.id),(a,f,p)=>{
         const faction=factions.get(f);if(!faction)return null;
@@ -553,7 +568,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
 
   static async _openQuests() {
     if (!game.user.isGM) return;
-    questApp ??= new QuestApp({read:readSetting,write:writeSetting,getActors:characters,getFactions:allFactions,notifyPromotions});
+    questApp ??= new QuestApp({read:readSetting,write:writeSetting,getActors:rosterCharacters,getFactions:allFactions,notifyPromotions});
     return questApp.render({force:true});
   }
 
@@ -621,9 +636,27 @@ Hooks.on("renderActorDirectory", (_app, html) => {
   header.append(button);
 });
 
-// Refresh roster only while the dashboard is open. Do not reopen closed windows.
+// Refresh open roster views only.
 for (const event of ["createActor", "deleteActor", "updateActor"]) {
   Hooks.on(event, actor => {
-    if (game.user?.isGM && app?.rendered && ["dashboard","group"].includes(app.view) && actor.type === "character" && !actor.pack) app.render();
+    if (game.user?.isGM && app?.rendered && ["dashboard","group","rewards"].includes(app.view) && actor.type === "character" && !actor.pack) app.render();
+  });
+}
+
+for (const event of ['createUser','updateUser','deleteUser']) {
+  Hooks.on(event, (_user,changes)=>{
+    if (!game.user?.isGM) return;
+    if (event==='updateUser' && !('character' in changes || 'role' in changes)) return;
+    if (app?.rendered && ['dashboard','group','rewards'].includes(app.view)) {
+      if (!app.rewardShowAll) delete app.rewardFilters.actorId;
+      app.render();
+    }
+    if (questApp?.rendered && questApp.draft && questApp.baseline) {
+      questApp.capture();
+      const allowed=new Set(questApp.roster().map(a=>a.id));
+      questApp.ids=new Set([...questApp.ids].filter(id=>allowed.has(id)));
+      questApp.preview=null;
+      questApp.render();
+    }
   });
 }

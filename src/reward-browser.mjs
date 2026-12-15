@@ -10,7 +10,7 @@ const options = (pairs,current) => pairs.map(([value,label])=>({value,label,sele
 // Only traverse recorded relationships. Preview profiles once, never per actor.
 export function rewardBrowser(actors,factions,ledger,usage,filters={},showAll=false) {
   const {catalog=false,actorId='',factionId='',status='',type='',mode='',query=''}=filters;
-  const roster=actors.filter(a=>a.type==='character'&&!a.pack&&(showAll||a.hasPlayerOwner)).sort(byName);
+  const roster=actors.filter(a=>a.type==='character'&&!a.pack&&(showAll||a.assignedToPlayer)).sort(byName);
   const people=new Map(roster.map(a=>[a.id,a]));
   const index=new Map(factions.map(f=>[f.id,f]));
   const choices=new Map(), types=new Set(), rows=[];

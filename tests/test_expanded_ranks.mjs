@@ -15,7 +15,7 @@ assert.equal(Object.keys(PROFILES).length,67);
 assert.deepEqual(Object.keys(ARCHETYPE_RANKS).sort(),[...VALID_ARCHETYPES].sort());
 const base=mergeCatalog(seed,wiki,[]);
 const catalog=applyHistoricalEvidence(applyInstitutionContinuity(applyInferredMetadata(base,inferred,evidence,reviewed),institutions,evidence,reviewed),evidence,reviewed);
-const actor={id:'a',name:'A',type:'character',hasPlayerOwner:true};
+const actor={id:'a',name:'A',type:'character',assignedToPlayer:true};
 for(const type of VALID_ARCHETYPES){
  const f={id:'fallback-test',name:'Test',archetype:type};
  const ladder=rankLadder(f);

@@ -20,9 +20,9 @@
       <h2>Belohnungen</h2>
       <button type="button" data-action="showRewards" data-scope="party" aria-pressed="{{#if catalog}}false{{else}}true{{/if}}" class="{{#if catalog}}frn-secondary{{/if}}">Gruppe</button>
       <button type="button" data-action="showRewards" data-scope="catalog" aria-pressed="{{catalog}}" class="{{#unless catalog}}frn-secondary{{/unless}}">Katalog</button>
-      {{#unless catalog}}<button type="button" class="frn-secondary" data-action="toggleRewardScope">{{#if showAll}}Nur Spielercharaktere{{else}}Alle Charaktere anzeigen{{/if}}</button>{{/unless}}
+      {{#unless catalog}}<button type="button" class="frn-secondary" data-action="toggleRewardScope">{{#if showAll}}Nur zugewiesene Spielerfiguren{{else}}Alle Charaktere anzeigen{{/if}}</button>{{/unless}}
     </div>
-    <p class="frn-muted">{{#if catalog}}Vorschau aller individuellen und eigenen Profile ohne Verbrauchsdaten. Zum Einlösen in die Gruppe wechseln.{{else}}Fraktionen mit positivem Renown · {{#if showAll}}Alle Charaktere{{else}}Spielercharaktere{{/if}} · Gesperrte Vorteile zeigen den fehlenden Ruf.{{/if}}</p>
+    <p class="frn-muted">{{#if catalog}}Vorschau aller individuellen und eigenen Profile ohne Verbrauchsdaten. Zum Einlösen in die Gruppe wechseln.{{else}}Fraktionen mit positivem Renown · {{#if showAll}}Alle Charaktere{{else}}zugewiesene Spielerfiguren{{/if}} · Gesperrte Vorteile zeigen den fehlenden Ruf.{{/if}}</p>
     <div class="frn-rbar">
       <input type="search" data-role="reward-query" aria-label="Belohnungen durchsuchen" value="{{query}}" placeholder="Name, Fraktion, Leistung oder Stichwort">
       <button type="button" data-action="searchRewards">Suchen</button>
@@ -70,7 +70,7 @@
   <section class="frn-panel frn-dashboard">
     <div class="frn-dashboard-head">
       <div><h2>Gruppenübersicht</h2><p class="frn-muted">Aktuelle Rangtitel, nächste Rangstufen, freigeschaltete Vorteile und verbleibende Nutzungen.</p></div>
-      <button type="button" class="frn-secondary" data-action="togglePartyScope" aria-pressed="{{showAllCharacters}}"><i class="fa-solid fa-filter"></i> {{#if showAllCharacters}}Nur Spielercharaktere{{else}}Alle Charaktere anzeigen{{/if}}</button>
+      <button type="button" class="frn-secondary" data-action="togglePartyScope" aria-pressed="{{showAllCharacters}}"><i class="fa-solid fa-filter"></i> {{#if showAllCharacters}}Nur zugewiesene Spielerfiguren{{else}}Alle Charaktere anzeigen{{/if}}</button>
     </div>
     <div class="frn-dashboard-stats">
       <div><strong>{{party.characterCount}}</strong><span>Charaktere</span></div>
@@ -78,7 +78,7 @@
       <div><strong>{{party.totalBenefits}}</strong><span>Freigeschaltete Vorteile</span></div>
     </div>
     <div class="frn-usage-toolbar"><span>{{party.availableLimited}} begrenzte Vorteile verfügbar · {{party.spentBenefits}} verbraucht</span><button type="button" class="frn-secondary" data-action="resetAdventureUses"><i class="fa-solid fa-rotate"></i> Neues Abenteuer (angezeigte Charaktere)</button></div>
-    <p class="frn-muted">{{#if showAllCharacters}}Alle Charakter-Actors dieser Welt.{{else}}Spielercharaktere mit Spieler-Eigentümerschaft, auch wenn ihre Spieler offline sind.{{/if}}</p>
+    <p class="frn-muted">{{#if showAllCharacters}}Alle Charakter-Actors dieser Welt.{{else}}In Foundry zugewiesene Spielerfiguren, auch von Offline-Spielern. Besitzrechte allein zählen nicht.{{/if}}</p>
     <div class="frn-party-grid">
       {{#each party.cards}}
       <article class="frn-party-card">
@@ -97,7 +97,7 @@
         {{else}}<p class="frn-empty">Noch kein Renown erworben.</p>{{/each}}
       </article>
       {{else}}
-      <div class="frn-empty">{{#if showAllCharacters}}Keine Charaktere in dieser Welt vorhanden.{{else}}Keine Charaktere mit Spieler-Eigentümerschaft gefunden. Nutze „Alle Charaktere anzeigen“, um auch GM-Charaktere zu sehen.{{/if}}</div>
+      <div class="frn-empty">{{#if showAllCharacters}}Keine Charaktere in dieser Welt vorhanden.{{else}}Keine Spielerfigur zugewiesen. Im Benutzerprofil einen Charakter auswählen oder „Alle Charaktere anzeigen“ nutzen.{{/if}}</div>
       {{/each}}
     </div>
     <details class="frn-usage-history"><summary>Einlösungen, Rücknahmen und Resets (letzte 100)</summary>{{#each usageHistory}}<p><strong>{{actorName}} · {{title}}</strong> – {{actionLabel}} ({{before}} → {{after}} verbraucht){{#if amountGP}} · {{amountGP}} GP{{/if}}{{#if note}}<br>{{note}}{{/if}}<br><small>{{factionName}} · {{when}} · {{gm}}</small></p>{{else}}<p>Keine Nutzung vermerkt.</p>{{/each}}</details>
@@ -121,7 +121,7 @@
       </div>
       <div class="frn-group-block">
         <h3>2 · Teilnehmer und Vorschau</h3>
-        <label class="frn-group-check"><input data-role="group-scope" type="checkbox" {{#if group.showAll}}checked{{/if}}/> Auch GM-Charaktere anzeigen</label>
+        <label class="frn-group-check"><input data-role="group-scope" type="checkbox" {{#if group.showAll}}checked{{/if}}/> Alle Charaktere anzeigen (auch Testfiguren)</label>
         <div class="frn-group-inline"><button type="button" class="frn-secondary" data-action="selectGroupRoster" data-mode="all">Alle angezeigten</button><button type="button" class="frn-secondary" data-action="selectGroupRoster" data-mode="none">Keine</button></div>
         {{#each group.actors}}
         <div class="frn-group-actor"><input data-role="group-actor" type="checkbox" value="{{id}}" {{#if checked}}checked{{/if}} aria-label="{{name}} auswählen"/><img src="{{img}}" alt=""/><div><strong>{{name}}</strong><small>Aktuell: {{points}} Renown</small><span data-role="group-preview" data-actor-id="{{id}}">—</span></div></div>
@@ -188,7 +188,7 @@
       <div class="frn-controls">
         <label for="frn-actor-choice">Charakter</label>
         <select id="frn-actor-choice" data-role="actor">
-          {{#each actors}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{name}}</option>{{/each}}
+          {{#each actors}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{name}}{{#unless assignedToPlayer}} · nicht zugewiesen{{/unless}}</option>{{/each}}
         </select>
       </div>
       <div class="frn-renown-card">

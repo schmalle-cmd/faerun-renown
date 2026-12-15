@@ -23,7 +23,7 @@ const f=seed.find(f=>f.id==='harpers');
 assert.equal(rankFor(0,f).next,1);assert.equal(rankFor(1,f).title,'Watcher');
 assert.equal(rankFor(2,f).next,3);assert.equal(rankFor(3,f).title,'Harpshadow');
 assert.equal(rankFor(1,f).next,3);assert.equal(rewardsFor(f,1).filter(x=>x.unlocked).length,0);
-const actors=[{id:'a',name:'A',type:'character',hasPlayerOwner:true}];
+const actors=[{id:'a',name:'A',type:'character',assignedToPlayer:true}];
 const ledger={'a::harpers':25};
 assert.equal(partyDashboard(actors,[f],ledger).cards[0].factions[0].rank,'Wise Owl');
 assert.equal(sheetRows([f],ledger,'a')[0].rank,'Wise Owl');

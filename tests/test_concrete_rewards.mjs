@@ -11,7 +11,7 @@ import {makeBackup, validateBackup, planRestore} from '../src/backup.mjs';
 
 const data = file => JSON.parse(readFileSync(new URL('../data/'+file+'.json', import.meta.url)));
 const catalog = mergeCatalog(data('seed-factions'), data('wiki-organizations'), []);
-const actor = {id:'a', name:'Ada', type:'character', hasPlayerOwner:true};
+const actor = {id:'a', name:'Ada', type:'character', assignedToPlayer:true};
 const guilds = new Map([
   ['faction-bakers-guild', {mode:'adventure', cap:undefined}],
   ['faction-fellowship-of-bowyers-and-fletchers', {mode:'adventure', cap:undefined}],

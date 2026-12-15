@@ -16,7 +16,7 @@ assert.equal(rankFor(0,f).title,'Gast');assert.equal(rankFor(2,f).title,'Kontakt
 assert.equal(rewardsFor(f,2).filter(r=>r.unlocked).length,2);assert.equal(rewardsFor(f,7).filter(r=>r.unlocked).length,3);
 assert.equal(factionRules(f,2).rules[1].delta,-4);assert.match(factionRules(f,2).rules.at(-1).reason,/20 Tage/);assert.equal(factionRules(f,0).rules.length,2);
 assert.equal(factionRules({...f,profile:{...profile,downtime:false}},10).rules.length,2);
-const ledger={'a::harpers':7};const a={id:'a',name:'A',type:'character',hasPlayerOwner:true};
+const ledger={'a::harpers':7};const a={id:'a',name:'A',type:'character',assignedToPlayer:true};
 assert.equal(partyDashboard([a],edited,ledger).cards[0].factions[0].rank,'Agent');assert.equal(partyDashboard([a],edited,ledger).totalBenefits,3);assert.equal(sheetRows(edited,ledger,'a')[0].rank,'Agent');assert.equal(sheetRows(edited,ledger,'a')[0].progress,100);
 assert.equal(ledger['a::harpers'],7);assert.equal(rankFor(7,applyOverrides(catalog,{},normaliseFaction).find(f=>f.id==='harpers')).title,'Harpshadow');
 assert.throws(()=>validateProfile({...profile,ranks:[{threshold:2,title:'A'}]}));assert.throws(()=>validateProfile({...profile,ranks:[...profile.ranks,profile.ranks[0]]}));assert.throws(()=>validateProfile({...profile,perks:[{...profile.perks[0],threshold:3}]}));assert.throws(()=>validateProfile({...profile,rules:[{...profile.rules[0],delta:0}]}));assert.throws(()=>validateProfile({...profile,rules:[{...profile.rules[0],delta:21}]}));assert.throws(()=>validateProfile({...profile,ranks:[{threshold:'',title:'A'}]}));

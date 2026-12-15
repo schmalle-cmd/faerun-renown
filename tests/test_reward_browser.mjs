@@ -6,7 +6,7 @@ import {sheetRows} from '../src/sheet.mjs';
 import {usageKey} from '../src/usage.mjs';
 const data = file => JSON.parse(readFileSync(new URL('../data/'+file+'.json',import.meta.url)));
 const factions=mergeCatalog(data('seed-factions'),data('wiki-organizations'),[]);
-const actors=['Ada','Ben','SL'].map(name=>({name,id:name,type:'character',hasPlayerOwner:name!=='SL'}));
+const actors=['Ada','Ben','SL'].map(name=>({name,id:name,type:'character',assignedToPlayer:name!=='SL'}));
 const ledger={'Ada::harpers':10,'Ben::harpers':1,'SL::harpers':50,'Ada::missing':99,'ghost::harpers':3};
 const usage={uses:{[usageKey('Ada','harpers','builtin-10')]:{count:1}},history:[{note:'Geheim'}]};
 const browse=(filters,all)=>rewardBrowser(actors,factions,ledger,usage,filters,all);

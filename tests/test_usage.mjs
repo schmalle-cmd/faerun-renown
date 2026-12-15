@@ -32,7 +32,7 @@ assert.equal(decorateBenefit(manual,reset.state,'a','harpers').remaining,0);
 assert.equal(decorateBenefit(once,reset.state,'a','harpers').remaining,0);
 assert.equal(resetAdventure(reset.state,['a'],resolve).count,0);
 assert.equal(resetAdventure(state,['a'],()=>({...perk,usageMode:'manual'})).count,0);
-const ledger={'a::harpers':10};const actors=[{id:'a',name:'A',type:'character',hasPlayerOwner:true}];
+const ledger={'a::harpers':10};const actors=[{id:'a',name:'A',type:'character',assignedToPlayer:true}];
 const dash=partyDashboard(actors,[faction],ledger,false,used);
 assert.equal(dash.totalBenefits,2);assert.equal(dash.spentBenefits,1);assert.equal(dash.availableLimited,0);
 assert.equal(partyDashboard(actors,[faction],{'a::harpers':3},false,used).spentBenefits,0);

@@ -18,8 +18,8 @@ export function partyDashboard(actors, factions, ledger, showAll = false, usage 
     byActor.get(actorId).push(row);
   }
   const eligible = actors.filter(a => a.type === 'character' && !a.pack);
-  const playerCount = eligible.filter(a => a.hasPlayerOwner).length;
-  const cards = eligible.filter(a => showAll || a.hasPlayerOwner).map(a => {
+  const playerCount = eligible.filter(a => a.assignedToPlayer).length;
+  const cards = eligible.filter(a => showAll || a.assignedToPlayer).map(a => {
     const rows = (byActor.get(a.id) ?? []).sort((x,y) => y.points-x.points || x.name.localeCompare(y.name,'de'));
     return { id:a.id, name:a.name, img:a.img || 'icons/svg/mystery-man.svg',
       factions:rows, factionCount:rows.length, benefitCount:rows.reduce((n,f)=>n+f.benefitCount,0) };
