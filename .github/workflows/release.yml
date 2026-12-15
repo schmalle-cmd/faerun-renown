@@ -23,6 +23,7 @@ jobs:
           node tests/test_usage.mjs
           node tests/test_group_award.mjs
           node tests/test_backup.mjs
+          node tests/test_quests.mjs
           node tests/test_sheet.mjs
           node tests/test_catalog.mjs
           node tests/test_foundry_mock.mjs

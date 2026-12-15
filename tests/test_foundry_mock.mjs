@@ -148,3 +148,15 @@ store.set('ledger',{'a1::harpers':99});await actions.previewBackup.call(backupAp
 foundry.applications.api.DialogV2.confirm=async()=>false;await actions.applyBackup.call(backupApp);assert.equal(store.get('ledger')['a1::harpers'],99);
 foundry.applications.api.DialogV2.confirm=async()=>true;await actions.applyBackup.call(backupApp);assert.equal(store.get('ledger')['a1::harpers'],12);assert.equal(backupApp.lastContext.loaded,false);assert.equal(store.get('history').length,2);
 console.log('PASS: Backup window, file read, mapping, preview, cancel and restore in Foundry mock');
+const questUsageBefore=JSON.stringify(store.get("benefitUsage"));
+const questApp=await a.constructor.DEFAULT_OPTIONS.actions.openQuests.call(a);
+const qa=questApp.constructor.DEFAULT_OPTIONS.actions;
+await qa.newQuest.call(questApp);questApp.draft.title='Test-Auftrag';questApp.draft.rewards=[{factionId:'harpers',delta:2,reason:'Auftrag'}];
+questApp.element={querySelector:()=>null,querySelectorAll:()=>[]};
+await qa.saveQuest.call(questApp);assert.equal(store.get('quests').length,1);assert.equal(questApp.lastContext.saved,true);
+questApp.ids.add('a1');await qa.previewQuest.call(questApp);assert.equal(questApp.lastContext.preview.changed,1);
+foundry.applications.api.DialogV2.confirm=async()=>false;await qa.completeQuest.call(questApp);assert.equal(store.get('ledger')['a1::harpers'],12);assert.equal(store.get('quests')[0].status,'planned');
+foundry.applications.api.DialogV2.confirm=async()=>true;await qa.completeQuest.call(questApp);assert.equal(store.get('ledger')['a1::harpers'],14);assert.equal(store.get('quests')[0].status,'completed');assert.equal(store.get('history').at(-1).batchId,store.get('quests')[0].id);await qa.completeQuest.call(questApp);assert.equal(store.get('ledger')['a1::harpers'],14);
+assert.equal(store.get('ledger')['b2::harpers'],2);assert.equal(JSON.stringify(store.get('benefitUsage')),questUsageBefore);
+await qa.newQuest.call(questApp);questApp.draft.title='Abbruch';questApp.draft.rewards=[{factionId:'harpers',delta:3,reason:''}];await qa.saveQuest.call(questApp);await qa.cancelQuest.call(questApp);assert.equal(store.get('quests').find(q=>q.title==='Abbruch').status,'cancelled');assert.equal(store.get('ledger')['a1::harpers'],14);
+console.log('PASS: Quest window, save, preview, confirm, double-award guard, cancellation and unchanged benefit usage in Foundry mock');

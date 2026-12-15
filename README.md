@@ -161,3 +161,8 @@ Die Schaltfläche **Sicherung** in der Hauptnavigation öffnet ein GM-Fenster f�
 Die Importvalidierung überprüft Schema, Datentypen, IDs, Referenzen, Ränge, Regelprofile, Renown-Grenzen, Nutzungszähler und Historieneinträge. Eine Änderung der Ziel-Welteinstellungen nach der Vorschau verhindert das Speichern. Bei Schreibfehlern wird versucht, alle bereits versuchten Änderungen zurückzunehmen; Foundry bietet keine gemeinsame Transaktion über die einzelnen World-Settings, ein Rollback kann ebenfalls fehlschlagen. Deshalb die JSON-Sicherung aufbewahren. Während des Restore nur einen GM schreiben lassen. Die Oberflächen reagieren auf die bestehenden Setting-Änderungen. Kein automatischer Import von Actor-Dokumenten, kein Veröffentlichen von Spielerdaten auf GitHub.
 
 Update setzt v0.4.1 voraus. Enthält keine Katalogdateien. Offline: `node tests/test_backup.mjs`, acht bisherige Testskripte inklusive erweitertem Foundry-Mock. Live-Rendering, Browser-Dateiauswahl und Restore in echter Foundry-Welt noch zu testen.
+
+
+## v0.5.0 – Gildenaufträge
+
+Aufträge im neuen Fenster vorbereiten, Fraktionsänderungen (+/−) hinzufügen, speichern, Teilnehmer auswählen, Vorschau prüfen und Abschluss bestätigen. Abgeschlossene und abgebrochene Aufträge bleiben archiviert. Kein automatischer Abenteuer-Reset. Nur ein GM sollte gleichzeitig schreiben; bei Schreibfehlern wird ein Rollback versucht. Backup-Schema 5 enthält Aufträge; ältere Sicherungen löschen Aufträge bei vollständiger Wiederherstellung. Keine Journal- oder externe Questmodul-Anbindung.

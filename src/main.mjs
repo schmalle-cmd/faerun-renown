@@ -1,3 +1,4 @@
+import { QuestApp } from "./quest-app.mjs";
 import { BackupApp } from "./backup-app.mjs";
 import { BACKUP_KEYS, makeBackup } from "./backup.mjs";
 import { planGroupAward, groupHistory } from "./group-award.mjs";
@@ -15,6 +16,7 @@ let wikiFactions = [];
 let app;
 let editor;
 let backupApp;
+let questApp;
 let refreshSheets = () => {};
 
 const readSetting = (key) => game.settings.get(ID, key);
@@ -51,6 +53,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       editFaction: this._editFaction,
       exportData: this._exportData,
       openBackup: this._openBackup,
+      openQuests: this._openQuests,
       openSource: this._openSource
     }
   };
@@ -424,6 +427,12 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     setTimeout(()=>URL.revokeObjectURL(url),2000);
   }
 
+  static async _openQuests() {
+    if (!game.user.isGM) return;
+    questApp ??= new QuestApp({read:readSetting,write:writeSetting,getActors:characters,getFactions:allFactions});
+    return questApp.render({force:true});
+  }
+
   static async _openBackup() {
     if (!game.user.isGM) return;
     backupApp ??= new BackupApp({read:readSetting,write:writeSetting,getActors:characters,getBaseFactions:()=>mergeCatalog(builtInFactions,wikiFactions,[]),exportCurrent:()=>RenownApp._exportData()});
@@ -444,6 +453,7 @@ Hooks.once("init", () => {
   game.settings.register(ID,"factionOverrides", {scope:"world",config:false,type:Object,default:{},onChange:()=>{(app?.rendered && app.render());refreshSheets();}});
   game.settings.register(ID,"ledger", {scope:"world",config:false,type:Object,default:{},onChange:()=>{(app?.rendered && app.render());refreshSheets();}});
   game.settings.register(ID,"benefitUsage", {scope:"world",config:false,type:Object,default:{uses:{},history:[]},onChange:()=>(app?.rendered && app.render())});
+  game.settings.register(ID,"quests", {scope:"world",config:false,type:Array,default:[]});
   game.settings.register(ID,"history", {scope:"world",config:false,type:Array,default:[],onChange:()=>(app?.rendered && app.render())});
 });
 

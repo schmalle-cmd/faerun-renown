@@ -9,6 +9,7 @@
     <button type="button" class="{{#unless dashboardView}}frn-secondary{{/unless}}" data-action="showDashboard" aria-pressed="{{dashboardView}}"><i class="fa-solid fa-users"></i> Gruppenübersicht</button>
     <button type="button" class="{{#unless managerView}}frn-secondary{{/unless}}" data-action="showManager" aria-pressed="{{managerView}}"><i class="fa-solid fa-shield-halved"></i> Fraktionsverwaltung</button>
     <button type="button" class="{{#unless groupView}}frn-secondary{{/unless}}" data-action="showGroup" aria-pressed="{{groupView}}"><i class="fa-solid fa-people-group"></i> Gruppenvergabe</button>
+    <button type="button" class="frn-secondary" data-action="openQuests"><i class="fa-solid fa-scroll"></i> Aufträge</button>
     <button type="button" class="frn-secondary" data-action="openBackup"><i class="fa-solid fa-floppy-disk"></i> Sicherung</button>
   </nav>
   {{#if dashboardView}}
@@ -179,7 +180,8 @@
         <h3>Sicherung</h3>
         <p>Exportiert eigene Fraktionen, Renown-Werte, Profiländerungen und Verbrauchshistorie als JSON. Der große Wiki-Katalog bleibt in den Moduldateien.</p>
         <button type="button" class="frn-secondary" data-action="exportData"><i class="fa-solid fa-download"></i> JSON exportieren</button>
-        <button type="button" class="frn-secondary" data-action="openBackup">Backup wiederherstellen</button>
+        <button type="button" class="frn-secondary" data-action="openQuests"><i class="fa-solid fa-scroll"></i> Aufträge</button>
+    <button type="button" class="frn-secondary" data-action="openBackup">Backup wiederherstellen</button>
       </div>
       <div class="frn-action-block frn-legend">
         <h3>Epoche · 1492 DR</h3>

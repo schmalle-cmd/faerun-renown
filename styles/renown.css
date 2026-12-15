@@ -173,3 +173,16 @@
 .frn-backup-window .frn-backup-check input {width:18px;min-height:18px;flex:none;}
 .frn-backup-window .frn-backup-error {color:#ffd2c9;background:#502d2b;padding:10px;border-radius:6px;overflow-wrap:anywhere;}
 .frn-backup-window [hidden] {display:none!important;}
+
+.frn-window .frn-quest-layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px;flex:1;min-height:0;overflow:hidden}
+.frn-window .frn-quest-list,.frn-window .frn-quest-detail{overflow:auto;min-width:0;display:flex;flex-direction:column;gap:10px;padding:4px}
+.frn-window .frn-quest-list{border-right:1px solid var(--frn-border);padding-right:12px}
+.frn-window .frn-quest-detail label{white-space:normal;display:flex;flex-direction:column;gap:4px}
+.frn-window .frn-quest-detail textarea{width:100%;background:#172027;color:#ebf1f0;border:1px solid #53616b;border-radius:6px;padding:8px;resize:vertical}
+.frn-window .frn-quest-inline{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.frn-window .frn-quest-inline input,.frn-window .frn-quest-inline select{flex:1;width:auto;min-width:90px}
+.frn-window .frn-quest-reward{padding:10px;border:1px solid var(--frn-border);border-radius:6px;background:var(--frn-panel);display:flex;flex-direction:column;gap:6px}
+.frn-window .frn-quest-reward input[type=number]{flex:0 0 80px;min-width:60px}
+.frn-window .frn-quest-detail .frn-quest-check{flex-direction:row;align-items:center;gap:8px;font-size:13px}
+.frn-window .frn-quest-check input{width:auto;min-height:0}
+.frn-window .frn-quest-row{padding:6px;border-bottom:1px solid var(--frn-border)}

@@ -7,11 +7,11 @@ const profile={ranks:[{threshold:0,title:'Unknown'},{threshold:3,title:'Known'}]
 const event={actorId:'old1',factionId:'harpers',before:0,after:3,delta:3,reason:'Quest',when:time,gm:'GM',batchId:'test-1'};
 const use={actorId:'old1',factionId:'harpers',perkId:'p1',count:1};
 const uevent={actorId:'old1',factionId:'harpers',perkId:'p1',actorName:'A',factionName:'Harpers',title:'Favor',action:'use',before:0,after:1,when:time,gm:'GM'};
-const source={customFactions:[custom],factionOverrides:{harpers:{...custom,profile}},ledger:{'old1::harpers':3,'old2::custom-guild':10},history:[event],benefitUsage:{uses:{[usageKey('old1','harpers','p1')]:use},history:[uevent]},campaignYear:1492,showPlayerRenown:false};
+const source={customFactions:[custom],factionOverrides:{harpers:{...custom,profile}},ledger:{'old1::harpers':3,'old2::custom-guild':10},history:[event],benefitUsage:{uses:{[usageKey('old1','harpers','p1')]:use},history:[uevent]},campaignYear:1492,showPlayerRenown:false,quests:[]};
 const actors=[{id:'old1',name:'A'},{id:'old2',name:'B'}],dest=[{id:'new1',name:'A'},{id:'new2',name:'B'}],base=[{id:'harpers'}];
-const current={customFactions:[],factionOverrides:{},ledger:{'new1::harpers':99},history:[],benefitUsage:{uses:{},history:[]},campaignYear:1500,showPlayerRenown:true};
+const current={customFactions:[],factionOverrides:{},ledger:{'new1::harpers':99},history:[],benefitUsage:{uses:{},history:[]},campaignYear:1500,showPlayerRenown:true,quests:[]};
 const backup=makeBackup(source,actors,'test','Test',time),b=validateBackup(JSON.parse(JSON.stringify(backup)));
-assert.equal(b.schemaVersion,4);assert.deepEqual(referencedActors(b),['old1','old2']);assert.deepEqual(suggestMapping(b,actors,'test'),{old1:'old1',old2:'old2'});assert.deepEqual(suggestMapping(b,dest,'campaign'),{old1:'new1',old2:'new2'});
+assert.equal(b.schemaVersion,5);assert.deepEqual(referencedActors(b),['old1','old2']);assert.deepEqual(suggestMapping(b,actors,'test'),{old1:'old1',old2:'old2'});assert.deepEqual(suggestMapping(b,dest,'campaign'),{old1:'new1',old2:'new2'});
 assert.equal(suggestMapping(b,[...dest,{id:'duplicate',name:'A'}],'campaign').old1,'');
 const plan=planRestore(b,{old1:'new1',old2:'new2'},dest,base,current);
 assert.deepEqual(plan.next.ledger,{'new1::harpers':3,'new2::custom-guild':10});assert.equal(plan.next.history[0].actorId,'new1');assert.equal(plan.next.history[0].batchId,'test-1');assert.equal(plan.next.benefitUsage.uses[usageKey('new1','harpers','p1')].count,1);assert.equal(plan.next.benefitUsage.history[0].actorId,'new1');assert.equal(plan.next.showPlayerRenown,false);assert.equal(plan.next.factionOverrides.harpers.profile.perks[0].usageMode,'once');assert.equal(current.ledger['new1::harpers'],99);
@@ -23,4 +23,4 @@ const store=structuredClone(current),read=k=>store[k],write=async(k,v)=>{store[k
 await assert.rejects(restoreSettings(plan.next,{read,write,expected:'stale'}),/inzwischen/);await assert.rejects(restoreSettings(plan.next,{read,write,expected,canWrite:()=>false}),/Spielleitung/);
 let failed=false;await assert.rejects(restoreSettings(plan.next,{read,expected,write:async(k,v)=>{store[k]=v;if(k==='history'&&!failed){failed=true;throw Error('test failure');}}}),/wiederhergestellt/);assert.deepEqual(store,current);
 await restoreSettings(plan.next,{read,write,expected});assert.deepEqual(store,plan.next);
-console.log('PASS: Schema 1–4, validation, same-world/cross-world mapping, collisions, explicit skip, missing catalog, complete remap, stale snapshot, permission, rollback and restore');
+console.log('PASS: Schema 1–5, validation, same-world/cross-world mapping, collisions, explicit skip, missing catalog, complete remap, stale snapshot, permission, rollback and restore');
