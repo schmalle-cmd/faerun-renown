@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — v0.9.1
+# Faerûn Renown · 1492 DR — v0.9.2
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -472,9 +472,9 @@ Gruppenübersicht, Belohnungsgruppe, Gruppenvergabe und Auftragsteilnehmer verwe
 
 Live-Prüfung mit zwei eigenen Sheets: Eine Figur im Benutzerprofil zuweisen, Gruppenliste und Auftragsauswahl prüfen, dann Zuweisung wechseln. Den Verbrauch des nicht zugewiesenen Sheets vor und nach einem Abenteuer-Reset vergleichen.
 
-## Entwurf nach v0.9.1 – Fraktionsspezifische Leistungen
+## v0.9.2 – Fraktionsspezifische Leistungen
 
-Für den mitgelieferten Stand 1492 DR sind alle 84 ausdrücklich aktiven und 371 als Aktiv* angenommenen Organisationen mit je vier konkreten Leistungen ausgestattet. Aktiv* bleibt eine Annahme. Der Entwurf ändert keine historische Einstufung. Die Zuordnung ist an die Fraktions-ID gebunden. Änderungen des Weltjahrs oder einzelner Statuswerte erzeugen keine neuen Belohnungen. Eigene Profile haben weiterhin Vorrang.
+Für den mitgelieferten Stand 1492 DR sind alle 84 ausdrücklich aktiven und 371 als Aktiv* angenommenen Organisationen mit je vier konkreten Leistungen ausgestattet. Aktiv* bleibt eine Annahme. Das Update ändert keine historische Einstufung. Die Zuordnung ist an die Fraktions-ID gebunden. Änderungen des Weltjahrs oder einzelner Statuswerte erzeugen keine neuen Belohnungen. Eigene Profile haben weiterhin Vorrang.
 
 - 64 bestehende aktive Einzelprofile wurden überarbeitet. Bei den Zhentarim führen die Stufen von einem Kontakt unter Decknamen über die Aufklärung von Abhängigkeiten und den Schutz einer Quelle bis zur eigenen Bürgschaft im Schwarzen Netzwerk. Der thematische Bezug der fünf klassischen Fraktionen orientiert sich an den [D&D Basic Rules](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/appendix-c-the-five-factions).
 - 391 Organisationen erhalten über src/regional-rewards.mjs konkrete Leistungen bei unveränderten Rangtiteln und Vergaberegeln. Davon sind 304 bisher generisch behandelte Adelshäuser. Ihre Einrichtungen, Fachleute und Vorhaben sind eigens gewählte Kampagnenideen. Gemeinsame Formulierungen für Gastrecht, Beratung und Kosten halten die Regeln vergleichbar. Die Vorschläge belegen weder ein tatsächliches Hausgeschäft noch einen kanonischen Anspruch.
