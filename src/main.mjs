@@ -1,3 +1,4 @@
+import {bindCatalogSearch} from './catalog-search.mjs';
 import {rewardBrowser} from './reward-browser.mjs';
 import {confirmRedemption} from './redemption.mjs';
 import { publishPromotions } from "./rank-notifications.mjs";
@@ -116,6 +117,21 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     this.group = {ids: new Set(), factionId: "", query: "", delta: "2", reason: "", showAll: false};
   }
 
+  _catalogResults(factions,year) {
+    const matches = filterCatalog(factions,{query:this.search,status:this.filter,region:this.regionFilter,archetype:this.typeFilter,origin:this.originFilter,year});
+    const paging = catalogPage(matches,this.page);
+    this.page = paging.page;
+    return {
+      factions: paging.items.map(f => ({
+        ...f, selected: f.id === this.selectedFactionId,
+        status: yearStatus(f, year),
+        statusLabel: assumedContinuity(f,year,yearStatus)?"Aktiv*":({active:"Aktiv", unverified:"?", historical:"Historisch", future:"Zukunft"})[yearStatus(f, year)]
+      })),
+      resultCount: matches.length,
+      pageNumber: paging.page+1, pageCount:paging.count, hasPrevious:paging.hasPrevious, hasNext:paging.hasNext,
+    };
+  }
+
   async _prepareContext(options) {
     const base = await super._prepareContext(options);
     const year = readSetting("campaignYear");
@@ -141,9 +157,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
     const usage = readSetting("benefitUsage");
     const points = selected && actor ? Math.max(0, Number(ledger[`${actor.id}::${selected.id}`] || 0)) : 0;
     const ranks = rankFor(points, selected);
-    const matches = filterCatalog(factions,{query:this.search,status:this.filter,region:this.regionFilter,archetype:this.typeFilter,origin:this.originFilter,year});
-    const paging = catalogPage(matches,this.page);
-    this.page = paging.page;
+    this.searchCatalog=this.view==='manager' ? factions : null;
     const optionsFor = (values,current,labels={}) => [{value:"any",label:"Alle",selected:current==="any"},...values.map(value=>({value,label:labels[value] || value,selected:value===current}))];
     const recent = readSetting("history")
       .filter(e => e.actorId === actor?.id && e.factionId === selected?.id)
@@ -168,13 +182,7 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
         isActive: yearStatus(selected, year) === "active",
         statusLabel: assumedContinuity(selected,year,yearStatus)?"Aktiv (Fortbestandsannahme)":({active:"Aktiv (1492 / Setzung)", unverified:"Für Kampagnenjahr ungeprüft", historical:"Historisch", future:"Noch nicht gegründet"})[yearStatus(selected, year)]
       } : null,
-      factions: paging.items.map(f => ({
-        ...f, selected: f.id === selected?.id,
-        status: yearStatus(f, year),
-        statusLabel: assumedContinuity(f,year,yearStatus)?"Aktiv*":({active:"Aktiv", unverified:"?", historical:"Historisch", future:"Zukunft"})[yearStatus(f, year)]
-      })),
-      resultCount: matches.length,
-      pageNumber: paging.page+1, pageCount:paging.count, hasPrevious:paging.hasPrevious, hasNext:paging.hasNext,
+      ...this._catalogResults(factions,year),
       regionOptions:geography.options(factions,this.regionFilter),
       typeOptions:optionsFor(VALID_ARCHETYPES,this.typeFilter,ARCHETYPE_LABELS),
       originOptions:optionsFor(Object.keys(ORIGIN_LABELS),this.originFilter,ORIGIN_LABELS),
@@ -240,12 +248,10 @@ class RenownApp extends HandlebarsApplicationMixin(ApplicationV2) {
       for(const input of root.querySelectorAll('[data-role="group-actor"]')) input.addEventListener('change',e=>{if(e.target.checked)g.ids.add(e.target.value);else g.ids.delete(e.target.value);this._refreshGroupPreview();});
       this._refreshGroupPreview();
     }
-    root.querySelector('[data-role="search"]')?.addEventListener("input", event => {
-      this.search = event.target.value;
-      this.page = 0;
-      // Small debounce prevents a full 100-row re-render for every keystroke.
-      clearTimeout(this._searchTimer);
-      this._searchTimer = setTimeout(() => this.render(), 180);
+    if (context.managerView) bindCatalogSearch(root,context,query=>{
+      this.search=query;
+      this.page=0;
+      return this._catalogResults(this.searchCatalog,context.year);
     });
     root.querySelector('[data-role="filter"]')?.addEventListener("change", event => {
       this.filter = event.target.value;

@@ -1,4 +1,4 @@
-# Faerûn Renown · 1492 DR — v0.9.2
+# Faerûn Renown · 1492 DR — v0.9.3
 
 Ein **GM-only** Fraktions- und Renown-Modul für **Foundry VTT 14**, mit einer optionalen großen Wiki-Titelliste, zwölf Homebrew-Belohnungsarchetypen und Schwellen **3 / 10 / 25 / 50**. Die Ersteinrichtung ist auf **1492 DR** abgestimmt.
 
@@ -489,3 +489,9 @@ Bisherige Vorteil-IDs, Schwellen, Verbrauchsgrenzen bereits gezählter Leistunge
 1. Einen verbrauchten Zhentarim-Gefallen bei 10 übernehmen. Der neue Gefallen bleibt bis zum Abenteuerwechsel verbraucht. Bei 50 gilt die Bürgschaft ohne Zähler.
 2. Harfner, Bregan D’aerthe und Xanathar-Gilde im Katalog vergleichen. Ein eigenes Profil darf nicht überschrieben werden.
 3. Bei Force Grey die neuen Abenteuerzähler und bei Agundar die Hausprivilegien prüfen. Bei Gond bleibt der bisherige Pfad sichtbar. Testweise sichern und wiederherstellen.
+
+## v0.9.3 – Fokus in der Fraktionssuche
+
+Beim Tippen aktualisiert die Fraktionsverwaltung nur die Trefferliste, die Anzahl und die Seitennavigation. Das Suchfeld und die übrigen Eingaben bleiben bestehen. Die Suche beginnt auf Seite eins und berücksichtigt die gesetzten Filter.
+
+Live-Prüfung in Foundry: Auf der zweiten Katalogseite „Zhentarim“ mit Pausen eintippen, in der Wortmitte korrigieren, den Treffer öffnen und danach die Suche leeren. Mit Tab muss der Wechsel zum nächsten Filter möglich bleiben.

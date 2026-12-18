@@ -1,3 +1,4 @@
+import {filterCatalog} from '../src/core.mjs';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {partyDashboard} from '../src/dashboard.mjs';
@@ -317,3 +318,41 @@ dialog.confirm=async()=>{game.users.contents[0].character=actor;return true;};
 await rewardActions.resetAdventureUses.call(a,null,{dataset:{}});
 assert.equal(Object.values(store.get('benefitUsage').uses)[0].actorId,'test');
 console.log('PASS: offline assignment, shared actors, test sheets, no assignment and reset isolation');
+
+// Search the real catalog without replacing the input or scheduling a render.
+await rewardActions.showManager.call(a);
+await rewardActions.clearFilters.call(a);
+a.page=1;
+const previous=a.element;
+const controls=new Map();
+const node=()=>({dataset:{},classList:{add(){},toggle(){}},querySelector:()=>node()});
+const getControl=selector=>{
+  if (!controls.has(selector)) controls.set(selector,{
+    ...node(),content:{firstElementChild:{cloneNode:node}},
+    addEventListener(event,fn){this[event]=fn;},
+    replaceChildren(...rows){this.rows=rows;}
+  });
+  return controls.get(selector);
+};
+a.element={querySelector:getControl,ownerDocument:{createElement:node}};
+const initialContext=a.lastContext;
+a._onRender(initialContext,{});
+const input=getControl('[data-role="search"]');
+const list=getControl('.frn-faction-list');
+input.value='';
+const fullCatalog=mod.api.getFactions();
+for(const ch of 'Zhentarim'){
+  input.value+=ch;
+  input.input({target:input});
+  assert.equal(a.page,0);
+  assert.deepEqual(list.rows.map(row=>row.dataset.id),filterCatalog(fullCatalog,{query:input.value}).slice(0,100).map(f=>f.id));
+}
+assert.ok(list.rows.some(row=>row.dataset.id==='zhentarim'));
+input.value='no-such-faction-123';input.input({target:input});
+assert.equal(list.rows[0].className,'frn-empty');
+input.value='';input.input({target:input});
+assert.equal(list.rows.length,100);
+await new Promise(resolve=>setTimeout(resolve,250));
+assert.equal(a.lastContext,initialContext);
+a.element=previous;
+console.log('PASS: live catalog search preserves the manager and resets pagination');

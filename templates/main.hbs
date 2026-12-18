@@ -135,7 +135,7 @@
   {{else}}
   <div class="frn-three-col">
     <aside class="frn-panel frn-factions">
-      <div class="frn-panel-head"><h2>Fraktionen</h2><span class="frn-count">{{resultCount}} Treffer</span></div>
+      <div class="frn-panel-head"><h2>Fraktionen</h2><span class="frn-count" role="status">{{resultCount}} Treffer</span></div>
       <p class="frn-muted">{{year}} DR: {{historicalSummary.active}} aktiv · {{historicalSummary.historical}} historisch · {{historicalSummary.future}} zukünftig · {{historicalSummary.unverified}} ungeprüft. {{historicalSummary.evidence}} mit Quellenbeleg. {{historicalSummary.assumed}} aktiv per Fortbestandsannahme (*); {{historicalSummary.inferred}} mit abgeleiteten Metadaten.</p>
       <input data-role="search" type="search" value="{{query}}" placeholder="Name, Region, Typ …" aria-label="Fraktionen suchen" />
       <select data-role="filter" aria-label="Filter für das Jahr {{year}} DR">
@@ -148,17 +148,14 @@
         <small class="frn-muted">{{geographySummary.located}} geografisch zugeordnet · {{geographySummary.inferred}} präzisiert · {{geographySummary.ambiguous}} mehrdeutig</small>
         <button type="button" class="frn-secondary" data-action="clearFilters">Filter zurücksetzen</button>
       </div>
-      <div class="frn-faction-list">
-      {{#each factions}}
-        <button type="button" class="frn-faction-button {{#if selected}}active{{/if}}" data-action="selectFaction" data-id="{{id}}">
-          <span class="frn-faction-name">{{name}}</span>
-          <small>{{geography.label}}{{#if geography.inferred}} *{{/if}}</small>
-          <span class="frn-mini-status frn-status-{{status}}">{{statusLabel}}</span>
+      <template data-role="faction-row">
+        <button type="button" class="frn-faction-button" data-action="selectFaction">
+          <span class="frn-faction-name"></span>
+          <small></small>
+          <span class="frn-mini-status"></span>
         </button>
-      {{else}}
-        <div class="frn-empty">Keine passenden Fraktionen.</div>
-      {{/each}}
-      </div>
+      </template>
+      <div class="frn-faction-list"></div>
       <div class="frn-pagination">
         <button type="button" class="frn-secondary" data-action="changePage" data-step="-1" {{#unless hasPrevious}}disabled{{/unless}} aria-label="Vorherige Seite"><i class="fa-solid fa-chevron-left"></i></button>
         <span>Seite {{pageNumber}} / {{pageCount}}</span>
