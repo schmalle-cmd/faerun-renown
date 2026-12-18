@@ -1,3 +1,4 @@
+import {REGIONAL_REWARDS} from "./regional-rewards.mjs";
 import { ARCHETYPE_RANKS } from "./expanded-profiles.mjs";
 import { matchesRegion } from "./geography.mjs";
 import { usagePolicy } from "./usage.mjs";
@@ -127,7 +128,7 @@ export function yearStatus(f, year = 1492) {
 
 export function rewardsFor(faction, renown) {
   if (faction.profile) return faction.profile.perks.map(p=>({...p,unlocked:renown>=p.threshold,origin:"homebrew"}));
-  const source = PROFILES[faction.id]?.perks || REWARDS[faction.archetype] || REWARDS.general;
+  const source = PROFILES[faction.id]?.perks || REGIONAL_REWARDS[faction.id] || REWARDS[faction.archetype] || REWARDS.general;
   return [3, 10, 25, 50].map((threshold, i) => ({
     id: `builtin-${threshold}`,
     threshold,

@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {mergeCatalog,rewardsFor} from '../src/core.mjs';
 import {rewardBrowser} from '../src/reward-browser.mjs';
+import {REGIONAL_REWARDS} from '../src/regional-rewards.mjs';
+import {PROFILES} from '../src/profiles.mjs';
 import {sheetRows} from '../src/sheet.mjs';
 import {usageKey} from '../src/usage.mjs';
 const data = file => JSON.parse(readFileSync(new URL('../data/'+file+'.json',import.meta.url)));
@@ -22,7 +24,8 @@ assert.ok(spent.items[0].canRestore&&!spent.items[0].canUse);
 assert.ok(!JSON.stringify(view).includes('Geheim'));
 assert.equal(browse({query:'nichtsgefunden'}).total,0);
 const preview=browse({catalog:true});
-assert.equal(preview.total,268);
+const expected=4*(Object.keys(PROFILES).length+Object.keys(REGIONAL_REWARDS).length);
+assert.equal(preview.total,expected);
 assert.equal(preview.items.length,20);
 assert.equal(browse({catalog:true,page:999}).pageNumber,preview.pages);
 const keys=new Set();
@@ -32,7 +35,7 @@ for(let page=0;page<preview.pages;page++) {
     keys.add(item.factionId+':'+item.id);
   }
 }
-assert.equal(keys.size,268);
+assert.equal(keys.size,expected);
 const f=factions.find(f=>f.id==='harpers');
 assert.equal(sheetRows([f],ledger,'Ben')[0].preview.titles,rewardsFor(f,3)[0].title);
 assert.equal(sheetRows([f],ledger,'SL')[0].preview,null);

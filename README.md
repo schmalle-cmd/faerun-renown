@@ -471,3 +471,21 @@ Gruppenübersicht, Belohnungsgruppe, Gruppenvergabe und Auftragsteilnehmer verwe
 „Alle Charaktere anzeigen“ nimmt auch Testfiguren in die jeweilige Liste auf. Der gemeinsame Abenteuer-Reset gilt für die in der Gruppenübersicht angezeigten Charaktere. Bei einer geänderten Auswahl während der Bestätigung bricht er ab. In der Einzelverwaltung bleiben alle Figuren erreichbar. Renown, Zähler, Berechtigungen und Backups bleiben erhalten.
 
 Live-Prüfung mit zwei eigenen Sheets: Eine Figur im Benutzerprofil zuweisen, Gruppenliste und Auftragsauswahl prüfen, dann Zuweisung wechseln. Den Verbrauch des nicht zugewiesenen Sheets vor und nach einem Abenteuer-Reset vergleichen.
+
+## Entwurf nach v0.9.1 – Fraktionsspezifische Leistungen
+
+Für den mitgelieferten Stand 1492 DR sind alle 84 ausdrücklich aktiven und 371 als Aktiv* angenommenen Organisationen mit je vier konkreten Leistungen ausgestattet. Aktiv* bleibt eine Annahme. Der Entwurf ändert keine historische Einstufung. Die Zuordnung ist an die Fraktions-ID gebunden. Änderungen des Weltjahrs oder einzelner Statuswerte erzeugen keine neuen Belohnungen. Eigene Profile haben weiterhin Vorrang.
+
+- 64 bestehende aktive Einzelprofile wurden überarbeitet. Bei den Zhentarim führen die Stufen von einem Kontakt unter Decknamen über die Aufklärung von Abhängigkeiten und den Schutz einer Quelle bis zur eigenen Bürgschaft im Schwarzen Netzwerk. Der thematische Bezug der fünf klassischen Fraktionen orientiert sich an den [D&D Basic Rules](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/appendix-c-the-five-factions).
+- 391 Organisationen erhalten über src/regional-rewards.mjs konkrete Leistungen bei unveränderten Rangtiteln und Vergaberegeln. Davon sind 304 bisher generisch behandelte Adelshäuser. Ihre Einrichtungen, Fachleute und Vorhaben sind eigens gewählte Kampagnenideen. Gemeinsame Formulierungen für Gastrecht, Beratung und Kosten halten die Regeln vergleichbar. Die Vorschläge belegen weder ein tatsächliches Hausgeschäft noch einen kanonischen Anspruch.
+- House Baenre, Church of Gond und Church of Oghma behalten als ungeprüfte Profile ihre zwölf bisherigen Leistungen. Die Katalogvorschau enthält ohne lokale Anpassungen damit 1.832 Einträge. Sonstige inaktive, zukünftige und ungeprüfte Einträge bleiben unverändert.
+
+### Wirkung auf laufende Kampagnen
+
+Bisherige Vorteil-IDs, Schwellen, Verbrauchsgrenzen bereits gezählter Leistungen und Verläufe bleiben erhalten. Ein bereits verbrauchter Vorteil bleibt auch bei einer inhaltlichen Neufassung verbraucht. Alte Protokolle enthalten weiter die damaligen Bezeichnungen. 82 bisher ungezählte Leistungen bei 10 und 87 bei 25 werden erstmals einmal pro Abenteuer gezählt. Frühere Nutzungen werden nicht nachgetragen. Keine Datenmigration. Fristen, Bürgschaften und offene Vorhaben verwaltet die SL manuell. Keine automatischen Änderungen an Inventar, Geld, Zaubern oder anderen Fraktionen.
+
+### Manuelle Prüfung in einer Testwelt
+
+1. Einen verbrauchten Zhentarim-Gefallen bei 10 übernehmen. Der neue Gefallen bleibt bis zum Abenteuerwechsel verbraucht. Bei 50 gilt die Bürgschaft ohne Zähler.
+2. Harfner, Bregan D’aerthe und Xanathar-Gilde im Katalog vergleichen. Ein eigenes Profil darf nicht überschrieben werden.
+3. Bei Force Grey die neuen Abenteuerzähler und bei Agundar die Hausprivilegien prüfen. Bei Gond bleibt der bisherige Pfad sichtbar. Testweise sichern und wiederherstellen.

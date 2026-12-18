@@ -1,3 +1,4 @@
+import {REGIONAL_REWARDS} from "./regional-rewards.mjs";
 import {rewardsFor,rankFor} from './core.mjs';
 import {PROFILES} from './profiles.mjs';
 import {decorateBenefit,usagePolicy,USAGE_MODES} from './usage.mjs';
@@ -40,7 +41,7 @@ export function rewardBrowser(actors,factions,ledger,usage,filters={},showAll=fa
     }
   }
   if (catalog) {
-    for (const f of factions) if (Object.hasOwn(PROFILES,f.id)||f.profile) add(f,null,0);
+    for (const f of factions) if (Object.hasOwn(PROFILES,f.id)||Object.hasOwn(REGIONAL_REWARDS,f.id)||f.profile) add(f,null,0);
   } else {
     for (const [key,value] of Object.entries(ledger??{})) {
       const [a,id,extra]=key.split('::'), points=Math.trunc(Number(value));
